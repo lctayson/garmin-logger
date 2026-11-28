@@ -387,7 +387,7 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The six‑rep main set stayed firmly in the easy aerobic zone, moving from a 7:37 km pace with 124 bpm HR in the first rep to a 7:03 km pace with 149 bpm HR by the final rep (≈34 s faster and ≈25 bpm higher HR). The gradual pace improvement and steady HR rise are typical of a progressive easy run, and the training‑effect readout (AEROBIC_BASE 2.9, no anaerobic benefit) matches the Thursday‑bridge‑phase prescription. However, your readiness score was low (43 / Low) and stamina fell from 97 % to 83 % during the session, suggesting the workout taxed you more than usual and may warrant a light recovery day tomorrow.",
+      "ai_analysis": "The 6 km main set stayed firmly in the easy‑aerobic zone (7:37 → 7:03 min/km, HR 124 → 149 bpm) and the training‑effect score confirms only a base‑maintenance aerobic load (AEROBIC 2.9, ANAEROBIC 0). Pace drift was positive, with each rep getting faster by about 3–4 seconds, while HR rose steadily, indicating the run was progressively demanding but still below sub‑threshold intensity. Stamina dipped from 97 % to 83 % and body‑battery fell –10 points, a normal cost given the low morning readiness score (43, “Low”). Overall the session delivered the intended easy‑run stimulus without risking excess fatigue on a day where recovery is limited.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
