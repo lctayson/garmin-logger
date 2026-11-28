@@ -1,22 +1,43 @@
-# Daily Check — 2026-11-28
+# Daily Check — 2026-11-29
 
-## Readiness: 76/100 (High)
-> Well Recovered
+## Readiness: 43/100 (Low)
+> Focus On Sleep Patterns
 
 - **VO₂max:** 45.1 ml/kg/min (Garmin precise)
-- **RHR:** 58 bpm (7d avg: 57.1 bpm, trending down)
-- ⚠️ **HRV:** 45ms (7d avg: 50ms) · below 47–58ms
-- ⚠️ **Sleep:** 6h34 / 6h40 need (0h06 short) · score 74 · 7d avg 6h31 · 5/7 nights below need
-- **Recovery remaining:** 0h00
-- ⚠️ **Limiter:** Sleep Score (61%)
-- **Also soft:** Sleep History
+- **RHR:** 57 bpm (7d avg: 57.3 bpm, trending down)
+- **HRV:** 49ms (7d avg: 49ms) · within 47–58ms
+- ⚠️ **Sleep:** 5h22 / 7h20 need (1h58 short) · score 75 · 7d avg 6h23 · 6/7 nights below need
+- ⚠️ **Recovery remaining:** 1d 2h06
+- ⚠️ **Limiter:** Recovery Time (58%)
+- **Also soft:** Sleep Score, Sleep History, Stress History
 
-## Today's Workout
+## Today's Session
+- **Planned:** Sun, Nov 29 — 6k very easy or rest, no hills
+- **Recommendation:** Keep it easy
+- **Reason:** short sleep last night (5.4h); elevated remaining recovery time (26.1h); ongoing sleep debt (7-day average 6.4h), 6/7 nights below need.
+- **Action:** Avoid adding intensity or volume; shorten the session if effort is unusually high.
 
+### 🧠 AI Coaching Guidance
+
+**Decision** – Keep today as an **easy recovery run only**; skip any hill‑sprint work. If you feel unusually fatigued, you may even cut the run short or postpone it to Monday.
+
+**Execution** –  
+- **Warm‑up:** 5‑10 min easy jog, staying < 150 bpm.  
+- **Main set:** 30–45 min at recovery pace (≈ 7:10‑7:45 /km, HR ≈ 145‑150 bpm). No intervals or hills.  
+- **Cool‑down:** 5 min light jog/walk + brief stretch.
+
+**Readiness rationale** – Your low readiness score stems mainly from **poor sleep (5.4 h)** and moderate recovery hours. HRV is balanced and ACWR is optimal (0.9), and resting HR is low (57 bpm), so your cardiovascular system is not overstressed, but the sleep deficit suggests a conservative effort.
+
+**In‑session guardrails** – Keep RPE ≤ 3/10 and HR ≤
+
+- *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
+
+## Latest Activity
+
+_Most recent activity (2026-11-28):_
 - **Guiguinto Running** — 2.02km · 16:27 · 8:08/km · HR 146/152 max
   - TE: Recovery (Low Aerobic) · aerobic 2.2 · anaerobic 0
   - MS: 2.02k @ 8:08 146bpm 0.79m 155spm 271ms 7.3cm 207w
-  - Readiness 76 → 67 (Good Sleep History) · Recovery 12h 38m
   - 🧠 The two‑rep main set stayed firmly in the recovery zone (average pace ≈ 8:09 /km, HR ≈ 146 bpm), matching the prescribed easy‑run intensity and producing a low aerobic training effect (2.2) with no anaerobic stimulus. Load was modest (37 AU) and the slight 26‑second pace spread between reps is well within normal variability for such a short effort. With a morning readiness score of 76 (High), the session was appropriately easy and did not add unnecessary fatigue. No compliance issues or unexpected drift were evident.
 - **Malolos Running** — 5.01km · 26:14 · 5:14/km · HR 171/180 max
   - TE: VO2 Max (High Aerobic) · aerobic 3.9 · anaerobic 0.2
@@ -28,49 +49,41 @@
   - MS: 0.20k @ 5:00 139bpm 0.93m 182spm 240ms 7.4cm 310w
   - 🧠 The main set was three 20‑second reps at 5:41, 4:55 and 4:45 /​km, yielding an average rep pace of 5:07 /​km—well inside the VO2max range rather than a sub‑threshold warm‑up. Heart‑rate fell 22 bpm across the reps while stamina dropped from 99 % to a low of 90 %, reflected by a +40 % pace‑efficiency drift and a noticeable fatigue signal despite the short work. With an acute load of 670 and a post‑exercise readiness score
 
-## Next Session
-- **Planned:** Sun, Nov 29 — 6k very easy or rest, no hills
-- **Recommendation:** Proceed as planned
-- **Reason:** last-night HRV is below the balanced band.
-- **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
-
-- *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
-
 ## Load & Trends
 
-- **ACWR:** 1.0 (Optimal) — acute 670 / chronic 638 (chronic range 510.4–957)
-- **7-day volume:** 35.71km vs 28-day avg 40.3km (-11%)
-- **Running tolerance:** 69.5% (Medium) — 35.7km of 65.3km weekly cap, acute impact load 45.4
-- **Aerobic Low:** 1111.1 (target 600–1144 — in range)
+- **ACWR:** 0.9 (Optimal) — acute 558 / chronic 617 (chronic range 493.6–925.5)
+- **7-day volume:** 27.66km vs 28-day avg 40.3km (-31%)
+- **Running tolerance:** 59.9% (Medium) — 27.7km of 65.3km weekly cap, acute impact load 39.1
+- **Aerobic Low:** 1089.6 (target 600–1144 — in range)
 - **Aerobic High:** 1314.9 (target 922–1466 — in range)
 - ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
-- ⚠️ **Sleep (7d avg):** 6h31, 5/7 nights below need, trending up
-- **RHR (7d avg):** 57.1, trending down
-- **HRV:** trending flat
+- ⚠️ **Sleep (7d avg):** 6h23, 6/7 nights below need, trending up
+- **RHR (7d avg):** 57.3, trending down
+- **HRV:** trending up
 
-## This Week (Nov 22–28)
+## This Week (Nov 23–29)
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| S | BHM W9: Run + Hills/BHM W9: Run | 8.1k · 1:04:07 | 75 |
 | M | Strength A - Lite | 23:22 | 2 |
 | T | 2x8min Thr | 6k · 40:17 | 118 |
 | W | Malolos Run | 6k · 45:05 | 59 |
 | T | Run + Strides/Hills | 6k · 43:39 | 94 |
 | F | Rest | — | — |
 | S | Guiguinto Run/Malolos Run/TT Warm Up | 9.6k · 1:01:43 | 256 |
+| S | Rest | — | — |
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 9 | 35.71 km | 4:38:13 | 603.2 |
+| 7 | 27.66 km | 3:34:06 | 528.3 |
 
 ## Recent 4 Weeks
 _Average weekly running: 40.3 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Nov 22–28 | 35.71 km | 23 min | 603.2 |
-| Nov 15–21 | 43.15 km | 49 min | 630 |
-| Nov 8–14 | 45.29 km | 68 min | 675.3 |
-| Nov 1–7 | 37.13 km | 49 min | 626.8 |
+| Nov 23–29 | 27.66 km | 23 min | 528.3 |
+| Nov 16–22 | 44.18 km | 49 min | 625.4 |
+| Nov 9–15 | 44.29 km | 68 min | 669.5 |
+| Nov 2–8 | 45.16 km | 49 min | 690.5 |
