@@ -19,16 +19,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Keep today as an **easy recovery run only**; skip any hill‑sprint work. If you feel unusually fatigued, you may even cut the run short or postpone it to Monday.
+**Decision** – Keep today’s *easy/recovery* run, but trim the volume and **skip the optional hill sprints**.  
 
-**Execution** –  
-- **Warm‑up:** 5‑10 min easy jog, staying < 150 bpm.  
-- **Main set:** 30–45 min at recovery pace (≈ 7:10‑7:45 /km, HR ≈ 145‑150 bpm). No intervals or hills.  
-- **Cool‑down:** 5 min light jog/walk + brief stretch.
+**Workout execution** –  
+- **Warm‑up:** 10 min easy jog (7:30‑7:45 /km) + 3‑4 dynamic leg swings.  
+- **Main set:** 30‑40 min steady easy pace (≈7:10‑7:30 /km), keeping HR ≤ 150 bpm (zone 7). No intervals or strides.  
+- **Cool‑down:** 5‑10 min relaxed jog + light stretching.  
 
-**Readiness rationale** – Your low readiness score stems mainly from **poor sleep (5.4 h)** and moderate recovery hours. HRV is balanced and ACWR is optimal (0.9), and resting HR is low (57 bpm), so your cardiovascular system is not overstressed, but the sleep deficit suggests a conservative effort.
-
-**In‑session guardrails** – Keep RPE ≤ 3/10 and HR ≤
+**Readiness rationale** – Your sleep was only 5.4 h (score 75 → “moderate”), which drives today’s low readiness score (43). HRV is balanced and resting HR (57 bpm) is normal, and ACWR is optimal, so you’re
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
