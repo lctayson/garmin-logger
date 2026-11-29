@@ -17,7 +17,7 @@
   - TE: Aerobic Base · aerobic 2.9 · anaerobic 0
   - MS: 6.03k @ 7:11 140bpm 0.82m 168spm 276ms 8.0cm 246w
   - Readiness 43 → 42 (Focus On Sleep Patterns) · Recovery 1d 2h 28m
-  - 🧠 The six‑rep main set stayed firmly in the easy‑aerobic zone (overall average 7:12 /km, rep HR climbing from 124 bpm to 149 bpm) and showed a modest negative pace drift (7:37 → 7:03 /km) rather than any loss of speed. With an aerobic training effect of 2.9 and zero anaerobic contribution, the session delivered the intended low‑intensity stimulus for a Wednesday easy run without exceeding sub‑threshold thresholds. Given the low readiness score (43) driven by sleep deficits, the modest load (75 AU) and a body‑battery drop of –10 pts suggest the workout was appropriately conservative for today’s recovery state.
+  - 🧠 The 6‑rep main set was essentially a continuous easy run, with paces sliding from 7:37 km⁻¹ early to 7:03 km⁻¹ at the end and heart rate rising from 124 bpm to 149 bpm, keeping the effort within the prescribed easy‑aerobic zone (≈6:40–7:15 km⁻¹, ≤155 bpm). The modest negative pace drift and gradual HR increase are typical of a well‑executed sub‑threshold/easy day, and the training‑effect output (Aerobic 2.9, Anaerobic 0) confirms the session delivered only aerobic base work. With a low morning readiness score (43) and a moderate load of 75 AU, the volume was appropriate and did
 
 ## Next Session
 - **Planned:** Mon, Nov 30 — Strength A
