@@ -387,7 +387,7 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The six‑rep main set drifted from a 7:37 /km start to a 7:03 /km finish, with the average rep pace of",
+      "ai_analysis": "The six‑rep main set stayed firmly in the easy‑aerobic zone (7:37 → 7:03 min/km, average 7:12 min/km) with heart‑rate climbing from 124 to 149 bpm, matching the prescribed Wednesday easy run intensity. The modest stamina dip (97 → 83) and a purely aerobic training effect (2.9 AEROBIC_BASE, 0 ANAEROBIC) confirm the session delivered the expected low‑load stimulus despite a low morning readiness score of 43.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]

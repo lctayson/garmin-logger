@@ -17,7 +17,7 @@
   - TE: Aerobic Base · aerobic 2.9 · anaerobic 0
   - MS: 6.03k @ 7:11 140bpm 0.82m 168spm 276ms 8.0cm 246w
   - Readiness 43 → 42 (Focus On Sleep Patterns) · Recovery 1d 2h 28m
-  - 🧠 The six‑rep main set drifted from a 7:37 /km start to a 7:03 /km finish, with the average rep pace of
+  - 🧠 The six‑rep main set stayed firmly in the easy‑aerobic zone (7:37 → 7:03 min/km, average 7:12 min/km) with heart‑rate climbing from 124 to 149 bpm, matching the prescribed Wednesday easy run intensity. The modest stamina dip (97 → 83) and a purely aerobic training effect (2.9 AEROBIC_BASE, 0 ANAEROBIC) confirm the session delivered the expected low‑load stimulus despite a low morning readiness score of 43.
 
 ## Next Session
 - **Planned:** Mon, Nov 30 — Strength A
