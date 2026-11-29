@@ -17,7 +17,7 @@
   - TE: Aerobic Base · aerobic 2.9 · anaerobic 0
   - MS: 6.03k @ 7:11 140bpm 0.82m 168spm 276ms 8.0cm 246w
   - Readiness 43 → 42 (Focus On Sleep Patterns) · Recovery 1d 2h 28m
-  - 🧠 The six‑rep main set stayed solidly in the easy aerobic zone (HR 124‑149 bpm, well under your LTHR of 171) and produced a clear negative‑split trend, dropping from 7:37 to 7:03 /km—a roughly 5 % pace improvement across the run. The aerobic‑base training effect (2.9) and the absence of any anaerobic score confirm the session behaved as a low‑intensity endurance effort, with stamina dipping from 97 % to 83 % indicating a moderate fatigue cost. Given a “Low” readiness score of 43 driven by sleep deficits, you may want to prioritize recovery (extra sleep or a lighter day) before the next quality Thursday session.
+  - 🧠 The six‑rep main set drifted from a 7:37 /km start to a 7:03 /km finish, with the average rep pace of
 
 ## Next Session
 - **Planned:** Mon, Nov 30 — Strength A

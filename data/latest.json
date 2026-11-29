@@ -56,6 +56,25 @@
           "recovery_time_change": "NO_CHANGE_SLEEP"
         },
         {
+          "timestamp_local": "2026-11-29T15:53:27.0",
+          "context": "UPDATE_REALTIME_VARIABLES",
+          "score": 59,
+          "feedback": "BOOSTED_BY_NAPPING",
+          "recovery_minutes": 941,
+          "acute_load": 654,
+          "recovery_time_change": "NAP",
+          "factor_overrides": {
+            "recovery_time": {
+              "percent": 75,
+              "feedback": "Good"
+            },
+            "acwr": {
+              "percent": 90,
+              "feedback": "Good"
+            }
+          }
+        },
+        {
           "timestamp_local": "2026-11-29T07:00:17.0",
           "context": "AFTER_POST_EXERCISE_RESET",
           "score": 42,
@@ -84,7 +103,7 @@
       "sleep_history_adjustment": "No Change",
       "hrv_adjustment": "No Change",
       "nap_adjustment": "No Change",
-      "next_need_hours": 7.67
+      "next_need_hours": 6.5
     },
     "previous_day_nap": null
   },
@@ -109,7 +128,14 @@
       "rem": 0.63,
       "awake": 0.23
     },
-    "total_steps": 9333
+    "total_steps": 9464,
+    "naps": [
+      {
+        "start": "2026-11-29T06:22:12",
+        "end": "2026-11-29T07:51:12",
+        "duration_min": 89.0
+      }
+    ]
   },
   "training_status": {
     "status": "Maintaining 2",
@@ -956,8 +982,8 @@
     },
     {
       "date": "2026-11-29",
-      "charged": 60,
-      "drained": 30,
+      "charged": 64,
+      "drained": 53,
       "high": 74,
       "low": 14
     }
