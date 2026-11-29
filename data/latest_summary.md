@@ -19,17 +19,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision:** Proceed with today’s planned **Strength A (power/hip‑extension) session** – the readiness data (moderate score, balanced HRV, low resting HR, good sleep & ACWR) shows you’re recovered enough for a quality strength workout.
+**Decision** – Proceed with today’s scheduled **Strength A (power/hip‑extension) session**. All readiness markers are in the “good/very good” range (HRV balanced, resting HR 56 bpm, sleep 7.6 h, ACWR 0.9 optimal), and the overall score (72 – moderate) is still consistent with “Recovered and Ready”.
 
-**Execution:**  
-- **Warm‑up:** 5‑7 min of light cardio (easy jog or bike) + dynamic hip‑mobility drills (leg swings, hip circles, body‑weight glute bridges).  
-- **Main set:** Follow the Strength A prescription in the plan (e.g., hip‑thrusts, single‑leg Romanian dead‑lifts, kettlebell swings, etc.) with the prescribed reps/loads – keep the tempo controlled and focus on explosive hip extension.  
-- **Recovery:** 60‑90 s between sets; if you feel excessive heart‑rate elevation (> 150 bpm) or joint fatigue, lengthen rest by 30 s.  
-- **Cool‑down:** 5 min of light stretching/foam‑rolling for glutes, hamstrings, and hip flexors.
+**Execution** – - **Warm‑up**: 5‑10 min dynamic mobility (leg swings, hip circles, walking lunges).  
+- **Main set**: Follow your usual Strength A prescription (e.g., 3‑4 × 8‑12 reps of hip thrusts, single‑leg RDLs, glute bridges, plus core/hip‑stability work). Keep the load moderate‑heavy; aim for 2‑3 RPE 7‑8 on the last set.  
+- **Cool‑down**: 5 min light mobility & static stretching for hips, hamstrings, and lower back.
 
-**Readiness rationale:**  
-- Resting HR 56 bpm and HRV 53 ms (above 7‑day avg) indicate strong autonomic recovery.  
-- Sleep 7.6 h with an 83 score and “Good” recovery‑time
+**Readiness rationale** – Sleep quality (score 83) and quantity are solid; HRV is at or above your 7‑day average (53 ms vs 50 ms) and flagged “balanced”.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
