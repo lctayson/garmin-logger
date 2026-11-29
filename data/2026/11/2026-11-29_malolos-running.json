@@ -387,7 +387,7 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The six work reps stayed within the easy‑aerobic zone (7:37 → 7:03 min/km) while heart rate rose steadily from 124 bpm to 149 bpm, indicating a gradual warm‑up rather than any VO2‑max or threshold stimulus. The negative pace drift (fastest rep 7:03 km vs. first rep 7:37 km) aligns with the expected pacing pattern for a Wednesday easy run, and the training‑effect score of 2.9 AEROBIC_BASE confirms the session delivered only base maintenance. With a morning readiness score of 43 (Low) and an acute load of 654 AU, the modest load (75 AU) and body‑battery drop of –10 pts suggest the workout was well‑matched to today’s limited recovery capacity.",
+      "ai_analysis": "The six‑rep main set was essentially a continuous 43‑minute run that stayed in the easy‑aerobic zone, with rep paces tightening from 7:37 /km to 7:03 /km while average HR rose steadily from 124 bpm to 149 bpm, ending at a time‑weighted 140 bpm—exactly the range you target for recovery/steady aerobic work. The aerobic training effect of 2.9 and the “NO ANAEROBIC BENEFIT” label confirm the session delivered the intended low‑intensity stimulus, and the modest –10 body‑battery impact aligns with the low readiness score (43) and the 14‑point drop in stamina (97 → 83). No deviation from the prescribed easy‑run intensity is evident, but the low readiness suggests you may want to prioritize sleep before the next quality session.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
