@@ -17,7 +17,7 @@
   - TE: Aerobic Base · aerobic 2.9 · anaerobic 0
   - MS: 6.03k @ 7:11 140bpm 0.82m 168spm 276ms 8.0cm 246w
   - Readiness 43 → 42 (Focus On Sleep Patterns) · Recovery 1d 2h 28m
-  - 🧠 The six‑rep main set was essentially a continuous easy run (average rep pace 7:12 /km, HR 124–149 bpm), staying within the prescribed easy aerobic zone (≈6:40‑7:15 /km, ≤155 bpm) and delivering only an aerobic‑base training effect (AE 2.9, no anaerobic load). Pace drift was positive – the early rep at 7:37 /km tightened to 7:03 /km by the final rep – indicating the athlete settled into the target effort rather than fading. Stamina fell from 97 → 83 and the overall load was moderate (75 AU), which is appropriate for a bridge‑phase easy day, but the low readiness score (43, “Low”) and sub‑optimal sleep suggest prioritising recovery before the next quality session.
+  - 🧠 The six‑rep main set stayed solidly in the easy aerobic zone (HR 124‑149 bpm, well under your LTHR of 171) and produced a clear negative‑split trend, dropping from 7:37 to 7:03 /km—a roughly 5 % pace improvement across the run. The aerobic‑base training effect (2.9) and the absence of any anaerobic score confirm the session behaved as a low‑intensity endurance effort, with stamina dipping from 97 % to 83 % indicating a moderate fatigue cost. Given a “Low” readiness score of 43 driven by sleep deficits, you may want to prioritize recovery (extra sleep or a lighter day) before the next quality Thursday session.
 
 ## Next Session
 - **Planned:** Mon, Nov 30 — Strength A
