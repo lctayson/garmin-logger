@@ -1,8 +1,15 @@
 # Daily Check — 2026-11-30
 
-## Readiness: -/100
+## Readiness: 72/100 (Moderate)
+> Recovered And Ready
 
+- **VO₂max:** 45.1 ml/kg/min (Garmin precise)
 - **RHR:** 56 bpm (7d avg: 56.9 bpm, trending down)
+- **HRV:** 53ms (7d avg: 50ms) · within 47–58ms
+- **Sleep:** 7h38 / 6h30 need (1h08 over) · score 83 · 7d avg 6h53 · 3/7 nights below need
+- **Recovery remaining:** 0h48
+- ⚠️ **Limiter:** Sleep History (61%)
+- **Also soft:** Stress History
 
 ## Today's Session
 - **Planned:** Mon, Nov 30 — Strength A
@@ -12,18 +19,17 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Strength A (power/hip‑extension)** session.  
+**Decision:** Proceed with today’s planned **Strength A (power/hip‑extension) session** – the readiness data (moderate score, balanced HRV, low resting HR, good sleep & ACWR) shows you’re recovered enough for a quality strength workout.
 
-**Workout execution** –   
-- **Warm‑up**: 10 min easy jog or bike + dynamic lower‑body moves (leg swings, walking lunges).  
-- **Main set**: Power‑focused hip‑extension circuit (e.g., 3 × 8 × hip thrusts, single‑leg glute bridges, kettlebell swings), resting 60‑90 s between sets.  
-- **Cool‑down**: 5 min light mobility work (foam roll hips/quads, static stretches).  
+**Execution:**  
+- **Warm‑up:** 5‑7 min of light cardio (easy jog or bike) + dynamic hip‑mobility drills (leg swings, hip circles, body‑weight glute bridges).  
+- **Main set:** Follow the Strength A prescription in the plan (e.g., hip‑thrusts, single‑leg Romanian dead‑lifts, kettlebell swings, etc.) with the prescribed reps/loads – keep the tempo controlled and focus on explosive hip extension.  
+- **Recovery:** 60‑90 s between sets; if you feel excessive heart‑rate elevation (> 150 bpm) or joint fatigue, lengthen rest by 30 s.  
+- **Cool‑down:** 5 min of light stretching/foam‑rolling for glutes, hamstrings, and hip flexors.
 
-**Readiness rationale** – Resting HR = 56 bpm, well below your typical baseline → indicates good autonomic recovery. No sleep, HRV, or load flags are present, so there’s no evidence of acute fatigue or overload.  
-
-**In‑session guardrails** – Watch for any sudden spikes in HR or joint discomfort; if HR climbs > 150 bpm during the warm‑up or form breaks down, cut the load or switch to lighter resistance. Keep the session effort moderate; if you feel unusually heavy‑legged, stop after the first circuit and resume tomorrow’s strength work.  
-
-*If pain, illness, or abnormal symptoms appear, skip the session and focus on recovery.*
+**Readiness rationale:**  
+- Resting HR 56 bpm and HRV 53 ms (above 7‑day avg) indicate strong autonomic recovery.  
+- Sleep 7.6 h with an 83 score and “Good” recovery‑time
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -37,9 +43,14 @@ _Most recent activity (2026-11-29):_
 
 ## Load & Trends
 
+- **ACWR:** 0.9 (Optimal) — acute 551 / chronic 611 (chronic range 488.8–916.5)
 - **7-day volume:** 33.69km vs 28-day avg 41.8km (-19%)
 - **Running tolerance:** 59.7% (Medium) — 33.7km of 65.3km weekly cap, acute impact load 39
-- **Sleep (7d avg):** 6h45, 3/7 nights below need, trending up
+- ⚠️ **Aerobic Low:** 1159.7 (target 600–1144 — +16 over)
+- **Aerobic High:** 1314.9 (target 922–1466 — in range)
+- ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
+- ⚠️ **Load focus:** Anaerobic Shortage
+- **Sleep (7d avg):** 6h53, 3/7 nights below need, trending up
 - **RHR (7d avg):** 56.9, trending down
 - **HRV:** trending up
 
