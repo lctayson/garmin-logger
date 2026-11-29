@@ -17,7 +17,7 @@
   - TE: Aerobic Base · aerobic 2.9 · anaerobic 0
   - MS: 6.03k @ 7:11 140bpm 0.82m 168spm 276ms 8.0cm 246w
   - Readiness 43 → 42 (Focus On Sleep Patterns) · Recovery 1d 2h 28m
-  - 🧠 The 6‑rep main set was essentially a continuous easy run, with paces sliding from 7:37 km⁻¹ early to 7:03 km⁻¹ at the end and heart rate rising from 124 bpm to 149 bpm, keeping the effort within the prescribed easy‑aerobic zone (≈6:40–7:15 km⁻¹, ≤155 bpm). The modest negative pace drift and gradual HR increase are typical of a well‑executed sub‑threshold/easy day, and the training‑effect output (Aerobic 2.9, Anaerobic 0) confirms the session delivered only aerobic base work. With a low morning readiness score (43) and a moderate load of 75 AU, the volume was appropriate and did
+  - 🧠 The six‑rep main set was essentially an easy‑aerobic run: average pace 7:12 /km (range 7:37 – 7:03) and HR climbing from 124 to 149 bpm stay well below the sub‑threshold zone (≈5:20 /km, ~158‑168 bpm). Consequently the training effect registers only aerobic‑base maintenance (2.9 AEROBIC, 0 ANAEROBIC) and the modest 75‑load aligns with the low‑readiness score (43) without indicating overload. The gradual pace drop across reps shows a slight forward‑progressive effort, but the session still falls short of the Tuesday sub‑threshold target needed for VO2 stimulus in the bridge phase. Given today’s low sleep‑recovery score, the easy intensity was appropriate and likely helped preserve stamina (97 → 83) without adding fatigue.
 
 ## Next Session
 - **Planned:** Mon, Nov 30 — Strength A
