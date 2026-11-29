@@ -17,7 +17,7 @@
   - TE: Aerobic Base · aerobic 2.9 · anaerobic 0
   - MS: 6.03k @ 7:11 140bpm 0.82m 168spm 276ms 8.0cm 246w
   - Readiness 43 → 42 (Focus On Sleep Patterns) · Recovery 1d 2h 28m
-  - 🧠 The six‑rep main set was essentially a continuous 43‑minute run that stayed in the easy‑aerobic zone, with rep paces tightening from 7:37 /km to 7:03 /km while average HR rose steadily from 124 bpm to 149 bpm, ending at a time‑weighted 140 bpm—exactly the range you target for recovery/steady aerobic work. The aerobic training effect of 2.9 and the “NO ANAEROBIC BENEFIT” label confirm the session delivered the intended low‑intensity stimulus, and the modest –10 body‑battery impact aligns with the low readiness score (43) and the 14‑point drop in stamina (97 → 83). No deviation from the prescribed easy‑run intensity is evident, but the low readiness suggests you may want to prioritize sleep before the next quality session.
+  - 🧠 The six‑rep main set stayed solidly in the easy‑aerobic zone (average rep pace 7:12 /km, HR climbing from 124 bpm to 149 bpm), matching the Wednesday easy‑run prescription and showing the expected gradual warm‑up drift. Stamina fell from 97 % to 83 % and the aerobic training effect was modest (2.9 AEROBIC_BASE), which aligns with the intended low‑load stimulus despite a low readiness score (43) and a modest acute load of 654 acwr. No anaerobic stimulus was present, so the session was a clean execution of the planned easy effort.
 
 ## Next Session
 - **Planned:** Mon, Nov 30 — Strength A
