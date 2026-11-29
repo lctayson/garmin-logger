@@ -17,7 +17,7 @@
   - TE: Aerobic Base · aerobic 2.9 · anaerobic 0
   - MS: 6.03k @ 7:11 140bpm 0.82m 168spm 276ms 8.0cm 246w
   - Readiness 43 → 42 (Focus On Sleep Patterns) · Recovery 1d 2h 28m
-  - 🧠 The six‑rep main set held a fairly consistent sub‑threshold pace, tightening from 7:37 for the first rep to 7:03 for the last (average 7:12) while heart rate rose steadily from 124 bpm to 149 bpm, showing a smooth physiological progression rather than a sudden spike. Stamina dipped from 97 % at the start to 83 % by the end, which aligns with the modest aerobic load (2.9 AEROBIC_BASE) and the modest body‑battery impact (‑10). Your morning readiness was low (score 43, “Low”) and the afternoon napping boosted the realtime score, but the dip in stamina appears to be a normal response to the work rather than a sign of overreaching. Overall, the session met the bridge‑phase sub‑threshold intent without any evident execution shortfall.
+  - 🧠 The main set was a single 6‑km continuous block (6 reps) whose pace improved from 7:37 to 7:03 min/km while average HR rose from 124 to 149 bpm, keeping the effort squarely in the prescribed easy‑aerobic zone (≈6:40–7:15 min/km, 145–155 bpm). The training‑effect score
 
 ## Next Session
 - **Planned:** Mon, Nov 30 — Strength A
