@@ -19,13 +19,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Strength A (power/hip‑extension) session**. All readiness markers are in the “good/very good” range (HRV balanced, resting HR 56 bpm, sleep 7.6 h, ACWR 0.9 optimal), and the overall score (72 – moderate) is still consistent with “Recovered and Ready”.
+**Decision** – Proceed with today’s scheduled **Strength A (hip‑extension/power)** session; the readiness profile shows good sleep, balanced HRV (53 ms vs 50 ms 7‑day avg) and an optimal ACWR (0.9), all indicating you’re recovered enough for strength work.
 
-**Execution** – - **Warm‑up**: 5‑10 min dynamic mobility (leg swings, hip circles, walking lunges).  
-- **Main set**: Follow your usual Strength A prescription (e.g., 3‑4 × 8‑12 reps of hip thrusts, single‑leg RDLs, glute bridges, plus core/hip‑stability work). Keep the load moderate‑heavy; aim for 2‑3 RPE 7‑8 on the last set.  
-- **Cool‑down**: 5 min light mobility & static stretching for hips, hamstrings, and lower back.
+**Execution** – 1️⃣ Warm‑up: 5‑10 min of dynamic mobility (leg swings, hip circles, light body‑weight glute bridges).  
+2️⃣ Main set: follow the exact Strength A prescription (hip‑extension focused lifts, prescribed reps/loads – e.g., single‑leg deadlifts, kettlebell swings, hip thrusts).  
+3️⃣ Rest intervals: use the programmed rest (usually 60‑90 s between sets) to keep intensity high but safe.  
+4️⃣ Cool‑down: 5 min of light stretching/foam‑rolling for hips and hamstrings.
 
-**Readiness rationale** – Sleep quality (score 83) and quantity are solid; HRV is at or above your 7‑day average (53 ms vs 50 ms) and flagged “balanced”.
+**Readiness rationale** – Resting HR 56 bpm and HRV in the “Very
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
