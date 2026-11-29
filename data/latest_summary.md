@@ -19,13 +19,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Monday Strength A** (hip‑extension/ power) session; no need to downgrade or swap to recovery.  
+**Decision** – Proceed with today’s scheduled **Monday Strength A (power/hip‑extension)** session. Your readiness is “Recovered and Ready” (score 72), HRV is balanced, resting HR is low (56 bpm), and ACWR is in the optimal range (0.9).
 
-**Workout execution** – 1) Warm‑up: 5 min easy jog or bike + dynamic hip‑mobility (leg swings, glute bridges, walking lunges). 2) Main set: follow the prescribed Strength A circuit (e.g., hip thrusts, single‑leg dead‑lifts, kettlebell swings, core‑stability work) with the programmed reps/sets and load. 3) Cool‑down: 5 min light mobility/foam‑roll and gentle stretch of glutes, hamstrings, and hip flexors.  
+**Workout execution** – Follow the exact Strength A routine you have programmed (warm‑up, main‑set, cool‑down).  
+- **Warm‑up:** 5‑10 min of dynamic mobility (leg swings, glute bridges, light band work).  
+- **Main set:** Perform the prescribed power/hip‑extension exercises (e.g., barbell hip thrusts, single‑leg Romanian deadlifts, kettlebell swings) with the set‑/rep scheme listed in your plan.  
+- **Cool‑down:** 5 min of gentle stretching and foam‑rolling for hips and hamstrings.
 
-**Readiness rationale** – Sleep 7.6 h (score 83) and balanced HRV (53 ms, 100 % of baseline) indicate good recovery; resting HR 56 bpm is low, and ACWR 0.9 is in the optimal zone. Load is modest (acute 551 vs chronic 611), and the “Recovered & Ready” feedback aligns with proceeding at full strength. No single metric flags concern.  
-
-**In
+**Readiness rationale** – Sleep 7.6 h (good score 83) and a modest sleep‑history rating give you solid recovery. HRV 53 ms (above 7‑day avg) and a resting HR of 56 bpm indicate low sympathetic stress. Load metrics (acute 551, chronic 611, ACWR 0.9) are in the “Optimal” band, so today’s strength load
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
