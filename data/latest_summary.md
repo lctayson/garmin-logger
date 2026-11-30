@@ -19,14 +19,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Monday Strength A (power/hip‑extension)** session. Your readiness is “Recovered and Ready” (score 72), HRV is balanced, resting HR is low (56 bpm), and ACWR is in the optimal range (0.9).
+**Decision** – Proceed with today’s scheduled **Strength A (hip‑extension/power) session**; the readiness data shows solid recovery, so no need to swap for extra rest.  
 
-**Workout execution** – Follow the exact Strength A routine you have programmed (warm‑up, main‑set, cool‑down).  
-- **Warm‑up:** 5‑10 min of dynamic mobility (leg swings, glute bridges, light band work).  
-- **Main set:** Perform the prescribed power/hip‑extension exercises (e.g., barbell hip thrusts, single‑leg Romanian deadlifts, kettlebell swings) with the set‑/rep scheme listed in your plan.  
-- **Cool‑down:** 5 min of gentle stretching and foam‑rolling for hips and hamstrings.
-
-**Readiness rationale** – Sleep 7.6 h (good score 83) and a modest sleep‑history rating give you solid recovery. HRV 53 ms (above 7‑day avg) and a resting HR of 56 bpm indicate low sympathetic stress. Load metrics (acute 551, chronic 611, ACWR 0.9) are in the “Optimal” band, so today’s strength load
+**Workout execution** – - **Warm‑up:** 5‑10 min of easy jog or bike + dynamic leg drills (leg swings, walking lunges, glute activation).  
+- **Main set (typical Strength A):** 3‑4 sets of hip‑thrusts, single‑leg glute bridges, and reverse‑hyper
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
