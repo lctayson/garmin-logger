@@ -11,39 +11,27 @@
 - ⚠️ **Limiter:** Sleep History (61%)
 - **Also soft:** Stress History
 
-## Today's Session
-- **Planned:** Mon, Nov 30 — Strength A
+## Today's Workout
+
+- **Mon Strength A** — 0.0km · 26:23 · HR 92/112 max
+  - TE: Aerobic Base · aerobic 0.2 · anaerobic 0
+  - Readiness 72 → 81 (Energizing Nap) · Recovery 0h
+  - 🧠 The Monday Strength‑A session was completed in 26 min 23 s with an average HR of 92 bpm, yielding a negligible aerobic training effect (0.2 AE) and a very low load (3 AU). Your morning readiness was “Moderate” (score 72) but rose to 81 after the workout, reflecting the small “energizing nap” boost noted in the post‑exercise snapshot. Execution matches the prescribed strength day, and the modest aerobic stimulus is appropriate for this phase without adding unnecessary fatigue.
+
+## Next Session
+- **Planned:** Tue, Dec 1 — 6k as 2×8min SUT @ TT-based band (~5:28-5:32); 2min walk-jog ≤168bpm (easy 6k if recovery flagged)
 - **Recommendation:** Proceed as planned
 - **Reason:** Available readiness, recovery-trend, and load indicators do not show a combination of major warnings.
 - **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
 
-### 🧠 AI Coaching Guidance
-
-**Decision:** Proceed with today’s planned **Strength A (power/hip‑extension)** session – the readiness profile is solid (balanced HRV, low resting HR, good sleep, ACWR 0.9 optimal).  
-
-**Workout execution:**  
-- **Warm‑up (5‑8 min):** light jog or bike + dynamic drills (leg swings, walking lunges, hip circles).  
-- **Main set:** 3 × 8‑10 reps each – single‑leg hip thrusts, Bulgarian split‑squats, kettlebell dead‑lifts; finish with 2 × 30‑sec planks. Keep rest 60‑90 s between sets; focus on explosive hip drive, not max load.  
-- **Cool‑down (3‑5 min):** gentle stretch of glutes, hamstrings, quads; foam‑roll calves if needed.  
-
-**Readiness rationale:** Resting HR 56 (below baseline)
-
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
-
-## Latest Activity
-
-_Most recent activity (2026-11-29):_
-- **Malolos Running** — 6.03km · 43:19 · 7:11/km · HR 140/152 max
-  - TE: Aerobic Base · aerobic 2.9 · anaerobic 0
-  - MS: 6.03k @ 7:11 140bpm 0.82m 168spm 276ms 8.0cm 246w
-  - 🧠 The main set was a single 6‑km continuous block (6 reps) whose pace improved from 7:37 to 7:03 min/km while average HR rose from 124 to 149 bpm, keeping the effort squarely in the prescribed easy‑aerobic zone (≈6:40–7:15 min/km, 145–155 bpm). The training‑effect score
 
 ## Load & Trends
 
-- **ACWR:** 0.9 (Optimal) — acute 551 / chronic 611 (chronic range 488.8–916.5)
+- **ACWR:** 0.9 (Optimal) — acute 555 / chronic 612 (chronic range 489.6–918)
 - **7-day volume:** 33.69km vs 28-day avg 41.8km (-19%)
 - **Running tolerance:** 59.7% (Medium) — 33.7km of 65.3km weekly cap, acute impact load 39
-- ⚠️ **Aerobic Low:** 1159.7 (target 600–1144 — +16 over)
+- ⚠️ **Aerobic Low:** 1162.8 (target 600–1144 — +19 over)
 - **Aerobic High:** 1314.9 (target 922–1466 — in range)
 - ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
@@ -61,18 +49,18 @@ _Most recent activity (2026-11-29):_
 | F | Rest | — | — |
 | S | Guiguinto Run/Malolos Run/TT Warm Up | 9.6k · 1:01:43 | 256 |
 | S | Malolos Run | 6k · 43:19 | 75 |
-| M | Rest | — | — |
+| M | Strength A | 26:23 | 3 |
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 7 | 33.69 km | 3:54:03 | 601.2 |
+| 8 | 33.69 km | 4:20:26 | 604.2 |
 
 ## Recent 4 Weeks
 _Average weekly running: 41.8 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Nov 24–30 | 33.69 km | — | 601.2 |
+| Nov 24–30 | 33.69 km | 26 min | 604.2 |
 | Nov 17–23 | 44.18 km | 46 min | 620.4 |
 | Nov 10–16 | 44.29 km | 50 min | 673.3 |
 | Nov 3–9 | 45.16 km | 66 min | 689 |

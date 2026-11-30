@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-30",
+  "units": {
+    "distance": "km",
+    "pace": "min/km",
+    "elevation": "m",
+    "stride_length": "m",
+    "vertical_oscillation": "cm",
+    "temperature": "°C",
+    "wind_speed": "m/s",
+    "precipitation": "mm"
+  },
+  "activities": [
+    {
+      "name": "Mon Strength A",
+      "activity_id": 25244049757,
+      "type": "strength_training",
+      "distance": 0.0,
+      "time": "26:23",
+      "elapsed_time": "26:23",
+      "moving_time": "16:07",
+      "avg_hr": 92.0,
+      "max_hr": 112,
+      "recovery_hr": 27,
+      "load": 3.0,
+      "start_time_local": "2026-11-30T19:05:27.0",
+      "training_effect": {
+        "label": "AEROBIC_BASE",
+        "aerobic": 0.2,
+        "aerobic_message": "MINOR_AEROBIC_BENEFIT",
+        "anaerobic": 0.0,
+        "anaerobic_message": "NO_ANAEROBIC_BENEFIT"
+      },
+      "body_battery_impact": -3.0,
+      "splits": {
+        "columns": [
+          "step_type",
+          "lap",
+          "time",
+          "elapsed_time",
+          "avg_pace",
+          "avg_gap",
+          "avg_hr",
+          "max_hr",
+          "start_hr",
+          "min_hr",
+          "end_hr",
+          "avg_run_cadence",
+          "best_pace",
+          "max_run_cadence",
+          "moving_time",
+          "avg_moving_pace",
+          "distance",
+          "elevation_gain",
+          "elevation_loss",
+          "stride_length",
+          "avg_vertical_oscillation",
+          "avg_ground_contact_time",
+          "normalized_power",
+          "avg_power",
+          "max_power",
+          "avg_vertical_ratio",
+          "workout_step_index",
+          "workout_compliance_pct"
+        ],
+        "data": [
+          [
+            null,
+            1,
+            "26:23",
+            "26:23",
+            null,
+            null,
+            92.0,
+            112.0,
+            76,
+            71,
+            109,
+            null,
+            null,
+            null,
+            "16:07",
+            null,
+            0.0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
+      },
+      "hr_zones": {
+        "columns": [
+          "zone",
+          "range",
+          "time",
+          "percent"
+        ],
+        "data": [
+          [
+            "Zone 1 - Warm Up",
+            "59-144 bpm",
+            "26:02",
+            100
+          ],
+          [
+            "Zone 2 - Easy",
+            "145-153 bpm",
+            "0:00",
+            0
+          ],
+          [
+            "Zone 3 - Aerobic",
+            "154-161 bpm",
+            "0:00",
+            0
+          ],
+          [
+            "Zone 4 - Threshold",
+            "162-170 bpm",
+            "0:00",
+            0
+          ],
+          [
+            "Zone 5 - Maximum",
+            ">170 bpm",
+            "0:00",
+            0
+          ]
+        ]
+      },
+      "lap_count": 1,
+      "ai_analysis": "The Monday Strength‑A session was completed in 26 min 23 s with an average HR of 92 bpm, yielding a negligible aerobic training effect (0.2 AE) and a very low load (3 AU). Your morning readiness was “Moderate” (score 72) but rose to 81 after the workout, reflecting the small “energizing nap” boost noted in the post‑exercise snapshot. Execution matches the prescribed strength day, and the modest aerobic stimulus is appropriate for this phase without adding unnecessary fatigue.",
+      "ai_analysis_provider": "groq:openai/gpt-oss-120b"
+    }
+  ]
+}
