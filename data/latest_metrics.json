@@ -46,7 +46,7 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "**Decision** – Proceed with today’s scheduled **Strength A (power/hip‑extension)** session; the readiness score (72 / “Recovered and Ready”), balanced HRV, low resting HR (56 bpm) and optimal ACWR (0.9) all indicate you’re in a good state to train.\n\n**Workout execution** – 1️⃣ Dynamic warm‑up (5‑8 min): leg swings, walking lunges, hip circles, light band‑pull‑aparts.  \n2️⃣ Main strength block (3 × 5 reps per exercise, RPE 6‑7): hip thrusts, single‑leg Romanian dead‑lifts, kettlebell swings, Bulgarian split‑squats. Rest ~90‑120 s between sets.  \n3️⃣ Cool‑down (5 min): static hip‑flexor/",
+    "ai_analysis": "**Decision** – Proceed with today’s planned **Strength A (power/hip‑extension)** session; no need to downgrade or swap for recovery.\n\n**Workout execution**  \n- **Warm‑up**: 5‑10 min easy jog or bike + dynamic hip‑mobility (leg swings, walking lunges, glute bridges).  \n- **Main set**: Follow the prescribed Strength A routine (hip‑extension / power moves) at a moderate‑hard effort (RPE 6‑7), keeping reps and load as written.  \n- **Recovery**: Between sets, take 60‑90 s of light active rest (marching, easy core activation).  \n- **Cool‑down**: 5 min gentle walk or bike, then static stretch/foam‑roll hips, hamstrings, quads.\n\n**Readiness rationale**  \n- Resting HR 56 bpm (low) and HRV 53",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
