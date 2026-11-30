@@ -17,6 +17,7 @@
   - Intervals: 2 work reps · pace drift -3.7% · HR +6bpm
   - MS: 2.90k @ 5:31 161bpm 1.01m 180spm 246ms 8.3cm 316w
   - Readiness 81 → 63 (Recovery In Progress) · Recovery 1d 0h 14m
+  - 🧠 Your two 8‑minute threshold reps hit the prescribed sub‑threshold window (5:20‑5:35 /km) exactly at 5:31 /km, and the time‑weighted HR of 161 bpm sits comfortably within the 158‑168 bpm zone, so the primary work was executed on target. The –3.7 % pace‑efficiency drift, together with a modest 6 bpm HR rise from the first to the second rep, shows a slight uptick in effort rather than a loss of form, and the stamina metric falling from 99 % to 75 % aligns with the expected load of a hard Tuesday session. With a morning readiness score of 81 (high) and a post‑run drop to 63 reflecting the 133.7 load, the session was appropriately demanding without flagging any acute risk.
 
 ## Next Session
 - **Planned:** Wed, Dec 2 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
