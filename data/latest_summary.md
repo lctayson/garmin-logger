@@ -19,14 +19,15 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **Monday Strength A (power/hip‑extension) session**. No red flags in the readiness data; you’re “Recovered And Ready”.
+**Decision** – Proceed with today’s planned **Strength A (power/hip‑extension)** session; no need to swap for recovery.
 
-**Workout execution** –   
-- **Warm‑up (5‑7 min):** light jog or bike + dynamic leg swings, walking lunges, glute bridges, and banded hip‑abduction drills.  
-- **Main set:** 3 × 8‑12 reps each – kettlebell swing, single‑leg RDL, banded hip thrust, and split‑squat jump (focus on explosive hip drive). Rest 60‑90 s between sets.  
-- **Cool‑down (5 min):** gentle foam‑roll hips/quads, static hip‑flexor and hamstring stretches, finish with a few deep breaths.
+**Execution** – 1️⃣ Dynamic warm‑up (5 min light jog or bike + hip‑mobility drills).  
+2️⃣ Strength A main set – follow the prescribed hip‑extension/power circuit (e.g., 3 × 8–10 reps per leg, progressive load, RPE 6‑7).  
+3️⃣ Finish with 5 min of static stretching/mobility for glutes, hamstrings, and hip flexors.
 
-**Readiness rationale** – Sleep 7.6 h, sleep‑score
+**Readiness rationale** – Score 72 (moderate) but all underlying factors are solid: resting HR 56 (low), HRV balanced & above 7‑day avg, sleep 7.6 h (score 83), ACWR 0.9 (optimal). Load metrics show you’re within the “good” window, so the body is prepared for a typical strength load.
+
+**In‑session guardrails** – If HR spikes > 160 bpm during sets, or you feel unusually heavy/fatigued, drop the load or cut reps by 25 %. Keep an eye on joint/pain cues; if any sharp discomfort appears, stop the
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
