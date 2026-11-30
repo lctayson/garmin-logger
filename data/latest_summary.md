@@ -19,16 +19,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **Strength A (power/hip‑extension)** session; no need to downgrade or swap for recovery.
+**Decision:** Proceed with today’s planned **Strength A (power/hip‑extension)** session – the readiness profile is solid (balanced HRV, low resting HR, good sleep, ACWR 0.9 optimal).  
 
-**Workout execution**  
-- **Warm‑up**: 5‑10 min easy jog or bike + dynamic hip‑mobility (leg swings, walking lunges, glute bridges).  
-- **Main set**: Follow the prescribed Strength A routine (hip‑extension / power moves) at a moderate‑hard effort (RPE 6‑7), keeping reps and load as written.  
-- **Recovery**: Between sets, take 60‑90 s of light active rest (marching, easy core activation).  
-- **Cool‑down**: 5 min gentle walk or bike, then static stretch/foam‑roll hips, hamstrings, quads.
+**Workout execution:**  
+- **Warm‑up (5‑8 min):** light jog or bike + dynamic drills (leg swings, walking lunges, hip circles).  
+- **Main set:** 3 × 8‑10 reps each – single‑leg hip thrusts, Bulgarian split‑squats, kettlebell dead‑lifts; finish with 2 × 30‑sec planks. Keep rest 60‑90 s between sets; focus on explosive hip drive, not max load.  
+- **Cool‑down (3‑5 min):** gentle stretch of glutes, hamstrings, quads; foam‑roll calves if needed.  
 
-**Readiness rationale**  
-- Resting HR 56 bpm (low) and HRV 53
+**Readiness rationale:** Resting HR 56 (below baseline)
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
