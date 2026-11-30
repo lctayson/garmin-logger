@@ -18,13 +18,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Tuesday sub‑threshold (SUT) session. All readiness metrics are solid: HRV +2 ms vs 7‑day avg, resting HR 58 bpm (low), sleep score 81, and ACWR 0.7 (low load). No red flags.
+**Decision** – Proceed with today’s planned Tuesday Sub‑Threshold (SUT) session.  
 
-**Workout execution** – 1️⃣ Warm‑up: 10 min easy jog (≈7:30 km / min) + 4 × 20‑sec strides, finish relaxed.  
-2️⃣ Main set (per bridge phase): 3 × 8 min sub‑threshold intervals @≈5:25 /km (HR 158‑168 bpm, RPE 6‑7) with 2‑min easy jog recovery between reps.  
-3️⃣ Cool‑down: 8‑10 min easy jog, stretch calves/hamstrings.
+**Workout execution** – - **Warm‑up**: 15‑20 min easy (Zone 6, ~6:40‑7:15 / km) + 4 × 80‑m strides.  
+- **Main set**: 3 × 8 min at Sub‑Threshold intensity (≈5:20‑5:35 / km, HR ≈ 158‑168 bpm, RPE ≈ 7‑8). Keep 2 min easy jog between reps.  
+- **Cool‑down**: 10 min easy jog (Zone 6) and light stretching.  
 
-**Readiness rationale** – Your resting HR is low and HRV is slightly above baseline, indicating good autonomic recovery. Sleep was a bit short (≈6¾ h) but the sleep‑score and recovery‑time factors are “Very Good.” Load
+**Readiness rationale** – Score 81 (High) with balanced HRV (53 ms vs 7
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 

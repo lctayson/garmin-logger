@@ -932,7 +932,7 @@
     {
       "date": "2026-12-01",
       "charged": 46,
-      "drained": 0,
+      "drained": 1,
       "high": 95,
       "low": 49
     }
