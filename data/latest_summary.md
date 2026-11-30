@@ -16,7 +16,7 @@
 - **Mon Strength A** — 0.0km · 26:23 · HR 92/112 max
   - TE: Aerobic Base · aerobic 0.2 · anaerobic 0
   - Readiness 72 → 81 (Energizing Nap) · Recovery 0h
-  - 🧠 The Monday Strength‑A session was completed in 26 min 23 s with an average HR of 92 bpm, yielding a negligible aerobic training effect (0.2 AE) and a very low load (3 AU). Your morning readiness was “Moderate” (score 72) but rose to 81 after the workout, reflecting the small “energizing nap” boost noted in the post‑exercise snapshot. Execution matches the prescribed strength day, and the modest aerobic stimulus is appropriate for this phase without adding unnecessary fatigue.
+  - 🧠 The 26‑minute Strength A session delivered a very modest aerobic stimulus (aerobic TE 0.2, “minor aerobic benefit”) and essentially no anaerobic load, which matches the intended low‑impact strength day in the bridge phase. Body‑Battery dropped only 3 points and the overall load was 3, well within the expected range for a non‑running workout. Your morning readiness was 72 (“moderate”) and stayed stable through the day, so there’s no indication of excessive fatigue or recovery concerns from this session.
 
 ## Next Session
 - **Planned:** Tue, Dec 1 — 6k as 2×8min SUT @ TT-based band (~5:28-5:32); 2min walk-jog ≤168bpm (easy 6k if recovery flagged)
