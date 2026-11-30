@@ -16,7 +16,7 @@
 - **Mon Strength A** — 0.0km · 26:23 · HR 92/112 max
   - TE: Aerobic Base · aerobic 0.2 · anaerobic 0
   - Readiness 72 → 81 (Energizing Nap) · Recovery 0h
-  - 🧠 The 26‑minute Strength A session delivered a very modest aerobic stimulus (aerobic TE 0.2, “minor aerobic benefit”) and essentially no anaerobic load, which matches the intended low‑impact strength day in the bridge phase. Body‑Battery dropped only 3 points and the overall load was 3, well within the expected range for a non‑running workout. Your morning readiness was 72 (“moderate”) and stayed stable through the day, so there’s no indication of excessive fatigue or recovery concerns from this session.
+  - 🧠 The 26‑minute Strength A session produced only a minor aerobic stimulus (Aerobic TE 0.2, “MINOR_AEROBIC_BENEFIT”) and a negligible body‑battery impact (‑3 pts), which is expected for this non‑running day and does not affect your sub‑threshold or VO2max work. Your morning readiness score of 72 (moderate) and a resting HR of 56 suggest you were adequately recovered to tackle today’s planned Tuesday threshold interval later this week. The post‑exercise snapshot shows a boost to 81 after a short nap, but this increase is unrelated to training load and can be treated as a normal recovery fluctuation. Overall, the strength work aligns with the weekly schedule and poses no concern for the bridge phase.
 
 ## Next Session
 - **Planned:** Tue, Dec 1 — 6k as 2×8min SUT @ TT-based band (~5:28-5:32); 2min walk-jog ≤168bpm (easy 6k if recovery flagged)
