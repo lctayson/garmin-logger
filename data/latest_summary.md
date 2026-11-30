@@ -18,13 +18,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned Tuesday Sub‑Threshold (SUT) session.  
+**Decision** – Proceed with today’s scheduled Tuesday sub‑threshold (SUT) interval session; the readiness profile is clearly “high” and the load/ACWR is low, so there’s no reason to downgrade or skip.
 
-**Workout execution** – - **Warm‑up**: 15‑20 min easy (Zone 6, ~6:40‑7:15 / km) + 4 × 80‑m strides.  
-- **Main set**: 3 × 8 min at Sub‑Threshold intensity (≈5:20‑5:35 / km, HR ≈ 158‑168 bpm, RPE ≈ 7‑8). Keep 2 min easy jog between reps.  
-- **Cool‑down**: 10 min easy jog (Zone 6) and light stretching.  
-
-**Readiness rationale** – Score 81 (High) with balanced HRV (53 ms vs 7
+**Workout execution (typical Tuesday SUT)**  
+- **Warm‑up:** 10‑15 min easy jog (≈7:30 – 7:45 / km) + 4‑6 × 100 m strides, focus on relaxed form.  
+- **Main set:** 3 × 8 min at sub‑threshold pace (~5:20‑5:35 / km) targeting HR 158‑168 bpm (≈75‑85 % LTHR).  
+- **Recovery:** 2 min easy jog or walk between repeats, keep HR dropping below 150 bpm before the next interval.  
+- **Cool‑down:** 10 min very easy run (≥7:45 / km) + light
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
