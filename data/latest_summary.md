@@ -19,15 +19,11 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **Strength A (power/hip‑extension)** session; no need to swap for recovery.
+- **Decision:** Proceed with today’s planned Strength A (hip‑extension power) session – the readiness score (72, “Recovered & Ready”), good sleep (7.6 h, 83 score), balanced HRV and low resting HR (56 bpm) indicate you’re adequately recovered; no need to downgrade or skip.  
 
-**Execution** – 1️⃣ Dynamic warm‑up (5 min light jog or bike + hip‑mobility drills).  
-2️⃣ Strength A main set – follow the prescribed hip‑extension/power circuit (e.g., 3 × 8–10 reps per leg, progressive load, RPE 6‑7).  
-3️⃣ Finish with 5 min of static stretching/mobility for glutes, hamstrings, and hip flexors.
+- **Workout execution:** Warm‑up 5–10 min of easy jog or bike + dynamic leg moves (leg swings, walking lunges). Main set: hip‑extension circuit (e.g., Romanian deadlift, single‑leg hip thrust, kettlebell swing) – 3 × 8‑10 reps per exercise at moderate load (RPE ≈ 7), controlled tempo, 90‑sec rest between sets. Cool‑down: 5 min light mobility and static stretch for glutes/hamstrings.  
 
-**Readiness rationale** – Score 72 (moderate) but all underlying factors are solid: resting HR 56 (low), HRV balanced & above 7‑day avg, sleep 7.6 h (score 83), ACWR 0.9 (optimal). Load metrics show you’re within the “good” window, so the body is prepared for a typical strength load.
-
-**In‑session guardrails** – If HR spikes > 160 bpm during sets, or you feel unusually heavy/fatigued, drop the load or cut reps by 25 %. Keep an eye on joint/pain cues; if any sharp discomfort appears, stop the
+- **Readiness rationale:** Sleep hours and score are solid, HRV is “BALANCED” and actually above your 7‑day average, resting HR is low, and ACWR is 0.9 (optimal). The pattern shows consistent recovery, so the moderate overall readiness rating is driven mainly by the “moderate” stress
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
