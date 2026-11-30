@@ -19,11 +19,11 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s planned Strength A (hip‑extension power) session – the readiness score (72, “Recovered & Ready”), good sleep (7.6 h, 83 score), balanced HRV and low resting HR (56 bpm) indicate you’re adequately recovered; no need to downgrade or skip.  
+**Decision** – Proceed with today’s scheduled **Strength A (power/hip‑extension)** session; the readiness score (72 / “Recovered and Ready”), balanced HRV, low resting HR (56 bpm) and optimal ACWR (0.9) all indicate you’re in a good state to train.
 
-- **Workout execution:** Warm‑up 5–10 min of easy jog or bike + dynamic leg moves (leg swings, walking lunges). Main set: hip‑extension circuit (e.g., Romanian deadlift, single‑leg hip thrust, kettlebell swing) – 3 × 8‑10 reps per exercise at moderate load (RPE ≈ 7), controlled tempo, 90‑sec rest between sets. Cool‑down: 5 min light mobility and static stretch for glutes/hamstrings.  
-
-- **Readiness rationale:** Sleep hours and score are solid, HRV is “BALANCED” and actually above your 7‑day average, resting HR is low, and ACWR is 0.9 (optimal). The pattern shows consistent recovery, so the moderate overall readiness rating is driven mainly by the “moderate” stress
+**Workout execution** – 1️⃣ Dynamic warm‑up (5‑8 min): leg swings, walking lunges, hip circles, light band‑pull‑aparts.  
+2️⃣ Main strength block (3 × 5 reps per exercise, RPE 6‑7): hip thrusts, single‑leg Romanian dead‑lifts, kettlebell swings, Bulgarian split‑squats. Rest ~90‑120 s between sets.  
+3️⃣ Cool‑down (5 min): static hip‑flexor/
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
