@@ -510,7 +510,7 @@
         ]
       },
       "lap_count": 11,
-      "ai_analysis": "Your two 8‑minute threshold reps hit the prescribed sub‑threshold window (5:20‑5:35 /km) exactly at 5:31 /km, and the time‑weighted HR of 161 bpm sits comfortably within the 158‑168 bpm zone, so the primary work was executed on target. The –3.7 % pace‑efficiency drift, together with a modest 6 bpm HR rise from the first to the second rep, shows a slight uptick in effort rather than a loss of form, and the stamina metric falling from 99 % to 75 % aligns with the expected load of a hard Tuesday session. With a morning readiness score of 81 (high) and a post‑run drop to 63 reflecting the 133.7 load, the session was appropriately demanding without flagging any acute risk.",
+      "ai_analysis": "The two 8‑minute reps hit the prescribed threshold zone exactly (5:31 /km, HR 158 → 164 bpm) and the training‑effect label confirms a solid lactate‑threshold stimulus with no anaerobic contribution, which matches the bridge‑phase focus on sub‑threshold volume. The –3.7 % pace‑efficiency drift and –5.2 % power‑efficiency drift, together with a 6 bpm rise in average HR, suggest a modest rise in cardiovascular cost—likely heat‑related—despite the unchanged pace. Stamina fell from 99 % to 75 % and body‑battery dropped 11 points, indicating a noticeable load (133.7 AU) but not an overreach given the pre‑run readiness score of 81 (high). No red flags for VO2max stimulus are needed; the session behaved as intended for this Tuesday sub‑threshold day.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
