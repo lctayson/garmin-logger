@@ -16,7 +16,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
   - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
   - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
-  - 🧠 The six‑rep main set (38 min total) held an average pace of 7:34 /km with a modest drift from 8:01 down to 7:14, and heart‑rate rose from 124 bpm early to 147 bpm by the final rep, staying within the upper easy‑to‑steady zone rather than reaching sub‑threshold intensity. That pattern matches Wednesday’s prescribed easy run with optional hill/stride work and explains the “NO ANAEROBIC BENEFIT” label. Your morning readiness was high (score 77) and stamina only fell to 87 % by the end, indicating the session was well‑tolerated and on‑track for the bridge phase.
+  - 🧠 The six work reps averaged 7:34 /km (range 8:01–7:14), which is well slower than the easy‑aerobic zone (6:40–7:15 /km) and far above the sub‑threshold target, confirming the session was performed as a recovery run with strides/hills rather than a threshold workout. Heart‑rate rose steadily from 124 bpm to 147 bpm, staying within the recovery/easy range (≤150 bpm) despite the early‑morning heat,
 
 ## Next Session
 - **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08
