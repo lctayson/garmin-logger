@@ -79,7 +79,7 @@
       "rem": 1.4,
       "awake": 0.07
     },
-    "total_steps": 261
+    "total_steps": 270
   },
   "training_status": {
     "status": "Maintaining 2",
