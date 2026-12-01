@@ -1,0 +1,70 @@
+{
+  "endpoints": {
+    "running_tolerance": {
+      "available": true,
+      "data": [
+        {
+          "acuteDistance": 35710,
+          "acuteImpactLoad": 45449,
+          "acuteTolerance": 65347,
+          "calendarDate": "2026-11-28",
+          "runningToleranceFeedBackPhrase": "MEDIUM_LOAD",
+          "userProfilePK": 2835325
+        },
+        {
+          "acuteDistance": 33686,
+          "acuteImpactLoad": 38992,
+          "acuteTolerance": 65286,
+          "calendarDate": "2026-11-30",
+          "runningToleranceFeedBackPhrase": "MEDIUM_LOAD",
+          "userProfilePK": 2835325
+        },
+        {
+          "acuteDistance": 40164,
+          "acuteImpactLoad": 45952,
+          "acuteTolerance": 65347,
+          "calendarDate": "2026-11-25",
+          "runningToleranceFeedBackPhrase": "MEDIUM_LOAD",
+          "userProfilePK": 2835325
+        },
+        {
+          "acuteDistance": 33680,
+          "acuteImpactLoad": 39641,
+          "acuteTolerance": 65286,
+          "calendarDate": "2026-12-01",
+          "runningToleranceFeedBackPhrase": "MEDIUM_LOAD",
+          "userProfilePK": 2835325
+        },
+        {
+          "acuteDistance": 40185,
+          "acuteImpactLoad": 46054,
+          "acuteTolerance": 65347,
+          "calendarDate": "2026-11-26",
+          "runningToleranceFeedBackPhrase": "MEDIUM_LOAD",
+          "userProfilePK": 2835325
+        },
+        {
+          "acuteDistance": 33686,
+          "acuteImpactLoad": 45168,
+          "acuteTolerance": 65347,
+          "calendarDate": "2026-11-29",
+          "runningToleranceFeedBackPhrase": "MEDIUM_LOAD",
+          "userProfilePK": 2835325
+        },
+        {
+          "acuteDistance": 40185,
+          "acuteImpactLoad": 38112,
+          "acuteTolerance": 65347,
+          "calendarDate": "2026-11-27",
+          "runningToleranceFeedBackPhrase": "MEDIUM_LOAD",
+          "userProfilePK": 2835325
+        }
+      ]
+    }
+  },
+  "retrieved_at": "2026-12-01T07:54:29.383260+00:00",
+  "source": "Garmin Connect API",
+  "target_date": "2026-12-01",
+  "window_end": "2026-12-01",
+  "window_start": "2026-11-25"
+}
