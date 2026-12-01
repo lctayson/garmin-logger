@@ -17,7 +17,7 @@
   - Intervals: 2 work reps · pace drift -3.7% · HR +6bpm
   - MS: 2.90k @ 5:31 161bpm 1.01m 180spm 246ms 8.3cm 316w
   - Readiness 81 → 63 (Recovery In Progress) · Recovery 1d 0h 14m
-  - 🧠 The two 8‑minute threshold reps were executed exactly as prescribed, but both were run at 5:31 min/km—just outside the 5:15‑5:30 km threshold window you target for this phase. Heart‑rate stayed in the expected 158‑164 bpm range, with a modest 6 bpm rise from the first to the second rep, while the -3.7 % pace‑drift metric reflects the slight slowdown relative to the ideal threshold intensity. Stamina fell from 99 % to 75 % during the set, which is typical for a hard sub‑threshold effort, and your morning readiness score of 81 (high) suggests you were well recovered for this workload. To sharpen the stimulus, aim to shave a few seconds off the rep pace while keeping the HR profile in the same zone.
+  - 🧠 The two 8‑minute threshold reps were spot‑on for the bridge phase, both at 5:31 /km (well inside the 5:20–5:35 /km target) and with average HRs of 158 bpm and 164 bpm (within the 158–168 bpm sub‑threshold range). The –3.7 % pace‑efficiency drift and modest +6 bpm HR rise show a slight tightening of effort across reps, but the uniform rep pace indicates the intended stimulus was delivered consistently. Stamina fell from 99 % to 75 % during the block, which is typical for a Tuesday sub‑threshold session and not alarming given the high morning readiness score of 81. Overall, the workout met the prescribed threshold load with no anaerobic contribution, aligning with the current 10 K‑development focus.
 
 ## Next Session
 - **Planned:** Wed, Dec 2 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
