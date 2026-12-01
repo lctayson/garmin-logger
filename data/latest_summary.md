@@ -12,12 +12,12 @@
 
 ## Today's Workout
 
-- **Malolos - 2 x 8min Threshold** — 6.03km · 40:15 · 6:41/km · HR 148/168 max
+- **BHM W11: 2 x 8min Threshold** — 6.03km · 40:15 · 6:41/km · HR 148/168 max
   - TE: Threshold (High Aerobic) · aerobic 3.5 · anaerobic 0.6
   - Intervals: 2 work reps · pace drift -3.7% · HR +6bpm
   - MS: 2.90k @ 5:31 161bpm 1.01m 180spm 246ms 8.3cm 316w
   - Readiness 81 → 63 (Recovery In Progress) · Recovery 1d 0h 14m
-  - 🧠 The two 8‑minute reps were exactly 5:31 min/km, landing squarely in the sub‑threshold zone (5:20‑5:35 min/km) with heart rates of 158 bpm and 164 bpm, matching the Tuesday SUT prescription. Although the pace‑efficiency drift is –3.7 % (and the reps are identical), the 6 bpm rise in HR across reps signals a modest increase in cardiovascular cost rather than a loss of speed. Stamina fell to 75 % and body
+  - 🧠 The two 8‑minute threshold reps were each run at 5:31 /km, just outside the prescribed 5:15‑5:30 /km range, and the HR rose from 158 bpm in the first rep to 164 bpm in the second, yielding a –3.7 % pace‑efficiency drift and a modest 6 bpm HR increase. Stamina fell from 99 % to 75 % and the training‑effect shows a lactate‑threshold gain with essentially no anaerobic benefit, which aligns with the goal of maintaining sub‑threshold volume on Tuesdays. Your morning readiness was “High” (score 81), and the post‑session drop to 63 reflects the expected load from a solid threshold day. No red flags appear, but tightening the pace by a second per kilometer would keep the work squarely in the target threshold zone.
 
 ## Next Session
 - **Planned:** Wed, Dec 2 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
@@ -50,7 +50,7 @@
 | S | Guiguinto Run/Malolos Run/TT Warm Up | 9.6k · 1:01:43 | 256 |
 | S | Malolos Run | 6k · 43:19 | 75 |
 | M | Strength A | 26:23 | 3 |
-| T | 2x8min Thr | 6k · 40:15 | 134 |
+| T | BHM W11: 2x8min Thr | 6k · 40:15 | 134 |
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
