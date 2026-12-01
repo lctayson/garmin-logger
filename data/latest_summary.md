@@ -17,7 +17,7 @@
   - Intervals: 2 work reps · pace drift -3.7% · HR +6bpm
   - MS: 2.90k @ 5:31 161bpm 1.01m 180spm 246ms 8.3cm 316w
   - Readiness 81 → 63 (Recovery In Progress) · Recovery 1d 0h 14m
-  - 🧠 The two 8‑minute reps were each exactly 5:31 /km (average HR 158 → 164 bpm), landing squarely inside the prescribed sub‑threshold/threshold window (5:20‑5:35 /km, 158‑168 bpm). A –3.7 % pace‑efficiency drift paired with a 6‑bpm HR rise reflects a modest fatigue build‑up, but stamina only fell to 75 % and the training load of 133.7 remains well within the bridge‑phase tolerance. The post‑run readiness dip to 63 is expected after a quality threshold session and does not indicate any recovery problem given the pre‑run score of 81.
+  - 🧠 The two 8‑minute reps were exactly 5:31 min/km, landing squarely in the sub‑threshold zone (5:20‑5:35 min/km) with heart rates of 158 bpm and 164 bpm, matching the Tuesday SUT prescription. Although the pace‑efficiency drift is –3.7 % (and the reps are identical), the 6 bpm rise in HR across reps signals a modest increase in cardiovascular cost rather than a loss of speed. Stamina fell to 75 % and body
 
 ## Next Session
 - **Planned:** Wed, Dec 2 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
