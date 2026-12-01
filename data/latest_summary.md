@@ -17,7 +17,7 @@
   - Intervals: 2 work reps · pace drift -3.7% · HR +6bpm
   - MS: 2.90k @ 5:31 161bpm 1.01m 180spm 246ms 8.3cm 316w
   - Readiness 81 → 63 (Recovery In Progress) · Recovery 1d 0h 14m
-  - 🧠 The two 8‑minute threshold reps were each run at 5:31 /km, just outside the prescribed 5:15‑5:30 /km range, and the HR rose from 158 bpm in the first rep to 164 bpm in the second, yielding a –3.7 % pace‑efficiency drift and a modest 6 bpm HR increase. Stamina fell from 99 % to 75 % and the training‑effect shows a lactate‑threshold gain with essentially no anaerobic benefit, which aligns with the goal of maintaining sub‑threshold volume on Tuesdays. Your morning readiness was “High” (score 81), and the post‑session drop to 63 reflects the expected load from a solid threshold day. No red flags appear, but tightening the pace by a second per kilometer would keep the work squarely in the target threshold zone.
+  - 🧠 The two 8‑minute threshold reps were spot‑on: both held a 5:31 /km pace (inside the 5:20‑5:35 target) with HR climbing from 158 bpm to 164 bpm, staying within the prescribed 158‑168 bpm threshold window. The –3.7 % pace‑efficiency drift reflects a modest speed gain across reps, while the 6 bpm HR rise and a stamina dip from 99 % to 75 % are typical for this intensity. Morning readiness was high (81) and the post‑run drop to 63 aligns with the expected acute load (623 AU); no abnormal recovery flags appear. This session delivered the intended sub‑threshold stimulus without any indication of missing the anaerobic component, which is appropriate for today’s Tuesday bridge‑phase focus.
 
 ## Next Session
 - **Planned:** Wed, Dec 2 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
