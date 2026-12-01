@@ -17,7 +17,7 @@
   - Intervals: 2 work reps · pace drift -3.7% · HR +6bpm
   - MS: 2.90k @ 5:31 161bpm 1.01m 180spm 246ms 8.3cm 316w
   - Readiness 81 → 63 (Recovery In Progress) · Recovery 1d 0h 14m
-  - 🧠 The two 8‑minute threshold reps were executed at a steady 5:31 /km, essentially on the high edge of the prescribed 5:15‑5:30 /km range, while average heart rates rose from 158 bpm in the first rep to 164 bpm in the second (time‑weighted 161 bpm), keeping the effort within the target 160‑169 bpm zone. The –3.7 % pace‑efficiency drift and the 6 bpm HR increase indicate a modest uptick in cardiovascular cost across reps, but the identical rep paces show the pace target was consistently met. With a morning readiness score of 81 (High) and a stamina drop from 99 % to 75 % during the set, the session delivered the expected lactate‑threshold stimulus (aerobic TE 3.5) while providing little anaerobic load, which aligns with the current bridge phase focus.
+  - 🧠 The two 8‑minute threshold reps hit exactly the prescribed 5:31 /km pace, landing squarely in the sub‑threshold window (5:20‑5:35 /km) and keeping HR in the 158‑164 bpm range that aligns with your LTHR‑based zone. A –3.7 % pace‑efficiency drift and a modest 6 bpm HR rise from the first to the second rep indicate a stable effort with a slight cardiovascular uptick, but no loss of pace, so the stimulus was appropriate for this bridge‑phase threshold session. Your morning readiness was high (81) and the post‑run drop to 63 reflects the expected acute load (623) and –11 % body‑battery impact, not a recovery concern.
 
 ## Next Session
 - **Planned:** Wed, Dec 2 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
