@@ -1,24 +1,25 @@
 # Daily Check — 2026-12-02
 
-## Readiness: -/100
+## Readiness: 77/100 (High)
+> Well Recovered
 
+- **VO₂max:** 45.2 ml/kg/min (Garmin precise)
 - ⚠️ **RHR:** 58 bpm (7d avg: 56.6 bpm, trending up)
+- **HRV:** 52ms (7d avg: 51ms) · within 47–58ms
+- ⚠️ **Sleep:** 5h47 / 6h30 need (0h43 short) · score 84 · 7d avg 6h43 · 3/7 nights below need
+- **Recovery remaining:** 1h36
+- ⚠️ **Limiter:** Sleep History (73%)
 
 ## Today's Session
 - **Planned:** Wed, Dec 2 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
 - **Recommendation:** Proceed as planned
-- **Reason:** resting heart rate is trending up.
+- **Reason:** short sleep last night (5.8h); resting heart rate is trending up.
 - **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Wednesday workout (easy run + strides).  
-
-**Workout execution (typical for this day)** – 10‑15 min easy jog + dynamic drills to warm‑up; then 5‑6 km easy aerobic running (≈6:45‑7:15 min/km, HR ~ 145‑155 bpm) followed by 6 × 100 m strides at 85‑90 % effort with 1‑2 min jog recovery; finish with a 5‑10 min easy cool‑down.  
-
-**Readiness rationale** – Resting HR is 58 bpm, well below your LTHR baseline and suggests good autonomic recovery; no load or fatigue flags are present, so there’s no evidence to cut intensity or skip the session.  
-
-**In‑session guardrails** – Watch your HR during the easy portion
+- **Decision**: Proceed with today’s scheduled Wednesday workout – an easy aerobic run with the planned strides (or hill sprints if this week’s plan lists them). No need to downgrade or swap for recovery.  
+- **Workout execution**: Warm‑up 10 min easy jog (≈7:30 / km, HR ≈ 140‑150 bpm). Main set – 45‑60 min steady easy run at easy‑aerobic pace (6:40‑7:15 / km, HR ≈ 145‑155 bpm). Finish with **4‑6 × 100 m strides** at ~90 % max effort (≈4:30‑5:00 / km) with full walk‑back recovery, **or** if the weekly plan calls for hills, do **6‑8 × 10 s hill sprints
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -33,9 +34,14 @@ _Most recent activity (2026-12-01):_
 
 ## Load & Trends
 
+- **ACWR:** 0.8 (Optimal) — acute 519 / chronic 598 (chronic range 478.4–897)
 - **7-day volume:** 27.65km vs 28-day avg 39.8km (-30%)
 - **Running tolerance:** 52.4% (Medium) — 27.7km of 65.3km weekly cap, acute impact load 34.2
-- **Sleep (7d avg):** 6h52, 2/7 nights below need, trending down
+- **Aerobic Low:** 1093.4 (target 602–1146 — in range)
+- **Aerobic High:** 1268.8 (target 920–1464 — in range)
+- ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
+- ⚠️ **Load focus:** Anaerobic Shortage
+- **Sleep (7d avg):** 6h43, 3/7 nights below need, trending down
 - ⚠️ **RHR (7d avg):** 56.6, trending up
 - **HRV:** trending flat
 
