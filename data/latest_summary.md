@@ -18,11 +18,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s scheduled Wednesday workout – an easy run plus the planned strides (or hill work if the week’s list calls for it). No red flags warrant a recovery‑only day.  
+**Decision – Proceed as planned** (Wednesday easy run + strides).  
 
-- **Execution (per plan):**  
-  1. **Warm‑up:** 10 min easy jog at ~6:45‑7:10 km⁻¹ (HR ≈ 145‑155 bpm).  
-  2. **Main set:** 45‑60 min steady aerobic running in the same zone (
+**Workout execution** – Warm‑up: 10 min easy jog in the easy aerobic zone (≈6:45 – 7:15 /km, HR ≈ 145‑155 bpm) with a few dynamic drills. Main set: 5‑6 km easy run keeping HR ≤ 160 bpm, then 4‑6 × 100 m strides at ~90 % max speed, 30 s easy jog recovery between each. Cool‑down: 5‑10 min very easy jog + light stretching.  
+
+**Readiness rationale** – Your readiness score is high (77) and all sub‑metrics are “good” to “very good”: resting HR 58 bpm, balanced HRV (52 ms vs 51 ms 7‑day avg), sleep quality 84 % despite only 5.8 h total, recovery‑time and ACWR both ≈ 97 % (optimal). No concerning trends or acute load spikes, so you’re well‑recovered for a moderate‑intensity day.  
+
+**In‑session
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
