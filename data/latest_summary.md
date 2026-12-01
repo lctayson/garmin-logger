@@ -3,47 +3,36 @@
 ## Readiness: 77/100 (High)
 > Well Recovered
 
-- **VO₂max:** 45.2 ml/kg/min (Garmin precise)
+- **VO₂max:** 45.1 ml/kg/min (Garmin precise)
 - ⚠️ **RHR:** 58 bpm (7d avg: 56.6 bpm, trending up)
 - **HRV:** 52ms (7d avg: 51ms) · within 47–58ms
 - ⚠️ **Sleep:** 5h47 / 6h30 need (0h43 short) · score 84 · 7d avg 6h43 · 3/7 nights below need
 - **Recovery remaining:** 1h36
 - ⚠️ **Limiter:** Sleep History (73%)
 
-## Today's Session
-- **Planned:** Wed, Dec 2 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
-- **Recommendation:** Proceed as planned
+## Today's Workout
+
+- **Malolos - Run + Strides/Hills** — 6.04km · 46:37 · 7:43/km · HR 139/151 max
+  - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
+  - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
+  - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
+  - 🧠 The 6‑rep main set lasted 38 min 16 s at an average pace of 7:34 /km (range 8:01–7:14) with a steady HR climb from 124 bpm to 147 bpm, staying below the easy‑aerobic zone target of 6:40–7:15 /km and ~145–155 bpm. Consequently the training‑effect profile shows only a modest aerobic base stimulus (2.6 aerobic) and no anaerobic gain, matching the session’s easy‑run/strides purpose but indicating the intensity was a touch slower than typical Wednesday workouts. Readiness was high (score 77, “Well Recovered”) and the acute load (71) was modest, so the slower pace does not appear to be a recovery issue.
+
+## Next Session
+- **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08
+- **Recommendation:** Adjust the workout
 - **Reason:** short sleep last night (5.8h); resting heart rate is trending up.
-- **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
-
-### 🧠 AI Coaching Guidance
-
-**Decision – Proceed as planned** (Wednesday easy run + strides).  
-
-**Workout execution** – Warm‑up: 10 min easy jog in the easy aerobic zone (≈6:45 – 7:15 /km, HR ≈ 145‑155 bpm) with a few dynamic drills. Main set: 5‑6 km easy run keeping HR ≤ 160 bpm, then 4‑6 × 100 m strides at ~90 % max speed, 30 s easy jog recovery between each. Cool‑down: 5‑10 min very easy jog + light stretching.  
-
-**Readiness rationale** – Your readiness score is high (77) and all sub‑metrics are “good” to “very good”: resting HR 58 bpm, balanced HRV (52 ms vs 51 ms 7‑day avg), sleep quality 84 % despite only 5.8 h total, recovery‑time and ACWR both ≈ 97 % (optimal). No concerning trends or acute load spikes, so you’re well‑recovered for a moderate‑intensity day.  
-
-**In‑session
+- **Action:** Make this an easy aerobic run or substantially reduce the quality repetitions; keep effort controlled and stop if the warm-up feels abnormally hard. Resume the plan only if you feel normal.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
-## Latest Activity
-
-_Most recent activity (2026-12-01):_
-- **BHM W11: 2 x 8min Threshold** — 6.03km · 40:15 · 6:41/km · HR 148/168 max
-  - TE: Threshold (High Aerobic) · aerobic 3.5 · anaerobic 0.6
-  - Intervals: 2 work reps · pace drift -3.7% · HR +6bpm
-  - MS: 2.90k @ 5:31 161bpm 1.01m 180spm 246ms 8.3cm 316w
-  - 🧠 The two 8‑minute threshold reps hit exactly the prescribed 5:31 /km pace, landing squarely in the sub‑threshold window (5:20‑5:35 /km) and keeping HR in the 158‑164 bpm range that aligns with your LTHR‑based zone. A –3.7 % pace‑efficiency drift and a modest 6 bpm HR rise from the first to the second rep indicate a stable effort with a slight cardiovascular uptick, but no loss of pace, so the stimulus was appropriate for this bridge‑phase threshold session. Your morning readiness was high (81) and the post‑run drop to 63 reflects the expected acute load (623) and –11 % body‑battery impact, not a recovery concern.
-
 ## Load & Trends
 
-- **ACWR:** 0.8 (Optimal) — acute 519 / chronic 598 (chronic range 478.4–897)
-- **7-day volume:** 27.65km vs 28-day avg 39.8km (-30%)
-- **Running tolerance:** 52.4% (Medium) — 27.7km of 65.3km weekly cap, acute impact load 34.2
-- **Aerobic Low:** 1093.4 (target 602–1146 — in range)
-- **Aerobic High:** 1268.8 (target 920–1464 — in range)
+- **ACWR:** 0.9 (Optimal) — acute 609 / chronic 614 (chronic range 491.2–921)
+- **7-day volume:** 33.7km vs 28-day avg 41.3km (-18%)
+- **Running tolerance:** 62.3% (Medium) — 33.7km of 65.3km weekly cap, acute impact load 40.7
+- ⚠️ **Aerobic Low:** 1153.3 (target 600–1144 — +9 over)
+- **Aerobic High:** 1268.8 (target 922–1466 — in range)
 - ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
 - **Sleep (7d avg):** 6h43, 3/7 nights below need, trending down
@@ -60,18 +49,18 @@ _Most recent activity (2026-12-01):_
 | S | Malolos Run | 6k · 43:19 | 75 |
 | M | Strength A | 26:23 | 3 |
 | T | BHM W11: 2x8min Thr | 6k · 40:15 | 134 |
-| W | Rest | — | — |
+| W | Run + Strides/Hills | 6k · 46:37 | 71 |
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 7 | 27.66 km | 3:35:19 | 561.1 |
+| 8 | 33.70 km | 4:21:56 | 632.1 |
 
 ## Recent 4 Weeks
-_Average weekly running: 39.8 km_
+_Average weekly running: 41.3 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Nov 26–Dec 2 | 27.65 km | 26 min | 561.1 |
+| Nov 26–Dec 2 | 33.70 km | 26 min | 632.1 |
 | Nov 19–25 | 40.17 km | 46 min | 528.2 |
 | Nov 12–18 | 46.31 km | 50 min | 718.5 |
 | Nov 5–11 | 45.15 km | 66 min | 659.7 |
