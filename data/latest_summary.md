@@ -16,7 +16,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
   - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
   - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
-  - 🧠 The main‑set consisted of six reps averaging 7:34 /km (range 7:14–8:01) with a steady HR climb from 124 bpm to 147 bpm, which sits at the slower end of the easy‑aerobic zone (6:40–7:15 /km, ~145–155 bpm) and reflects the added effort of the hill/stride portions. The aerobic training effect of 2.6 and the “NO ANAEROBIC BENEFIT” label confirm that the session delivered the intended low‑intensity stimulus without any threshold or VO2max load, matching the Wednesday easy‑run prescription. Stamina dipped from 100 % to 87 % (min 83 %) and the post‑run readiness fell to 66, but the morning readiness of 77 (high) indicates the athlete started the workout well recovered. Overall, the workout was executed as planned and did not introduce any unexpected physiological stress.
+  - 🧠 The six‑rep main set averaged 7:34 /km (range 7:14–8:01 /km) with a steady HR climb from 124 bpm to 147 bpm, staying well below the sub‑threshold zone (≈5:20–5:35 /km, 158–168 bpm) that Tuesday sessions target, so the work matched the intended easy‑run/stride‑hill purpose. The modest pace drop after the first slower rep and the progressive HR rise simply reflect a normal warm‑up transition rather than any drift or fatigue issue. With a morning readiness score of 77 (high) and only a 13‑point stamina dip to 87, the session’s aerobic load (AEROBIC_BASE 2.6) was appropriate and did not generate any anaerobic stimulus, as reflected by the “NO_ANAEROBIC_BENEFIT” flag.
 
 ## Next Session
 - **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08
