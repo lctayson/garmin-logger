@@ -638,6 +638,19 @@ if __name__ == "__main__":
     unittest.main()
 
 class WeeklyDisplayRegressionTests(unittest.TestCase):
+    def test_latest_workout_shows_activity_impact_load(self):
+        payload = _payload()
+        payload["date"] = "2026-09-17"
+        payload["activities"] = [{
+            "name": "Morning Run",
+            "type": "running",
+            "distance": 6.0,
+            "time": "40:00",
+            "impact_load": 6510.0,
+        }]
+        text = render(payload, payload)
+        self.assertIn("Impact load: 6.5 km", text)
+
     def test_impact_load_is_displayed_even_without_tolerance_percentage(self):
         payload = _payload()
         payload["running_tolerance"] = {
