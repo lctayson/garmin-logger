@@ -16,7 +16,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
   - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
   - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
-  - 🧠 The six‑rep main set (38 min 16 s) averaged 7:34 /km, slower than the typical easy‑aerobic zone (6:40–7:15 /km) but the rep HR rose from 124 bpm early to 147 bpm by the last interval, landing squarely in the easy‑zone range (≈145–155 bpm), so the session delivered the intended low‑intensity stimulus. The modest aerobic training effect (2.6 AEROBIC_BASE) and negligible anaerobic effect (0.8 ANAEOBIC) confirm that no threshold or VO2‑max load was expected or achieved, which matches the Wednesday easy‑run + strides/hills prescription. Morning readiness was high (score 77), and the post‑run drop to 66 reflects the normal acute cost of a 6‑km effort rather than any red flag.
+  - 🧠 The six‑rep main set (38 min 16 s total) stayed firmly in the easy‑aerobic zone, with rep paces ranging from 8:01 /km down to 7:14 /km (average 7:34 /km) and HR climbing from 124 bpm to 147 bpm, well below your LTHR of 171 bpm. The modest negative pace drift—getting faster by ~11 % from the first to the last rep—shows a gradual build‑up rather than a loss of form, and the low anaerobic training effect (0.8) confirms the session was correctly easy rather than a threshold or VO₂max effort. With a morning readiness score of 77 (high) and a post‑run drop to 66 (still “recovered and ready”), the stress (load 71, stamina down to 87 %) is appropriate for the current bridge phase’s easy‑run day.
 
 ## Next Session
 - **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08
