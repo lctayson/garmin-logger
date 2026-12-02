@@ -16,7 +16,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
   - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
   - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
-  - 🧠 The six easy‑run reps averaged 7:34 /km with a gradual HR rise from 124 to 147 bpm, staying within the intended aerobic zone for a Wednesday easy + strides/hills session and providing no measurable anaerobic stimulus (ANAEROBIC ≈ 0.8). Pace drifted slightly faster toward the end (7:14 /km) while HR climbed, a normal pattern as the effort progressed rather than a sign of overload. Your morning readiness was high (score 77), and the post‑run drop to 66 reflects the normal acute cost of the 38‑minute work block rather than a recovery problem.
+  - 🧠 The six work reps averaged 7:34 /km with a modest HR rise from 124 bpm to 147 bpm, staying well within the easy‑aerobic zone (≈6:40‑7:15 /km, ≤155 bpm) and far below your LTHR of 171 bpm, so the session delivered the expected low‑intensity stimulus. Pace drift was limited (fastest 7:14 /km, slowest 8:01 /km) and the HR curve shows a steady climb rather than a spike, indicating consistent effort rather than fatigue‑driven slowdown. Stamina fell from 100 % to 87 % and the body‑battery impact was –9, both typical for a 38‑minute easy block in the warm morning heat. Your morning readiness was “High” (score 77) and, despite a post‑run drop to 66, you still finished with sufficient recovery margin for the next day’s training.
 
 ## Next Session
 - **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08
