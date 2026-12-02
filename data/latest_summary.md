@@ -16,7 +16,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
   - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
   - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
-  - 🧠 The six work reps averaged 7:34 /km with a modest HR rise from 124 bpm to 147 bpm, staying well within the easy‑aerobic zone (≈6:40‑7:15 /km, ≤155 bpm) and far below your LTHR of 171 bpm, so the session delivered the expected low‑intensity stimulus. Pace drift was limited (fastest 7:14 /km, slowest 8:01 /km) and the HR curve shows a steady climb rather than a spike, indicating consistent effort rather than fatigue‑driven slowdown. Stamina fell from 100 % to 87 % and the body‑battery impact was –9, both typical for a 38‑minute easy block in the warm morning heat. Your morning readiness was “High” (score 77) and, despite a post‑run drop to 66, you still finished with sufficient recovery margin for the next day’s training.
+  - 🧠 The six‑rep main set (38 min 16 s total) held an average pace of 7:34 /km, ranging from 8:01 to 7:14 /km, and heart rate climbed from 124 bpm to 147 bpm—squarely within the easy‑aerobic zone rather than sub‑threshold or VO₂max intensity. The training‑effect output (aerobic 2.6, anaerobic 0.8) confirms that the session provided a solid aerobic base but no meaningful anaerobic stimulus, matching the typical Wednesday easy‑run + strides/hills format. Stamina fell from 100 % to 87 % (low 83 %), which is expected for a 6 km effort in warm conditions and does not raise a recovery concern. Morning readiness was high (score 77), and the post‑run drop to 66 still shows “good” recovery‑time percent (74 %), so the workout was executed as intended.
 
 ## Next Session
 - **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08
