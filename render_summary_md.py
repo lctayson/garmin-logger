@@ -428,7 +428,7 @@ def _this_week_lines(payload: dict[str, Any], data_dir: str | None = None) -> li
 
         names = _dated_activity_names(data_dir, date_str)
         if names:
-            title = "/".join(_shorten_activity_name(n) for n in names)
+            title = "/".join(_shorten_activity_name(n) for n in reversed(names))
         else:
             sport_volume = cell(row, "sport_volume")
             sports = list(sport_volume.keys()) if isinstance(sport_volume, dict) else []
