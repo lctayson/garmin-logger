@@ -17,7 +17,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
   - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
   - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
-  - 🧠 The six‑rep main set lasted 38:16, with rep paces from 8:01 to 7:14 (min/km) (average 7:34
+  - 🧠 The six‑rep main set stayed firmly in the easy‑aerobic zone (average rep pace 7:34 /km, HR ≈138 bpm, well below the sub‑threshold 5:20–5:35 /km target), and the modest pace drop from 8:01 to 7:14 /km as HR rose from 124 to 147 bpm shows a typical warm‑up progression rather than any unintended intensity spike. With a morning readiness score of 77 (high) and a post‑run dip to 66 still classified “well recovered,” the session’s load (71) and stamina loss (end 87 → min 83) are exactly what an easy Wednesday run with strides/hills should produce, and no anaerobic stimulus was expected or missed.
 
 ## Next Session
 - **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08

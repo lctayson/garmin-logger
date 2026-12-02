@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The six‑rep main set lasted 38:16, with rep paces from 8:01 to 7:14 (min/km) (average 7:34",
+      "ai_analysis": "The six‑rep main set stayed firmly in the easy‑aerobic zone (average rep pace 7:34 /km, HR ≈138 bpm, well below the sub‑threshold 5:20–5:35 /km target), and the modest pace drop from 8:01 to 7:14 /km as HR rose from 124 to 147 bpm shows a typical warm‑up progression rather than any unintended intensity spike. With a morning readiness score of 77 (high) and a post‑run dip to 66 still classified “well recovered,” the session’s load (71) and stamina loss (end 87 → min 83) are exactly what an easy Wednesday run with strides/hills should produce, and no anaerobic stimulus was expected or missed.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]

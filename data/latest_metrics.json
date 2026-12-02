@@ -39,6 +39,18 @@
         "recovery_time_change": "NO_CHANGE_SLEEP"
       },
       {
+        "timestamp_local": "2026-12-02T19:12:26.0",
+        "context": "UPDATE_REALTIME_VARIABLES",
+        "score": 75,
+        "feedback": "WELL_RECOVERED",
+        "recovery_minutes": 260,
+        "acute_load": 609,
+        "factor_overrides": {
+          "recovery_time": {"percent": 93, "feedback": "Good"},
+          "acwr": {"percent": 91, "feedback": "Good"}
+        }
+      },
+      {
         "timestamp_local": "2026-12-02T07:12:58.0",
         "context": "AFTER_POST_EXERCISE_RESET",
         "score": 66,
@@ -278,7 +290,7 @@
     ["2026-11-29", 80, 74, 74, 7],
     ["2026-11-30", 94, 65, 86, 20],
     ["2026-12-01", 56, 83, 95, 12],
-    ["2026-12-02", 57, 45, 79, 22]
+    ["2026-12-02", 57, 51, 79, 22]
   ]
   },
   "units": {
