@@ -16,7 +16,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
   - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
   - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
-  - 🧠 The six work reps averaged 7:34 /km (range 8:01–7:14), which is well slower than the easy‑aerobic zone (6:40–7:15 /km) and far above the sub‑threshold target, confirming the session was performed as a recovery run with strides/hills rather than a threshold workout. Heart‑rate rose steadily from 124 bpm to 147 bpm, staying within the recovery/easy range (≤150 bpm) despite the early‑morning heat,
+  - 🧠 The six‑rep main set (38 min 16 s) averaged 7:34 /km, slower than the typical easy‑aerobic zone (6:40–7:15 /km) but the rep HR rose from 124 bpm early to 147 bpm by the last interval, landing squarely in the easy‑zone range (≈145–155 bpm), so the session delivered the intended low‑intensity stimulus. The modest aerobic training effect (2.6 AEROBIC_BASE) and negligible anaerobic effect (0.8 ANAEOBIC) confirm that no threshold or VO2‑max load was expected or achieved, which matches the Wednesday easy‑run + strides/hills prescription. Morning readiness was high (score 77), and the post‑run drop to 66 reflects the normal acute cost of a 6‑km effort rather than any red flag.
 
 ## Next Session
 - **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08
