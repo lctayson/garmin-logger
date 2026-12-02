@@ -65,7 +65,7 @@
       }
     ]
   },
-  "health": {"steps": 9092},
+  "health": {"steps": 9174},
   "sleep": {
     "deep_h": 0.98,
     "light_h": 4.93,

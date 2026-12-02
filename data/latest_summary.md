@@ -18,7 +18,7 @@
   - Intervals: 5 work reps · pace drift -6.8% · HR +12bpm
   - MS: 2.95k @ 5:05 159bpm 1.07m 184spm 236ms 8.2cm 337w
   - Readiness 83 → 65 (Recovery In Progress) · Recovery 1d 0h 14m
-  - 🧠 The five 3‑minute reps held a remarkably consistent pace (5:05‑5:07 /km) while heart rate climbed from 151 bpm to 163 bpm, producing a modest –6.8 % efficiency drift and a 12 bpm HR rise across the set. Stamina fell from 99 % to a low of 71 % and body‑battery dropped 12 points, reflecting a solid VO2‑max stimulus (aerobic TE 3.5) but virtually no anaerobic benefit, which aligns with the prescribed VO2 interval focus. Your morning readiness was high (score 83), and the post‑run score of 65 simply mirrors the expected acute load of 140 AU rather than indicating any recovery issue.
+  - 🧠 The 5 × 3‑min work block was run at 5:05–
 
 ## Next Session
 - **Planned:** Fri, Dec 4 — REST + Core
