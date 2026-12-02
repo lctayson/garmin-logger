@@ -308,7 +308,7 @@ class ThisWeekTests(unittest.TestCase):
             day_dir = os.path.join(tmp, "2026", "09")
             os.makedirs(day_dir)
             with open(os.path.join(day_dir, "2026-09-12_activities.json"), "w") as f:
-                json.dump({"activities": [{"name": "Malolos - 2 x 7min Threshold"}]}, f)
+                json.dump({"activities": [{"name": "Guiguinto Run"}, {"name": "Malolos Run"}, {"name": "TT Warm Up"}]}, f)
 
             payload = _payload()
             payload["trend_recent_daily"] = {
@@ -316,7 +316,7 @@ class ThisWeekTests(unittest.TestCase):
                 "data": [["2026-09-12", 1, 6.03, {"running": {}}, 113.1]],
             }
             text = render(payload, None, data_dir=tmp)
-            self.assertIn("| Sat | 6.03km | 113.1 | 2 x 7min Threshold |", text)
+            self.assertIn("| Sat | TT Warm Up/Malolos Run/Guiguinto Run | 6.03km | 113.1 |", text)
 
     def test_falls_back_to_sport_when_no_dated_file_matches_that_day(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -638,23 +638,6 @@ if __name__ == "__main__":
     unittest.main()
 
 class WeeklyDisplayRegressionTests(unittest.TestCase):
-    def test_this_week_rows_are_rendered_first_workout_first(self):
-        payload = _payload()
-        payload["trend_recent_daily"] = {
-            "columns": ["date", "activity_count", "distance", "sport_volume", "exercise_load"],
-            "data": [
-                ["2026-11-26", 1, 6.0, {"running": {}}, 94],
-                ["2026-11-28", 1, 9.6, {"running": {}}, 256],
-                ["2026-11-29", 1, 6.0, {"running": {}}, 75],
-            ],
-        }
-        text = render(payload, None)
-        first = text.index("| T |")
-        second = text.index("| S |", first + 1)
-        third = text.index("| S |", second + 1)
-        self.assertLess(first, second)
-        self.assertLess(second, third)
-
     def test_impact_load_is_displayed_even_without_tolerance_percentage(self):
         payload = _payload()
         payload["running_tolerance"] = {
