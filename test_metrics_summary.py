@@ -636,3 +636,31 @@ class NextSessionRecommendationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class WeeklyDisplayRegressionTests(unittest.TestCase):
+    def test_this_week_rows_are_rendered_first_workout_first(self):
+        payload = _payload()
+        payload["trend_recent_daily"] = {
+            "columns": ["date", "activity_count", "distance", "sport_volume", "exercise_load"],
+            "data": [
+                ["2026-11-26", 1, 6.0, {"running": {}}, 94],
+                ["2026-11-28", 1, 9.6, {"running": {}}, 256],
+                ["2026-11-29", 1, 6.0, {"running": {}}, 75],
+            ],
+        }
+        text = render(payload, None)
+        first = text.index("| T |")
+        second = text.index("| S |", first + 1)
+        third = text.index("| S |", second + 1)
+        self.assertLess(first, second)
+        self.assertLess(second, third)
+
+    def test_impact_load_is_displayed_even_without_tolerance_percentage(self):
+        payload = _payload()
+        payload["running_tolerance"] = {
+            "acute_impact_load": 40.7,
+            "distance_unit": "km",
+        }
+        text = render(payload, None)
+        self.assertIn("- **Impact load:** 40.7 km", text)
+
