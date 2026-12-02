@@ -18,17 +18,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision:** Proceed with today’s scheduled Thursday quality session – the planned VO₂‑max/short‑interval workout – no need to cut back or swap for recovery.
+**Decision** – Readiness is “High” (score 83, low resting HR 59, balanced HRV, optimal ACWR). Proceed with today’s Thursday quality session as planned; no reduction is needed.
 
-**Execution (bridge‑phase Thursday):**  
-- **Warm‑up:** 15 min easy (≈6:40‑7:15 /km) + 4 × 20‑sec strides, finish with 2 × 30‑sec pick‑ups at VO₂‑max effort.  
-- **Main set:** 6 × 800 m at 4:50‑5:05 /km (≈170‑176 bpm) with 2‑min jog recovery between reps.  
-- **Cool‑down:** 10 min easy jog + light stretching.
+**Workout (as per the current Bridge‑phase Thursday prescription)**  
+- **Warm‑up:** 12 min easy jog in Zone 2 (≈7:00 – 7:30 /km) + 4 × 100 m strides, progressive buildup.  
+- **Main set:** 5 × 3 min at VO₂‑max pace (~4:50 – 5:05 /km, HR ≈ 170‑178 bpm) with 2 min easy jog recovery between reps.  
+- **Cool‑down:** 10 min easy jog back to Zone 1, finish with gentle mobility for hips/ankles.
 
-**Readiness rationale:** Your readiness score (83 – High) aligns with a balanced HRV (58 ms vs 7‑day avg 52 ms) and a low resting HR (59 bpm). Sleep was solid (7.1 h, score 87) and ACWR is optimal (0.8). No red flags in load or stress history, so the body appears well‑recovered for a high‑intensity effort.
-
-**In‑session guardrails:** - Watch HR; if it climbs > 180 bpm early or you feel unusually labored, trim the interval length or drop to 5 × 800 m.  
-- If the early‑morning heat feels > 32 °C, reduce pace by ~5 % and focus
+**Readiness rationale** – Sleep was 7.1 h with a solid 87 score, HRV is
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
