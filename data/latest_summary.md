@@ -13,10 +13,11 @@
 ## Today's Workout
 
 - **Malolos - Run + Strides/Hills** — 6.04km · 46:37 · 7:43/km · HR 139/151 max
+  - Impact load: 6.5 km
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
   - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
   - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
-  - 🧠 The six work‑reps stayed firmly in the easy aerobic zone (7:14 – 8:01 min/km, HR 124 → 147 bpm) and the modest upward HR trend matches the expected warm‑up‑to‑steady‑state progression for a Wednesday easy + strides/hills session. Pace drift was slight, with the fastest rep (7:14) occurring at the end, indicating the effort settled into the target 6:40‑7:15 min/km range rather than slipping. The aerobic training effect (2.6) and the “NO_ANAEROBIC_BENEFIT” label align with the prescribed stimulus, and the stamina dip to 87 % (min 83 %) is typical for a sub‑hour easy run. No red flags appear relative to the current bridge phase.
+  - 🧠 The six‑rep main set lasted 38:16, with rep paces from 8:01 to 7:14 (min/km) (average 7:34
 
 ## Next Session
 - **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08
