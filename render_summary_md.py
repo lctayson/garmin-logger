@@ -745,6 +745,11 @@ def _activity_detail_lines(act: dict[str, Any], readiness_line: str | None = Non
         bit += f" — {' · '.join(detail)}"
     lines = [bit]
 
+    # Garmin activity impact_load is supplied in meters; render it as distance.
+    impact_load_m = _num(act.get("impact_load"))
+    if impact_load_m is not None:
+        lines.append(f"  - Impact load: {impact_load_m / 1000.0:.1f} km")
+
     te = act.get("training_effect")
     if isinstance(te, dict):
         te_bits = []
