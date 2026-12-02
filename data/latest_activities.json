@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The six‑rep main set averaged 7:34 /km (range 7:14–8:01 /km) with a steady HR climb from 124 bpm to 147 bpm, staying well below the sub‑threshold zone (≈5:20–5:35 /km, 158–168 bpm) that Tuesday sessions target, so the work matched the intended easy‑run/stride‑hill purpose. The modest pace drop after the first slower rep and the progressive HR rise simply reflect a normal warm‑up transition rather than any drift or fatigue issue. With a morning readiness score of 77 (high) and only a 13‑point stamina dip to 87, the session’s aerobic load (AEROBIC_BASE 2.6) was appropriate and did not generate any anaerobic stimulus, as reflected by the “NO_ANAEROBIC_BENEFIT” flag.",
+      "ai_analysis": "The six easy‑run reps averaged 7:34 /km with a gradual HR rise from 124 to 147 bpm, staying within the intended aerobic zone for a Wednesday easy + strides/hills session and providing no measurable anaerobic stimulus (ANAEROBIC ≈ 0.8). Pace drifted slightly faster toward the end (7:14 /km) while HR climbed, a normal pattern as the effort progressed rather than a sign of overload. Your morning readiness was high (score 77), and the post‑run drop to 66 reflects the normal acute cost of the 38‑minute work block rather than a recovery problem.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
