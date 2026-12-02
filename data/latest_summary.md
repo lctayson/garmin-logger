@@ -18,7 +18,12 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Thursday VO‑2 max interval session;
+- **Decision:** Proceed with today’s scheduled Thursday VO₂‑max interval session (shorter, high‑intensity repeats). All readiness indicators are solid – high score (83), low resting HR (59 bpm), balanced HRV (58 ms vs 52 ms 7‑day avg), optimal ACWR (0.8) – so a hard workout is appropriate.  
+
+- **Workout execution (as planned):**  
+  1. **Warm‑up:** 10 min easy jog (≈7:30 / km) + dynamic drills + 2×80 m strides, ending with a few short pickups to raise HR into the low‑steady zone.  
+  2. **Main set:** 6 × 800 m at VO₂‑max pace (~4:55 / km) with 2‑min active recovery jog (≈7:30 / km) between reps. Aim for HR 170‑176 bpm on the intervals; adjust pace if HR spikes early due to heat.  
+  3. **Cool‑down:** 8‑10 min easy jog back to <150 bpm, followed by light
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
