@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The six‑rep main set (38 min 16 s total) held an average pace of 7:34 /km, ranging from 8:01 to 7:14 /km, and heart rate climbed from 124 bpm to 147 bpm—squarely within the easy‑aerobic zone rather than sub‑threshold or VO₂max intensity. The training‑effect output (aerobic 2.6, anaerobic 0.8) confirms that the session provided a solid aerobic base but no meaningful anaerobic stimulus, matching the typical Wednesday easy‑run + strides/hills format. Stamina fell from 100 % to 87 % (low 83 %), which is expected for a 6 km effort in warm conditions and does not raise a recovery concern. Morning readiness was high (score 77), and the post‑run drop to 66 still shows “good” recovery‑time percent (74 %), so the workout was executed as intended.",
+      "ai_analysis": "The six‑rep main set lasted 38 min 16 s at an average pace of 7:34 /km (range 7:14–8:01 /km) with a steady HR climb from 124 bpm to 147 bpm, ending at a time‑weighted 138 bpm—well within the easy aerobic zone (≈6:40–7:15 /km, 145–155 bpm) rather than the prescribed sub‑threshold effort for a Tuesday session. Consequently the training‑effect output shows only aerobic base maintenance (aerobic 2.6, anaerobic 0.8) and no meaningful VO₂max stimulus, which matches the intended easy‑run‑plus‑strides/hills format. Your morning readiness score of 77 (high) and stable recovery metrics suggest the low‑intensity execution was well‑tolerated and did not add undue load. No red‑flag risk factors appear for today’s workout.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]

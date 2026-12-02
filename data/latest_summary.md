@@ -16,7 +16,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
   - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
   - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
-  - 🧠 The six‑rep main set (38 min 16 s total) held an average pace of 7:34 /km, ranging from 8:01 to 7:14 /km, and heart rate climbed from 124 bpm to 147 bpm—squarely within the easy‑aerobic zone rather than sub‑threshold or VO₂max intensity. The training‑effect output (aerobic 2.6, anaerobic 0.8) confirms that the session provided a solid aerobic base but no meaningful anaerobic stimulus, matching the typical Wednesday easy‑run + strides/hills format. Stamina fell from 100 % to 87 % (low 83 %), which is expected for a 6 km effort in warm conditions and does not raise a recovery concern. Morning readiness was high (score 77), and the post‑run drop to 66 still shows “good” recovery‑time percent (74 %), so the workout was executed as intended.
+  - 🧠 The six‑rep main set lasted 38 min 16 s at an average pace of 7:34 /km (range 7:14–8:01 /km) with a steady HR climb from 124 bpm to 147 bpm, ending at a time‑weighted 138 bpm—well within the easy aerobic zone (≈6:40–7:15 /km, 145–155 bpm) rather than the prescribed sub‑threshold effort for a Tuesday session. Consequently the training‑effect output shows only aerobic base maintenance (aerobic 2.6, anaerobic 0.8) and no meaningful VO₂max stimulus, which matches the intended easy‑run‑plus‑strides/hills format. Your morning readiness score of 77 (high) and stable recovery metrics suggest the low‑intensity execution was well‑tolerated and did not add undue load. No red‑flag risk factors appear for today’s workout.
 
 ## Next Session
 - **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08
@@ -30,7 +30,8 @@
 
 - **ACWR:** 0.9 (Optimal) — acute 609 / chronic 614 (chronic range 491.2–921)
 - **7-day volume:** 33.7km vs 28-day avg 41.3km (-18%)
-- **Running tolerance:** 62.3% (Medium) — 33.7km of 65.3km weekly cap, acute impact load 40.7
+- **Running tolerance:** 62.3% (Medium) — 33.7km of 65.3km weekly cap
+- **Impact load:** 40.7 km
 - ⚠️ **Aerobic Low:** 1153.3 (target 600–1144 — +9 over)
 - **Aerobic High:** 1268.8 (target 922–1466 — in range)
 - ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
@@ -43,13 +44,13 @@
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| T | Run + Strides/Hills | 6k · 43:39 | 94 |
-| F | Rest | — | — |
-| S | Guiguinto Run/Malolos Run/TT Warm Up | 9.6k · 1:01:43 | 256 |
-| S | Malolos Run | 6k · 43:19 | 75 |
-| M | Strength A | 26:23 | 3 |
-| T | BHM W11: 2x8min Thr | 6k · 40:15 | 134 |
 | W | Run + Strides/Hills | 6k · 46:37 | 71 |
+| T | BHM W11: 2x8min Thr | 6k · 40:15 | 134 |
+| M | Strength A | 26:23 | 3 |
+| S | Malolos Run | 6k · 43:19 | 75 |
+| S | Guiguinto Run/Malolos Run/TT Warm Up | 9.6k · 1:01:43 | 256 |
+| F | Rest | — | — |
+| T | Run + Strides/Hills | 6k · 43:39 | 94 |
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
