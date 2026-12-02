@@ -452,6 +452,9 @@ def _this_week_lines(payload: dict[str, Any], data_dir: str | None = None) -> li
 
     if not table_rows:
         return []
+    # The source trend is chronological (oldest first); present the week as a log,
+    # with the first workout performed at the top.
+    table_rows.reverse()
     range_label = _week_range_label(seen_dates)
     title = f"## This Week ({range_label})" if range_label else "## This Week"
     
@@ -674,10 +677,12 @@ def _load_lines(payload: dict[str, Any], summary: dict[str, Any]) -> list[str]:
         weekly_cap = _num(tolerance.get("weekly_tolerance"))
         if actual is not None and weekly_cap is not None:
             bit += f" — {actual:g}km of {weekly_cap:g}km weekly cap"
-        acute_impact = _num(tolerance.get("acute_impact_load"))
-        if acute_impact is not None:
-            bit += f", acute impact load {acute_impact:g}"
         lines.append(bit)
+
+    acute_impact = _num(tolerance.get("acute_impact_load"))
+    if acute_impact is not None:
+        distance_unit = str(tolerance.get("distance_unit") or "km")
+        lines.append(f"- **Impact load:** {acute_impact:g} {distance_unit}")
 
     for name, label in (("aerobic_low", "Aerobic Low"), ("aerobic_high", "Aerobic High"), ("anaerobic", "Anaerobic")):
         value = _num(balance.get(name))
