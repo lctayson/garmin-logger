@@ -16,7 +16,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.8
   - MS: 5.06k @ 7:34 138bpm 0.80m 166spm 281ms 8.0cm 236w
   - Readiness 77 → 66 (Recovered And Ready) · Recovery 16h 19m
-  - 🧠 The six‑rep main set lasted 38 min 16 s at an average pace of 7:34 /km (range 7:14–8:01 /km) with a steady HR climb from 124 bpm to 147 bpm, ending at a time‑weighted 138 bpm—well within the easy aerobic zone (≈6:40–7:15 /km, 145–155 bpm) rather than the prescribed sub‑threshold effort for a Tuesday session. Consequently the training‑effect output shows only aerobic base maintenance (aerobic 2.6, anaerobic 0.8) and no meaningful VO₂max stimulus, which matches the intended easy‑run‑plus‑strides/hills format. Your morning readiness score of 77 (high) and stable recovery metrics suggest the low‑intensity execution was well‑tolerated and did not add undue load. No red‑flag risk factors appear for today’s workout.
+  - 🧠 The six work‑reps stayed firmly in the easy aerobic zone (7:14 – 8:01 min/km, HR 124 → 147 bpm) and the modest upward HR trend matches the expected warm‑up‑to‑steady‑state progression for a Wednesday easy + strides/hills session. Pace drift was slight, with the fastest rep (7:14) occurring at the end, indicating the effort settled into the target 6:40‑7:15 min/km range rather than slipping. The aerobic training effect (2.6) and the “NO_ANAEROBIC_BENEFIT” label align with the prescribed stimulus, and the stamina dip to 87 % (min 83 %) is typical for a sub‑hour easy run. No red flags appear relative to the current bridge phase.
 
 ## Next Session
 - **Planned:** Thu, Dec 3 — 7k as 5×3min @ TT-based VO₂ band; 2min walk-jog ≤172bpm 5:05-5:08
@@ -48,7 +48,7 @@
 | T | BHM W11: 2x8min Thr | 6k · 40:15 | 134 |
 | M | Strength A | 26:23 | 3 |
 | S | Malolos Run | 6k · 43:19 | 75 |
-| S | Guiguinto Run/Malolos Run/TT Warm Up | 9.6k · 1:01:43 | 256 |
+| S | TT Warm Up/Malolos Run/Guiguinto Run | 9.6k · 1:01:43 | 256 |
 | F | Rest | — | — |
 | T | Run + Strides/Hills | 6k · 43:39 | 94 |
 

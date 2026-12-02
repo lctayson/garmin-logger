@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The six‑rep main set lasted 38 min 16 s at an average pace of 7:34 /km (range 7:14–8:01 /km) with a steady HR climb from 124 bpm to 147 bpm, ending at a time‑weighted 138 bpm—well within the easy aerobic zone (≈6:40–7:15 /km, 145–155 bpm) rather than the prescribed sub‑threshold effort for a Tuesday session. Consequently the training‑effect output shows only aerobic base maintenance (aerobic 2.6, anaerobic 0.8) and no meaningful VO₂max stimulus, which matches the intended easy‑run‑plus‑strides/hills format. Your morning readiness score of 77 (high) and stable recovery metrics suggest the low‑intensity execution was well‑tolerated and did not add undue load. No red‑flag risk factors appear for today’s workout.",
+      "ai_analysis": "The six work‑reps stayed firmly in the easy aerobic zone (7:14 – 8:01 min/km, HR 124 → 147 bpm) and the modest upward HR trend matches the expected warm‑up‑to‑steady‑state progression for a Wednesday easy + strides/hills session. Pace drift was slight, with the fastest rep (7:14) occurring at the end, indicating the effort settled into the target 6:40‑7:15 min/km range rather than slipping. The aerobic training effect (2.6) and the “NO_ANAEROBIC_BENEFIT” label align with the prescribed stimulus, and the stamina dip to 87 % (min 83 %) is typical for a sub‑hour easy run. No red flags appear relative to the current bridge phase.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
