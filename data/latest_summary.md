@@ -18,7 +18,7 @@
   - Intervals: 5 work reps · pace drift -6.8% · HR +12bpm
   - MS: 2.95k @ 5:05 159bpm 1.07m 184spm 236ms 8.2cm 337w
   - Readiness 83 → 65 (Recovery In Progress) · Recovery 1d 0h 14m
-  - 🧠 The five 3‑minute VO₂‑max reps were run at 5:05‑5:07 /km (average 5:06), which sits squarely in the prescribed 4:50‑5:15 /km VO₂‑max zone for this phase, and the pace remained essentially flat across reps. Heart rate climbed from 151 bpm to 163 bpm (≈12 bpm rise) and the training‑effect scores (aerobic 3.5, anaerobic 0.6) reflect a solid aerobic stimulus with the expected lack of anaerobic load for a pure VO₂ session. Stamina fell from 99 % to the low‑70 % range, yet the morning readiness was “High” (score 83), indicating the session’s load was appropriate and not excessive.
+  - 🧠 The five 3‑minute reps held a tight pace range of 5:05–5:07 /km (average 5:06 /km), which sits at the slower edge of the VO2‑max target window (≈4:50–5:15 /km) for this phase, yet the rep‑average HR rose only from 151 to 163 bpm—well below the typical 170‑178 bpm expected for true VO2‑max work. The −6.8 % pace‑efficiency drift reflects the modest HR climb (Δ12 bpm) without any appreciable pace gain, and the training‑effect scores (aerobic 3.5, anaerobic 0.6) confirm a solid aerobic stimulus but negligible anaerobic load. Stamina fell from 99 % to 73 % (min 71 %), and post‑run readiness dropped from 83 to 65, consistent with the 140‑point load and the modest HR intensity. For the next Thursday session, aim to push the rep HR into the low‑170s—by either a slight pace increase
 
 ## Next Session
 - **Planned:** Fri, Dec 4 — REST + Core
