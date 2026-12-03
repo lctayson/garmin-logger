@@ -690,7 +690,7 @@
         ]
       },
       "lap_count": 17,
-      "ai_analysis": "The five 3‑minute reps hit an average pace of 5:06 /km (range 5:05‑5:07), squarely inside the prescribed VO2‑max zone (≈4:50‑5:15 /km) and the HR rose from 151 to 163 bpm, ending at a time‑weighted 159 bpm, matching the expected VO2‑max HR range. The –6.8 % pace‑efficiency drift reflects a modest slowdown across reps (likely heat‑related), but the consistent rep paces and progressive HR indicate the intended VO2 stimulus was delivered. Stamina fell from 99 % to a low of 71 % and body‑battery dropped –12, yet the morning readiness score of 83 (High) suggests sufficient recovery for today’s session. Overall, execution was on target with only a minor efficiency dip to watch in future interval blocks.",
+      "ai_analysis": "The 5 × 3‑min VO₂max repeats were run at a steady 5:05–5:07 km⁻¹ (average 5:06), which sits at the slower edge of the prescribed 4:50–5:15 km⁻¹ VO₂ range, but the rep‑average HR climbed from 151 bpm to 163 bpm, staying well below the typical 170‑178 bpm VO₂max zone and explaining the “NO_ANAEROBIC_BENEFIT” label. The –6.8 % pace‑efficiency drift together with a +12 bpm HR rise suggests a modest loss of running economy across the block, likely due to heat‑related cardiac cost rather than a true pacing error. With a morning readiness of 83 (high) and an acute load jump from 506 to 685, the session was a solid aerobic stimulus but did not deliver the intended high‑intensity VO₂max load for the bridge phase.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
