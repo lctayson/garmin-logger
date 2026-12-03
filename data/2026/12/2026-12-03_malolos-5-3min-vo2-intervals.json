@@ -690,7 +690,7 @@
         ]
       },
       "lap_count": 17,
-      "ai_analysis": "Today's Thursday VO2 interval session hit the intended intensity: the five 3‑minute reps averaged 5:06 /km (inside the 4:50–5:15 /km VO2max window) and heart rate rose from 151 bpm in the first rep to 163 bpm by the last, reflecting the expected progressive load. The –6.8 % pace‑efficiency drift mirrors the 12 bpm HR increase and the stamina drop from 99 % to 73",
+      "ai_analysis": "The five 3‑minute VO₂‑max reps were run at a tight 5:05‑5:07 /km pace, landing squarely inside the prescribed 4:50‑5:15 /km range, but the time‑weighted heart‑rate average of 159 bpm (151‑163 bpm per rep) fell well short of the expected 170‑178 bpm for true VO₂‑max intensity. The –6.8 % pace‑efficiency drift across the set, together with a 12 bpm HR rise, signals that the later reps required more cardiovascular effort to hold the same speed, indicating a modest decline in efficiency. Stamina dropped from 99 % to 73 % (min 71 %) and the training‑effect readout shows aerobic gain (3.5) with negligible anaerobic benefit, which aligns with the session’s purpose in the bridge phase. Morning readiness was high (score 83, resting HR 59), and the post‑run recovery metrics (score 65, moderate recovery‑time % 61) reflect the expected acute load of a VO₂‑max interval workout.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
