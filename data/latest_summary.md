@@ -18,7 +18,7 @@
   - Intervals: 5 work reps · pace drift -6.8% · HR +12bpm
   - MS: 2.95k @ 5:05 159bpm 1.07m 184spm 236ms 8.2cm 337w
   - Readiness 83 → 65 (Recovery In Progress) · Recovery 1d 0h 14m
-  - 🧠 The five 3‑minute VO₂max reps hit the prescribed 5:05–5:07 km pace range, staying inside the 4:50–5:15 km target for this phase, but the average heart‑rate (≈159 bpm) remained well below the expected ~170‑178 bpm for true VO₂max intensity, suggesting the heat or a slightly conservative effort limited cardiovascular load. Despite the steady paces, the –6.8 % pace‑efficiency drift and a 12‑bpm rise in HR across the set coincide with a stamina drop from 99 % to 73 %, indicating accumulating fatigue within the short interval block. The training effect shows a solid aerobic VO₂max gain (3.5) with minimal anaerobic contribution, aligning with the bridge‑phase goal of VO₂ maintenance rather than high‑intensity anaerobic work. Morning readiness was high (score 83), yet the post‑run score fell to 65, matching the moderate acute load (140) and the observed stamina depletion.
+  - 🧠 The Thursday VO₂ interval session hit the intended intensity: each 3‑min rep was held at 5:05‑5:07 /km, comfortably inside the 4:50‑5:15 /km VO₂‑max window, and heart rate rose from 151 bpm to 163 bpm, approaching the upper sub‑threshold range. Interval drift was minimal—pace stayed within a 2‑second band and the –6.8 % pace‑efficiency drift mirrors the modest HR rise, showing consistent effort across the five reps. Stamina dropped from 99
 
 ## Next Session
 - **Planned:** Fri, Dec 4 — REST + Core
