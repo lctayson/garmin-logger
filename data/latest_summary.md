@@ -18,7 +18,7 @@
   - Intervals: 5 work reps · pace drift -6.8% · HR +12bpm
   - MS: 2.95k @ 5:05 159bpm 1.07m 184spm 236ms 8.2cm 337w
   - Readiness 83 → 65 (Recovery In Progress) · Recovery 1d 0h 14m
-  - 🧠 The 5 × 3‑min work block was run at 5:05–
+  - 🧠 The five 3‑minute reps were run at 5:05–5:07 /km (average 5:06 /km), which sits squarely in the VO2‑max pace window (≈4:50–5:15 /km) for your current phase, but the time‑weighted HR stayed at 159 bpm—well below the 170‑178 bpm range typical for true VO2‑max stimulus. The –6.8 % pace‑efficiency drift shows a modest speed gain across the set while HR rose 12 bpm, indicating the effort became slightly more economical rather than more taxing. With a morning readiness score of 83 (high) and a load of 140 AU, the session was appropriately demanding for a bridge‑phase quality day, though the limited HR elevation suggests you could push a bit harder on the next VO2 interval to capture the intended cardiac load.
 
 ## Next Session
 - **Planned:** Fri, Dec 4 — REST + Core
