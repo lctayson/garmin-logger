@@ -18,7 +18,7 @@
   - Intervals: 5 work reps · pace drift -6.8% · HR +12bpm
   - MS: 2.95k @ 5:05 159bpm 1.07m 184spm 236ms 8.2cm 337w
   - Readiness 83 → 65 (Recovery In Progress) · Recovery 1d 0h 14m
-  - 🧠 The 5 × 3‑min VO₂‑max main set was run at an average 5:06
+  - 🧠 Today's Thursday VO2 interval session hit the intended intensity: the five 3‑minute reps averaged 5:06 /km (inside the 4:50–5:15 /km VO2max window) and heart rate rose from 151 bpm in the first rep to 163 bpm by the last, reflecting the expected progressive load. The –6.8 % pace‑efficiency drift mirrors the 12 bpm HR increase and the stamina drop from 99 % to 73
 
 ## Next Session
 - **Planned:** Fri, Dec 4 — REST + Core

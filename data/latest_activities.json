@@ -690,7 +690,7 @@
         ]
       },
       "lap_count": 17,
-      "ai_analysis": "The 5 × 3‑min VO₂‑max main set was run at an average 5:06",
+      "ai_analysis": "Today's Thursday VO2 interval session hit the intended intensity: the five 3‑minute reps averaged 5:06 /km (inside the 4:50–5:15 /km VO2max window) and heart rate rose from 151 bpm in the first rep to 163 bpm by the last, reflecting the expected progressive load. The –6.8 % pace‑efficiency drift mirrors the 12 bpm HR increase and the stamina drop from 99 % to 73",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
