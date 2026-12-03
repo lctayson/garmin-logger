@@ -690,7 +690,7 @@
         ]
       },
       "lap_count": 17,
-      "ai_analysis": "The 5 × 3‑min VO₂max repeats were run at a steady 5:05–5:07 km⁻¹ (average 5:06), which sits at the slower edge of the prescribed 4:50–5:15 km⁻¹ VO₂ range, but the rep‑average HR climbed from 151 bpm to 163 bpm, staying well below the typical 170‑178 bpm VO₂max zone and explaining the “NO_ANAEROBIC_BENEFIT” label. The –6.8 % pace‑efficiency drift together with a +12 bpm HR rise suggests a modest loss of running economy across the block, likely due to heat‑related cardiac cost rather than a true pacing error. With a morning readiness of 83 (high) and an acute load jump from 506 to 685, the session was a solid aerobic stimulus but did not deliver the intended high‑intensity VO₂max load for the bridge phase.",
+      "ai_analysis": "The five 3‑minute VO₂max reps hit the prescribed 5:05–5:07 km pace range, staying inside the 4:50–5:15 km target for this phase, but the average heart‑rate (≈159 bpm) remained well below the expected ~170‑178 bpm for true VO₂max intensity, suggesting the heat or a slightly conservative effort limited cardiovascular load. Despite the steady paces, the –6.8 % pace‑efficiency drift and a 12‑bpm rise in HR across the set coincide with a stamina drop from 99 % to 73 %, indicating accumulating fatigue within the short interval block. The training effect shows a solid aerobic VO₂max gain (3.5) with minimal anaerobic contribution, aligning with the bridge‑phase goal of VO₂ maintenance rather than high‑intensity anaerobic work. Morning readiness was high (score 83), yet the post‑run score fell to 65, matching the moderate acute load (140) and the observed stamina depletion.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
