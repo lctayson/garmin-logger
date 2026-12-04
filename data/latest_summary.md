@@ -15,7 +15,7 @@
 - **Friday Core & Stability** — 0.0km · 21:27 · HR 93/113 max
   - TE: Aerobic Base · aerobic 0.2 · anaerobic 0
   - Readiness 76 → 76 (Well Recovered) · Recovery 0h
-  - 🧠 The 21‑minute core & stability session produced a negligible aerobic stimulus (AEROBIC 0.2 AE) and essentially zero anaerobic benefit, which aligns with its strength‑focused purpose and explains the modest body‑battery dip of –1.0. Your morning readiness was high (score 76, sleep 81, resting HR 58), and the post‑exercise snapshot shows no change, indicating the session did not tax recovery capacity. No running main‑set data are present, so execution of any prescribed pace/HR targets cannot be assessed.
+  - 🧠 The Friday core‑and‑stability session delivered a very modest aerobic stimulus (aerobic TE 0.2, no anaerobic contribution) and a low overall load of 3.6, which is appropriate for a non‑running recovery day. Your morning readiness was high (score 76, “Well Recovered”) and remained unchanged after the workout, indicating the session did not tax your system. Since there was no running main set, there’s nothing to verify against pacing or HR targets, and the session aligns with the planned strength work for this phase.
 
 ## Next Session
 - **Planned:** Sat, Dec 5 — 14K EZ, HR ≤150; no fast finish
