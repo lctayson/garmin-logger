@@ -19,9 +19,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s long‑run, but keep it fully **easy**; skip any fast HM‑finish or added mileage.  
+**Decision** – Proceed with today’s scheduled long run, but treat it as an *easy‑aerobic* effort; only add the optional half‑marathon‑pace finish if you feel fully recovered after the first half.
 
-**Workout execution** – 1️⃣ Warm‑up: 10 min easy jog (≈7:30 /km) + 2
+**Workout execution** – - **Warm‑up:** 10 min easy jog (≈7:30‑7:45 /km) + 4 × 20 s strides, gradually building to sub‑threshold HR.  
+- **Main set:** Run the planned distance at easy aerobic pace (≈7:10‑7:30 /km, HR ≤ 150 bpm). If you decide to try the HM‑effort finish, add a 3 km segment at ~5:35 /km (≈158‑168 bpm) after you
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
