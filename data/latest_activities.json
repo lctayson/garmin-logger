@@ -137,7 +137,7 @@
         ]
       },
       "lap_count": 1,
-      "ai_analysis": "The Friday core‑and‑stability session produced a very low aerobic stimulus (training effect 0.2 AEROBIC_BASE, HR averaging only 93 bpm) and no anaerobic load, which aligns with its purpose as a non‑running recovery day. Your readiness score is 76 (High) with a resting HR of 58 bpm, indicating you entered the session well‑recovered and the modest load (3.6) should not tax your subsequent training. No execution concerns arise, and the data suggest the strength work was appropriately easy for the bridge phase.",
+      "ai_analysis": "The 21‑minute core & stability session produced a negligible aerobic stimulus (AEROBIC 0.2 AE) and essentially zero anaerobic benefit, which aligns with its strength‑focused purpose and explains the modest body‑battery dip of –1.0. Your morning readiness was high (score 76, sleep 81, resting HR 58), and the post‑exercise snapshot shows no change, indicating the session did not tax recovery capacity. No running main‑set data are present, so execution of any prescribed pace/HR targets cannot be assessed.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
