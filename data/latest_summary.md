@@ -19,17 +19,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision** – Proceed with today’s scheduled long‑run, but keep it fully easy (no HM‑specific finish) given a moderate readiness score and only 6.8 h sleep last night.  
+**Decision** – Proceed with today’s scheduled long‑run, but keep it easy‑aerobic; skip any optional half‑marathon‑pace finish unless you feel fully recovered.
 
-- **Warm‑up** – 10‑15 min easy jog (≈7:30 /km, HR ≤150 bpm) plus a few dynamic leg swings; stay in Zone 2.  
-
-- **Main set** – Run at easy‑aerobic pace (≈6:45–7:10 /km, HR 145‑155 bpm). If you feel strong after the first 60 % of the distance, you may add a brief 2‑km “negative‑split” segment at sub‑threshold pace (≈5:30 /km, HR ≤168 bpm); otherwise stay steady.  
-
-- **Cool‑down** – 5‑10 min very easy jog or walk, followed by light stretching.  
-
-- **Readiness rationale** – Resting HR is low (61 bpm) and HRV is balanced, while ACWR is low (0.7), indicating good systemic recovery. The only flag is <7 h sleep and a moderate overall readiness score; therefore keep intensity modest.  
-
-- **
+**Workout (typical Saturday long‑run)**  
+- **Warm‑up:** 10‑15 min easy
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
