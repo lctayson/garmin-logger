@@ -19,13 +19,8 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Saturday long run, but keep it fully easy (no HM‑effort finish) given the modest fatigue signals.  
-
-**Workout execution** – *Warm‑up*: 10‑15 min easy jog (≈7:30 /km, HR ≤150 bpm).  
-*Main set*: steady easy‑aerobic pace – 6:40‑7:15 /km, staying in Zone 2 (≈145‑155 bpm) for the prescribed distance (typically 12‑16 km on a Saturday).  
-*Cool‑down*: 5‑10 min relaxed jog or walk, finish with light stretching.  
-
-**Readiness rationale** – Readiness score 69 (moderate) with a balanced HRV but a night‑to‑night drop (38 ms vs 7‑day avg 50 ms) and resting HR 61 bpm – a mild fatigue cue. Sleep was decent (6.8 h, “Good” history) and ACWR
+**Decision – go ahead, but dial back intensity**  
+Your readiness is “moderate” (score 69) with good sleep history, but tonight’s HRV (38 ms) is well below your 7‑day average (50 ms
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
