@@ -1,77 +1,83 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "readiness": {
     "vo2_max": 45.0,
     "vo2_max_precise": 45.3,
-    "score": 76,
-    "level": "High",
-    "feedback": "Well Recovered",
-    "resting_hr": 58,
-    "hrv_last_night_avg_ms": 49.0,
-    "hrv_7_day_avg_ms": 51.0,
+    "score": 69,
+    "level": "Moderate",
+    "feedback": "Good Sleep History",
+    "resting_hr": 61,
+    "hrv_last_night_avg_ms": 38.0,
+    "hrv_7_day_avg_ms": 50.0,
     "hrv_status": "BALANCED",
-    "sleep_hours": 8.32,
-    "sleep_hours_including_previous_day_nap": 8.32,
-    "sleep_score": 81,
+    "sleep_hours": 6.8,
+    "sleep_hours_including_previous_day_nap": 6.8,
+    "sleep_score": 75,
     "recovery_hours": 0.0,
     "hrv_baseline": {
       "lowUpper": 44.0,
       "balancedLow": 47.0,
       "balancedUpper": 58.0,
-      "markerValue": 0.43180847
+      "markerValue": 0.38635254
     },
     "factor_details": {
-      "sleep_score": {"percent": 72, "feedback": "Good"},
-      "sleep_history": {"percent": 82, "feedback": "Good"},
-      "recovery_time": {"percent": 100, "feedback": "Very Good"},
-      "acwr": {"percent": 94, "feedback": "Good"},
-      "hrv": {"percent": 100, "feedback": "Very Good"},
-      "stress_history": {"percent": 63, "feedback": "Moderate"}
-    },
-    "snapshots": [
-      {
-        "timestamp_local": "2026-12-04T07:33:07.0",
-        "context": "AFTER_WAKEUP_RESET",
-        "score": 76,
-        "feedback": "WELL_RECOVERED",
-        "recovery_minutes": 0,
-        "acute_load": 564,
-        "recovery_time_change": "REACHED_ZERO"
+      "sleep_score": {
+        "percent": 62,
+        "feedback": "Moderate"
       },
-      {
-        "timestamp_local": "2026-12-04T19:18:17.0",
-        "context": "AFTER_POST_EXERCISE_RESET",
-        "score": 76,
-        "feedback": "WELL_RECOVERED",
-        "recovery_minutes": 0,
-        "acute_load": 568,
-        "recovery_time_change": "REACHED_ZERO"
+      "sleep_history": {
+        "percent": 76,
+        "feedback": "Good"
+      },
+      "recovery_time": {
+        "percent": 100,
+        "feedback": "Very Good"
+      },
+      "acwr": {
+        "percent": 100,
+        "feedback": "Very Good"
+      },
+      "hrv": {
+        "percent": 100,
+        "feedback": "Very Good"
+      },
+      "stress_history": {
+        "percent": 54,
+        "feedback": "Moderate"
       }
-    ]
+    },
+    "ai_analysis": "**Decision** – Proceed with today’s long‑run, but keep it fully **easy**; skip any fast HM‑finish or added mileage.  \n\n**Workout execution** – 1️⃣ Warm‑up: 10 min easy jog (≈7:30 /km) + 2",
+    "ai_analysis_provider": "groq:openai/gpt-oss-120b",
+    "ai_analysis_version": 2
   },
-  "health": {"steps": 562},
+  "health": {
+    "steps": 45
+  },
   "sleep": {
-    "deep_h": 1.03,
-    "light_h": 6.03,
-    "rem_h": 1.25,
-    "awake_h": 0.65,
+    "deep_h": 0.82,
+    "light_h": 4.98,
+    "rem_h": 1.0,
+    "awake_h": 0.48,
     "baseline_h": 7.0,
     "need_h": 7.0,
     "next_need_h": 7.0,
-    "feedback": "No Change No Adjustments",
-    "training_feedback": "No Change",
-    "sleep_history_adjustment": "No Change",
+    "feedback": "No Change Balanced",
+    "training_feedback": "Chronic",
+    "sleep_history_adjustment": "Decreasing",
     "hrv_adjustment": "No Change",
     "nap_adjustment": "No Change",
     "previous_day_nap": null
   },
   "load": {
-    "acute_load": 568,
-    "chronic_load": 607,
-    "acwr": 0.9,
-    "acwr_percent": 38,
-    "acwr_status": "Optimal",
-    "chronic_load_range": {"min": 485.6, "max": 910.5},
+    "acute_load": 462,
+    "chronic_load": 585,
+    "acwr": 0.7,
+    "acwr_percent": 29,
+    "acwr_status": "Low",
+    "chronic_load_range": {
+      "min": 468.0,
+      "max": 877.5
+    },
     "training_status": "Maintaining 2"
   },
   "vo2_max": 45.0,
@@ -79,39 +85,48 @@
   "race_predictions": {
     "5k": "25:53",
     "10k": "54:46",
-    "half_marathon": "2:05:17",
-    "marathon": "4:41:25"
+    "half_marathon": "2:05:16",
+    "marathon": "4:41:22"
   },
   "load_balance": {
-    "aerobic_low": 1153.1,
-    "aerobic_low_target": [602, 1146],
+    "aerobic_low": 1022.4,
+    "aerobic_low_target": [
+      602,
+      1146
+    ],
     "aerobic_high": 1196.3,
-    "aerobic_high_target": [920, 1464],
+    "aerobic_high_target": [
+      920,
+      1464
+    ],
     "anaerobic": 38.1,
-    "anaerobic_target": [217, 544],
+    "anaerobic_target": [
+      217,
+      544
+    ],
     "load_focus": "Anaerobic Shortage"
   },
   "running_tolerance": {
-    "acute_impact_load": 39.3,
+    "acute_impact_load": 33.6,
     "weekly_tolerance": 65.3,
-    "actual_7_day_distance": 34.7,
+    "actual_7_day_distance": 25.1,
     "status": "Medium",
-    "percent_of_tolerance": 60.2
+    "percent_of_tolerance": 51.5
   },
   "training_history": {
     "7_day": {
       "total_endurance": {
-        "activity_count": 9,
-        "distance": 34.68,
-        "duration_hours": 4.77,
-        "exercise_load": 682.6
+        "activity_count": 6,
+        "distance": 25.13,
+        "duration_hours": 3.75,
+        "exercise_load": 426.9
       },
       "sports": {
         "running": {
-          "activity_count": 7,
-          "distance": 34.68,
-          "duration_hours": 3.98,
-          "exercise_load": 676.0
+          "activity_count": 4,
+          "distance": 25.13,
+          "duration_hours": 2.95,
+          "exercise_load": 420.3
         },
         "other": {
           "activity_count": 2,
@@ -122,23 +137,23 @@
       }
     },
     "28_day": {
-      "avg_weekly_running_distance": 40.8,
+      "avg_weekly_running_distance": 37.3,
       "weekly_total_endurance": [
         {
-          "week_start": "2026-11-07",
-          "week_end": "2026-11-13",
+          "week_start": "2026-11-08",
+          "week_end": "2026-11-14",
           "total_endurance": {
             "activity_count": 7,
             "distance": 45.29,
-            "duration_hours": 6.47,
-            "exercise_load": 664.7
+            "duration_hours": 6.44,
+            "exercise_load": 675.3
           },
           "sports": {
             "running": {
               "activity_count": 5,
               "distance": 45.29,
-              "duration_hours": 5.33,
-              "exercise_load": 657.4
+              "duration_hours": 5.3,
+              "exercise_load": 668.0
             },
             "other": {
               "activity_count": 2,
@@ -149,20 +164,20 @@
           }
         },
         {
-          "week_start": "2026-11-14",
-          "week_end": "2026-11-20",
+          "week_start": "2026-11-15",
+          "week_end": "2026-11-21",
           "total_endurance": {
             "activity_count": 7,
             "distance": 43.15,
-            "duration_hours": 5.92,
-            "exercise_load": 645.3
+            "duration_hours": 5.97,
+            "exercise_load": 630.0
           },
           "sports": {
             "running": {
               "activity_count": 5,
               "distance": 43.15,
-              "duration_hours": 5.1,
-              "exercise_load": 634.6
+              "duration_hours": 5.15,
+              "exercise_load": 619.3
             },
             "other": {
               "activity_count": 2,
@@ -173,20 +188,20 @@
           }
         },
         {
-          "week_start": "2026-11-21",
-          "week_end": "2026-11-27",
+          "week_start": "2026-11-22",
+          "week_end": "2026-11-28",
           "total_endurance": {
-            "activity_count": 7,
-            "distance": 40.19,
-            "duration_hours": 5.33,
-            "exercise_load": 473.4
+            "activity_count": 9,
+            "distance": 35.71,
+            "duration_hours": 4.64,
+            "exercise_load": 603.2
           },
           "sports": {
             "running": {
-              "activity_count": 6,
-              "distance": 40.19,
-              "duration_hours": 4.94,
-              "exercise_load": 471.1
+              "activity_count": 8,
+              "distance": 35.71,
+              "duration_hours": 4.25,
+              "exercise_load": 600.9
             },
             "other": {
               "activity_count": 1,
@@ -197,20 +212,20 @@
           }
         },
         {
-          "week_start": "2026-11-28",
-          "week_end": "2026-12-04",
+          "week_start": "2026-11-29",
+          "week_end": "2026-12-05",
           "total_endurance": {
-            "activity_count": 9,
-            "distance": 34.68,
-            "duration_hours": 4.77,
-            "exercise_load": 682.6
+            "activity_count": 6,
+            "distance": 25.13,
+            "duration_hours": 3.75,
+            "exercise_load": 426.9
           },
           "sports": {
             "running": {
-              "activity_count": 7,
-              "distance": 34.68,
-              "duration_hours": 3.98,
-              "exercise_load": 676.0
+              "activity_count": 4,
+              "distance": 25.13,
+              "duration_hours": 2.95,
+              "exercise_load": 420.3
             },
             "other": {
               "activity_count": 2,
@@ -223,48 +238,698 @@
       ]
     }
   },
-  "heat_acclimation": {"percentage": 100, "trend": "Acclimatized"},
-  "altitude_acclimation": {"percentage": 0, "trend": null},
+  "heat_acclimation": {
+    "percentage": 100,
+    "trend": "Acclimatized"
+  },
+  "altitude_acclimation": {
+    "percentage": 0,
+    "trend": null
+  },
   "trend_recent_daily": {
-    "columns": ["date", "resting_hr", "hrv_last_night_avg_ms", "hrv_7_day_avg_ms", "sleep_hours", "sleep_score", "vo2_max", "training_status", "acute_load", "chronic_load", "acwr", "acwr_status", "activity_count", "duration_hours", "distance", "sport_volume", "exercise_load"],
+    "columns": [
+      "date",
+      "resting_hr",
+      "hrv_last_night_avg_ms",
+      "hrv_7_day_avg_ms",
+      "sleep_hours",
+      "sleep_score",
+      "vo2_max",
+      "training_status",
+      "acute_load",
+      "chronic_load",
+      "acwr",
+      "acwr_status",
+      "activity_count",
+      "duration_hours",
+      "distance",
+      "sport_volume",
+      "exercise_load"
+    ],
     "data": [
-    ["2026-11-28", 58, 45.0, 50.0, 6.57, 74, 45.0, "Maintaining 2", 670, 638, 1.0, "Optimal", 3, 1.03, 9.55, {"running": {"activity_count": 3, "distance": 9.55, "duration_hours": 1.03, "exercise_load": 255.7}}, 255.7],
-    ["2026-11-29", 57, 49.0, 49.0, 5.37, 75, 45.0, "Maintaining 2", 654, 634, 1.0, "Optimal", 1, 0.72, 6.03, {"running": {"activity_count": 1, "distance": 6.03, "duration_hours": 0.72, "exercise_load": 75.2}}, 75.2],
-    ["2026-11-30", 56, 53.0, 50.0, 7.63, 83, 45.0, "Maintaining 2", 555, 612, 0.9, "Optimal", 1, 0.44, 0.0, {"other": {"activity_count": 1, "distance": 0.0, "duration_hours": 0.44, "exercise_load": 3.0}}, 3.0],
-    ["2026-12-01", 58, 53.0, 51.0, 6.72, 81, 45.0, "Maintaining 2", 623, 620, 1.0, "Optimal", 1, 0.67, 6.03, {"running": {"activity_count": 1, "distance": 6.03, "duration_hours": 0.67, "exercise_load": 133.7}}, 133.7],
-    ["2026-12-02", 58, 52.0, 51.0, 5.78, 84, 45.0, "Maintaining 2", 609, 614, 0.9, "Optimal", 1, 0.78, 6.04, {"running": {"activity_count": 1, "distance": 6.04, "duration_hours": 0.78, "exercise_load": 71.0}}, 71.0],
-    ["2026-12-03", 58, 58.0, 52.0, 7.08, 87, 45.0, "Maintaining 2", 685, 625, 1.0, "Optimal", 1, 0.78, 7.03, {"running": {"activity_count": 1, "distance": 7.03, "duration_hours": 0.78, "exercise_load": 140.4}}, 140.4],
-    ["2026-12-04", 58, 49.0, 51.0, 8.32, 81, 45.0, "Maintaining 2", 568, 607, 0.9, "Optimal", 1, 0.36, 0.0, {"other": {"activity_count": 1, "distance": 0.0, "duration_hours": 0.36, "exercise_load": 3.6}}, 3.6]
-  ]
+      [
+        "2026-11-29",
+        57,
+        49.0,
+        49.0,
+        5.37,
+        75,
+        45.0,
+        "Maintaining 2",
+        654,
+        634,
+        1.0,
+        "Optimal",
+        1,
+        0.72,
+        6.03,
+        {
+          "running": {
+            "activity_count": 1,
+            "distance": 6.03,
+            "duration_hours": 0.72,
+            "exercise_load": 75.2
+          }
+        },
+        75.2
+      ],
+      [
+        "2026-11-30",
+        56,
+        53.0,
+        50.0,
+        7.63,
+        83,
+        45.0,
+        "Maintaining 2",
+        555,
+        612,
+        0.9,
+        "Optimal",
+        1,
+        0.44,
+        0.0,
+        {
+          "other": {
+            "activity_count": 1,
+            "distance": 0.0,
+            "duration_hours": 0.44,
+            "exercise_load": 3.0
+          }
+        },
+        3.0
+      ],
+      [
+        "2026-12-01",
+        58,
+        53.0,
+        51.0,
+        6.72,
+        81,
+        45.0,
+        "Maintaining 2",
+        623,
+        620,
+        1.0,
+        "Optimal",
+        1,
+        0.67,
+        6.03,
+        {
+          "running": {
+            "activity_count": 1,
+            "distance": 6.03,
+            "duration_hours": 0.67,
+            "exercise_load": 133.7
+          }
+        },
+        133.7
+      ],
+      [
+        "2026-12-02",
+        58,
+        52.0,
+        51.0,
+        5.78,
+        84,
+        45.0,
+        "Maintaining 2",
+        609,
+        614,
+        0.9,
+        "Optimal",
+        1,
+        0.78,
+        6.04,
+        {
+          "running": {
+            "activity_count": 1,
+            "distance": 6.04,
+            "duration_hours": 0.78,
+            "exercise_load": 71.0
+          }
+        },
+        71.0
+      ],
+      [
+        "2026-12-03",
+        58,
+        58.0,
+        52.0,
+        7.08,
+        87,
+        45.0,
+        "Maintaining 2",
+        685,
+        625,
+        1.0,
+        "Optimal",
+        1,
+        0.78,
+        7.03,
+        {
+          "running": {
+            "activity_count": 1,
+            "distance": 7.03,
+            "duration_hours": 0.78,
+            "exercise_load": 140.4
+          }
+        },
+        140.4
+      ],
+      [
+        "2026-12-04",
+        58,
+        49.0,
+        51.0,
+        8.32,
+        81,
+        45.0,
+        "Maintaining 2",
+        568,
+        607,
+        0.9,
+        "Optimal",
+        1,
+        0.36,
+        0.0,
+        {
+          "other": {
+            "activity_count": 1,
+            "distance": 0.0,
+            "duration_hours": 0.36,
+            "exercise_load": 3.6
+          }
+        },
+        3.6
+      ],
+      [
+        "2026-12-05",
+        61,
+        38.0,
+        50.0,
+        6.8,
+        75,
+        45.0,
+        "Maintaining 2",
+        462,
+        585,
+        0.7,
+        "Low",
+        0,
+        0.0,
+        0.0,
+        {},
+        null
+      ]
+    ]
   },
   "trend_long_range_weekly": {
-    "columns": ["date", "window_start", "window_end", "resting_hr", "hrv_last_night_avg_ms", "hrv_7_day_avg_ms", "sleep_hours", "sleep_score", "vo2_max", "training_status", "acute_load", "chronic_load", "acwr", "acwr_status", "activity_count", "duration_hours", "distance", "sport_volume", "exercise_load"],
+    "columns": [
+      "date",
+      "window_start",
+      "window_end",
+      "resting_hr",
+      "hrv_last_night_avg_ms",
+      "hrv_7_day_avg_ms",
+      "sleep_hours",
+      "sleep_score",
+      "vo2_max",
+      "training_status",
+      "acute_load",
+      "chronic_load",
+      "acwr",
+      "acwr_status",
+      "activity_count",
+      "duration_hours",
+      "distance",
+      "sport_volume",
+      "exercise_load"
+    ],
     "data": [
-    ["2026-09-18", "2026-09-12", "2026-09-18", 58, 46.0, 49.0, 7.1, 57, 44.0, "Maintaining 2", 491, 541, 0.9, "Optimal", 5, 4.12, 34.21, {"running": {"activity_count": 5, "distance": 34.21, "duration_hours": 4.12, "exercise_load": 550.5}}, 550.5],
-    ["2026-09-25", "2026-09-19", "2026-09-25", 60, 48.0, 49.0, 5.67, 70, 44.0, "Maintaining 2", 466, 547, 0.8, "Optimal", 5, 3.62, 31.21, {"running": {"activity_count": 5, "distance": 31.21, "duration_hours": 3.62, "exercise_load": 556.1}}, 556.1],
-    ["2026-10-02", "2026-09-26", "2026-10-02", 57, 54.0, 51.0, 5.85, 81, 44.0, "Maintaining 2", 502, 535, 0.9, "Optimal", 7, 5.13, 36.14, {"running": {"activity_count": 5, "distance": 36.14, "duration_hours": 4.42, "exercise_load": 523.0}, "other": {"activity_count": 2, "distance": 0.0, "duration_hours": 0.71, "exercise_load": 5.9}}, 528.8],
-    ["2026-10-09", "2026-10-03", "2026-10-09", 57, 48.0, 54.0, 5.5, 70, 44.0, "Maintaining 2", 508, 526, 0.9, "Optimal", 7, 5.04, 36.14, {"running": {"activity_count": 5, "distance": 36.14, "duration_hours": 4.37, "exercise_load": 516.7}, "other": {"activity_count": 2, "distance": 0.0, "duration_hours": 0.67, "exercise_load": 4.9}}, 521.6],
-    ["2026-10-16", "2026-10-10", "2026-10-16", 57, 55.0, 50.0, 7.43, 83, 45.0, "Maintaining 2", 572, 536, 1.0, "Optimal", 6, 5.07, 39.13, {"running": {"activity_count": 5, "distance": 39.13, "duration_hours": 4.73, "exercise_load": 582.0}, "other": {"activity_count": 1, "distance": 0.0, "duration_hours": 0.34, "exercise_load": 2.0}}, 583.9],
-    ["2026-10-23", "2026-10-17", "2026-10-23", 61, 40.0, 46.0, 7.47, 63, 45.0, "Maintaining 2", 513, 540, 0.9, "Optimal", 7, 5.73, 39.14, {"running": {"activity_count": 5, "distance": 39.14, "duration_hours": 4.81, "exercise_load": 518.3}, "other": {"activity_count": 2, "distance": 0.0, "duration_hours": 0.92, "exercise_load": 7.0}}, 525.3],
-    ["2026-10-30", "2026-10-24", "2026-10-30", 56, 53.0, 51.0, 7.4, 80, 45.0, "Maintaining 2", 572, 563, 1.0, "Optimal", 7, 5.53, 38.15, {"running": {"activity_count": 5, "distance": 38.15, "duration_hours": 4.52, "exercise_load": 595.3}, "other": {"activity_count": 2, "distance": 0.0, "duration_hours": 1.01, "exercise_load": 13.5}}, 608.8],
-    ["2026-11-06", "2026-10-31", "2026-11-06", 59, 46.0, 47.0, 6.98, 79, 45.0, "Maintaining 2", 611, 585, 1.0, "Optimal", 8, 6.16, 49.28, {"running": {"activity_count": 4, "distance": 36.14, "duration_hours": 4.31, "exercise_load": 586.4}, "cycling": {"activity_count": 1, "distance": 11.13, "duration_hours": 0.48, "exercise_load": 21.6}, "other": {"activity_count": 3, "distance": 2.01, "duration_hours": 1.37, "exercise_load": 15.4}}, 623.3],
-    ["2026-11-13", "2026-11-07", "2026-11-13", 57, 50.0, 51.0, 6.95, 66, 45.0, "Productive 3", 651, 614, 1.0, "Optimal", 7, 6.47, 45.29, {"running": {"activity_count": 5, "distance": 45.29, "duration_hours": 5.33, "exercise_load": 657.4}, "other": {"activity_count": 2, "distance": 0.0, "duration_hours": 1.14, "exercise_load": 7.3}}, 664.7],
-    ["2026-11-20", "2026-11-14", "2026-11-20", 58, 43.0, 46.0, 7.05, 83, 45.0, "Maintaining 2", 614, 635, 0.9, "Optimal", 7, 5.92, 43.15, {"running": {"activity_count": 5, "distance": 43.15, "duration_hours": 5.1, "exercise_load": 634.5}, "other": {"activity_count": 2, "distance": 0.0, "duration_hours": 0.82, "exercise_load": 10.6}}, 645.1],
-    ["2026-11-27", "2026-11-21", "2026-11-27", 55, 56.0, 50.0, 8.83, 85, 45.0, "Maintaining 2", 434, 603, 0.7, "Low", 7, 5.33, 40.19, {"running": {"activity_count": 6, "distance": 40.19, "duration_hours": 4.94, "exercise_load": 471.1}, "other": {"activity_count": 1, "distance": 0.0, "duration_hours": 0.39, "exercise_load": 2.3}}, 473.4],
-    ["2026-12-04", "2026-11-28", "2026-12-04", 58, 49.0, 51.0, 8.32, 81, 45.0, "Maintaining 2", 568, 607, 0.9, "Optimal", 9, 4.77, 34.68, {"running": {"activity_count": 7, "distance": 34.68, "duration_hours": 3.98, "exercise_load": 676.0}, "other": {"activity_count": 2, "distance": 0.0, "duration_hours": 0.8, "exercise_load": 6.6}}, 682.6]
-  ]
+      [
+        "2026-09-19",
+        "2026-09-13",
+        "2026-09-19",
+        58,
+        53.0,
+        49.0,
+        6.1,
+        69,
+        44.0,
+        "Maintaining 2",
+        477,
+        539,
+        0.8,
+        "Optimal",
+        5,
+        3.51,
+        28.25,
+        {
+          "running": {
+            "activity_count": 5,
+            "distance": 28.25,
+            "duration_hours": 3.51,
+            "exercise_load": 439.5
+          }
+        },
+        439.5
+      ],
+      [
+        "2026-09-26",
+        "2026-09-20",
+        "2026-09-26",
+        55,
+        51.0,
+        48.0,
+        6.78,
+        83,
+        44.0,
+        "Maintaining 2",
+        483,
+        548,
+        0.8,
+        "Optimal",
+        5,
+        4.22,
+        36.17,
+        {
+          "running": {
+            "activity_count": 5,
+            "distance": 36.17,
+            "duration_hours": 4.22,
+            "exercise_load": 576.6
+          }
+        },
+        576.6
+      ],
+      [
+        "2026-10-03",
+        "2026-09-27",
+        "2026-10-03",
+        57,
+        47.0,
+        50.0,
+        5.9,
+        76,
+        44.0,
+        "Maintaining 2",
+        533,
+        537,
+        0.9,
+        "Optimal",
+        7,
+        5.25,
+        37.14,
+        {
+          "running": {
+            "activity_count": 5,
+            "distance": 37.14,
+            "duration_hours": 4.54,
+            "exercise_load": 529.1
+          },
+          "other": {
+            "activity_count": 2,
+            "distance": 0.0,
+            "duration_hours": 0.71,
+            "exercise_load": 5.9
+          }
+        },
+        535.0
+      ],
+      [
+        "2026-10-10",
+        "2026-10-04",
+        "2026-10-10",
+        59,
+        46.0,
+        53.0,
+        5.57,
+        64,
+        44.0,
+        "Maintaining 2",
+        550,
+        532,
+        1.0,
+        "Optimal",
+        7,
+        5.16,
+        37.15,
+        {
+          "running": {
+            "activity_count": 5,
+            "distance": 37.15,
+            "duration_hours": 4.49,
+            "exercise_load": 529.9
+          },
+          "other": {
+            "activity_count": 2,
+            "distance": 0.0,
+            "duration_hours": 0.67,
+            "exercise_load": 4.9
+          }
+        },
+        534.8
+      ],
+      [
+        "2026-10-17",
+        "2026-10-11",
+        "2026-10-17",
+        59,
+        40.0,
+        49.0,
+        5.95,
+        67,
+        44.0,
+        "Maintaining 2",
+        608,
+        543,
+        1.1,
+        "Optimal",
+        6,
+        5.2,
+        40.13,
+        {
+          "running": {
+            "activity_count": 5,
+            "distance": 40.13,
+            "duration_hours": 4.86,
+            "exercise_load": 584.2
+          },
+          "other": {
+            "activity_count": 1,
+            "distance": 0.0,
+            "duration_hours": 0.34,
+            "exercise_load": 2.0
+          }
+        },
+        586.2
+      ],
+      [
+        "2026-10-24",
+        "2026-10-18",
+        "2026-10-24",
+        59,
+        50.0,
+        48.0,
+        6.68,
+        67,
+        45.0,
+        "Maintaining 2",
+        543,
+        546,
+        0.9,
+        "Optimal",
+        7,
+        5.46,
+        37.14,
+        {
+          "running": {
+            "activity_count": 5,
+            "distance": 37.14,
+            "duration_hours": 4.53,
+            "exercise_load": 511.8
+          },
+          "other": {
+            "activity_count": 2,
+            "distance": 0.0,
+            "duration_hours": 0.92,
+            "exercise_load": 7.0
+          }
+        },
+        518.8
+      ],
+      [
+        "2026-10-31",
+        "2026-10-25",
+        "2026-10-31",
+        60,
+        45.0,
+        51.0,
+        6.17,
+        62,
+        45.0,
+        "Maintaining 2",
+        630,
+        574,
+        1.0,
+        "Optimal",
+        8,
+        6.55,
+        43.17,
+        {
+          "running": {
+            "activity_count": 5,
+            "distance": 41.16,
+            "duration_hours": 5.0,
+            "exercise_load": 613.8
+          },
+          "other": {
+            "activity_count": 3,
+            "distance": 2.01,
+            "duration_hours": 1.55,
+            "exercise_load": 19.9
+          }
+        },
+        633.7
+      ],
+      [
+        "2026-11-07",
+        "2026-11-01",
+        "2026-11-07",
+        58,
+        50.0,
+        47.0,
+        5.75,
+        77,
+        45.0,
+        "Productive 3",
+        670,
+        597,
+        1.1,
+        "Optimal",
+        7,
+        5.63,
+        48.26,
+        {
+          "running": {
+            "activity_count": 4,
+            "distance": 37.13,
+            "duration_hours": 4.33,
+            "exercise_load": 596.4
+          },
+          "cycling": {
+            "activity_count": 1,
+            "distance": 11.13,
+            "duration_hours": 0.48,
+            "exercise_load": 21.6
+          },
+          "other": {
+            "activity_count": 2,
+            "distance": 0.0,
+            "duration_hours": 0.82,
+            "exercise_load": 8.9
+          }
+        },
+        626.9
+      ],
+      [
+        "2026-11-14",
+        "2026-11-08",
+        "2026-11-14",
+        62,
+        41.0,
+        49.0,
+        5.95,
+        67,
+        45.0,
+        "Productive 3",
+        709,
+        629,
+        1.1,
+        "Optimal",
+        7,
+        6.44,
+        45.29,
+        {
+          "running": {
+            "activity_count": 5,
+            "distance": 45.29,
+            "duration_hours": 5.3,
+            "exercise_load": 667.9
+          },
+          "other": {
+            "activity_count": 2,
+            "distance": 0.0,
+            "duration_hours": 1.14,
+            "exercise_load": 7.3
+          }
+        },
+        675.2
+      ],
+      [
+        "2026-11-21",
+        "2026-11-15",
+        "2026-11-21",
+        60,
+        48.0,
+        47.0,
+        6.93,
+        83,
+        45.0,
+        "Maintaining 2",
+        655,
+        646,
+        1.0,
+        "Optimal",
+        7,
+        5.97,
+        43.15,
+        {
+          "running": {
+            "activity_count": 5,
+            "distance": 43.15,
+            "duration_hours": 5.15,
+            "exercise_load": 619.2
+          },
+          "other": {
+            "activity_count": 2,
+            "distance": 0.0,
+            "duration_hours": 0.82,
+            "exercise_load": 10.6
+          }
+        },
+        629.9
+      ],
+      [
+        "2026-11-28",
+        "2026-11-22",
+        "2026-11-28",
+        58,
+        45.0,
+        50.0,
+        6.57,
+        74,
+        45.0,
+        "Maintaining 2",
+        670,
+        638,
+        1.0,
+        "Optimal",
+        9,
+        4.64,
+        35.71,
+        {
+          "running": {
+            "activity_count": 8,
+            "distance": 35.71,
+            "duration_hours": 4.25,
+            "exercise_load": 601.0
+          },
+          "other": {
+            "activity_count": 1,
+            "distance": 0.0,
+            "duration_hours": 0.39,
+            "exercise_load": 2.3
+          }
+        },
+        603.2
+      ],
+      [
+        "2026-12-05",
+        "2026-11-29",
+        "2026-12-05",
+        61,
+        38.0,
+        50.0,
+        6.8,
+        75,
+        45.0,
+        "Maintaining 2",
+        462,
+        585,
+        0.7,
+        "Low",
+        6,
+        3.75,
+        25.13,
+        {
+          "running": {
+            "activity_count": 4,
+            "distance": 25.13,
+            "duration_hours": 2.95,
+            "exercise_load": 420.2
+          },
+          "other": {
+            "activity_count": 2,
+            "distance": 0.0,
+            "duration_hours": 0.8,
+            "exercise_load": 6.6
+          }
+        },
+        426.9
+      ]
+    ]
   },
   "body_battery_trend": {
-    "columns": ["date", "charged", "drained", "high", "low"],
+    "columns": [
+      "date",
+      "charged",
+      "drained",
+      "high",
+      "low"
+    ],
     "data": [
-    ["2026-11-28", 48, 59, 86, 9],
-    ["2026-11-29", 80, 74, 74, 7],
-    ["2026-11-30", 94, 65, 86, 20],
-    ["2026-12-01", 56, 83, 95, 12],
-    ["2026-12-02", 81, 70, 79, 9],
-    ["2026-12-03", 73, 76, 89, 13],
-    ["2026-12-04", 56, 66, 87, 21]
-  ]
+      [
+        "2026-11-29",
+        80,
+        74,
+        74,
+        7
+      ],
+      [
+        "2026-11-30",
+        94,
+        65,
+        86,
+        20
+      ],
+      [
+        "2026-12-01",
+        56,
+        83,
+        95,
+        12
+      ],
+      [
+        "2026-12-02",
+        81,
+        70,
+        79,
+        9
+      ],
+      [
+        "2026-12-03",
+        73,
+        76,
+        89,
+        13
+      ],
+      [
+        "2026-12-04",
+        64,
+        74,
+        87,
+        13
+      ],
+      [
+        "2026-12-05",
+        31,
+        1,
+        52,
+        21
+      ]
+    ]
   },
   "units": {
     "distance": "km",
