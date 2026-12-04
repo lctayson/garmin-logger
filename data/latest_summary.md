@@ -1,12 +1,30 @@
 # Daily Check — 2026-12-04
 
-## Readiness: -/100
+## Readiness: 76/100 (High)
+> Well Recovered
+
+- **VO₂max:** 45.3 ml/kg/min (Garmin precise)
+- ⚠️ **RHR:** 58 bpm (7d avg: 57.6 bpm, trending up)
+- **HRV:** 49ms (7d avg: 51ms) · within 47–58ms
+- **Sleep:** 8h19 / 7h00 need (1h19 over) · score 81 · 7d avg 6h47 · 4/7 nights below need
+- **Recovery remaining:** 0h00
+- ⚠️ **Limiter:** Stress History (63%)
 
 ## Today's Session
 - **Planned:** Fri, Dec 4 — REST + Core
 - **Recommendation:** Proceed as planned
 - **Reason:** resting heart rate is trending up.
 - **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
+
+### 🧠 AI Coaching Guidance
+
+**Decision** – Proceed with today’s planned Friday strength/hip‑stability session (no running).  
+
+**Workout execution** – Warm‑up: 5 min easy jog or bike + dynamic hip/leg drills (leg swings, hip circles, glute bridges). Main set: 3 × 8 min core/hip circuit (e.g., 45 s each of planks, side‑planks, single‑leg dead‑lifts, monster walks, reverse‑hyper, rest 15 s) aiming for good technique, RPE ≈ 5–6. Finish with 5 min light mobility work (foam roll, static hip flexor stretch).  
+
+**Readiness rationale** – Sleep ≈ 8.3 h (score 81) and HRV ≈ 49 ms (balanced) show good recovery; resting HR 58 bpm is low, indicating a well‑recharged autonomic state. Acute‑load/ACWR 0.9 (optimal) and overall readiness score 76 (“High”) suggest you can handle the planned load without reduction. Stress history is moderate but not limiting.  
+
+**In‑session guardrails** – If heart rate spikes > 150 bpm during the circuit, scale back volume or intensity. Watch for any hip‑tightness or low‑back fatigue; cut the set or replace a movement with a lower‑impact alternative. Should you feel unusually fatigued after the warm‑up, shorten the circuit to 2 × 8 min or use lighter resistance. Keep hydration up—early‑morning heat (≈28‑30 °C) raises cardiac cost even for strength work.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -22,11 +40,16 @@ _Most recent activity (2026-12-03):_
 
 ## Load & Trends
 
+- **ACWR:** 0.9 (Optimal) — acute 564 / chronic 606 (chronic range 484.8–909)
 - **7-day volume:** 34.68km vs 28-day avg 40.8km (-15%)
 - **Running tolerance:** 60.2% (Medium) — 34.7km of 65.3km weekly cap
 - **Impact load:** 39.3 km
-- ⚠️ **Sleep (7d avg):** 6h31, 4/7 nights below need, trending flat
-- ⚠️ **RHR (7d avg):** 57.5, trending up
+- ⚠️ **Aerobic Low:** 1149.5 (target 602–1146 — +4 over)
+- **Aerobic High:** 1196.3 (target 920–1464 — in range)
+- ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
+- ⚠️ **Load focus:** Anaerobic Shortage
+- ⚠️ **Sleep (7d avg):** 6h47, 4/7 nights below need, trending up
+- ⚠️ **RHR (7d avg):** 57.6, trending up
 - **HRV:** trending up
 
 ## This Week (Nov 28 – Dec 4)
