@@ -19,10 +19,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision** – Run today, but treat it as an easy‑day long run; if you feel unusually tight or the warm‑up HR spikes, trim the distance or end with a gentle cooldown.  
-- **Warm‑up** – 10‑15 min easy jog (≈7:30 /km) + 2‑3 × dynamic drills (high‑knees, butt‑kicks, A‑skips).  
-- **Main set** – Stay in the Easy aerobic zone (≈6:45‑7:15 /km, HR 145‑155 bpm). Aim for the planned long‑run distance (as per your schedule) at that pace; if you’re feeling strong and the heat is tolerable, you may add a short HM‑finish: 2 × 10 min at Sub‑threshold pace (≈5:30 /km) with 2 min easy between, but keep the overall effort easy.  
-- **Cool‑down** – 10 min very easy jog (≥7:45 /km) + light stretching, especially calves and hips.
+**Decision – go ahead, but keep it easy**  
+- Your readiness is moderate (score 69) with good sleep history but a lower‑than‑average HRV (38 ms vs 7‑day 50 ms). Load is low (ACWR 0.7), so a hard effort isn’t required today. Stick to the scheduled long‑run format and treat any HM‑specific finish as optional only if you feel fresh after the first hour.
+
+**Workout execution (as per the plan)**  
+- **Warm‑up:** 10‑12 min easy jog + 4 × 20‑sec strides at zone 6‑7.  
+- **Main set:** Easy aerobic run at 6:40‑7:15 min/km (HR ≈ 145‑155 bpm). Aim for the planned distance (e.g., 18‑20 km) but stay in zone 6; if you choose to add a HM‑effort finish, keep it to ≤ 5 min at threshold pace (≈5:20‑5:35 min/km) only if you’re still comfortable after the easy portion.  
+- **Cool‑down:** 5‑8 min easy jog +
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
