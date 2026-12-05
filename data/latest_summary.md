@@ -19,14 +19,9 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision –** Run, but keep it strictly easy/recovery; skip the optional hill‑sprints.  
-
-**Workout –**  
-- Warm‑up: 10‑15 min easy jog (≈7:30 – 8:00 min/km, HR ≤150 bpm).  
-- Main set: 30‑45 min steady aerobic run at 6:40 – 7:15 min/km, keeping HR ~145‑155 bpm.  
-- Cool‑down: 10 min very easy jog + light stretch.  
-
-**Readiness rationale –** Sleep was only
+- **Decision:** Run an easy‑recovery session and skip the optional hill sprints. Keep the effort low to offset the <5 h sleep debt.  
+- **Execution:** 10 min easy jog warm‑up → 30‑45 min steady aerobic run at 6:40‑7:15 min/km (HR ≤ 150 bpm, RPE ≤ 3) → 5‑10 min easy jog cool‑down + light stretch.  
+- **Readiness rationale:** Sleep score and total
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 

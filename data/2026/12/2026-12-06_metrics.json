@@ -46,12 +46,12 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "**Decision –** Run, but keep it strictly easy/recovery; skip the optional hill‑sprints.  \n\n**Workout –**  \n- Warm‑up: 10‑15 min easy jog (≈7:30 – 8:00 min/km, HR ≤150 bpm).  \n- Main set: 30‑45 min steady aerobic run at 6:40 – 7:15 min/km, keeping HR ~145‑155 bpm.  \n- Cool‑down: 10 min very easy jog + light stretch.  \n\n**Readiness rationale –** Sleep was only",
+    "ai_analysis": "- **Decision:** Run an easy‑recovery session and skip the optional hill sprints. Keep the effort low to offset the <5 h sleep debt.  \n- **Execution:** 10 min easy jog warm‑up → 30‑45 min steady aerobic run at 6:40‑7:15 min/km (HR ≤ 150 bpm, RPE ≤ 3) → 5‑10 min easy jog cool‑down + light stretch.  \n- **Readiness rationale:** Sleep score and total",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "health": {
-    "steps": 34
+    "steps": 52
   },
   "sleep": {
     "deep_h": 1.07,
@@ -925,7 +925,7 @@
       [
         "2026-12-06",
         58,
-        1,
+        3,
         65,
         7
       ]
