@@ -19,10 +19,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled long‑run, but keep it easy‑aerobic; skip any optional half‑marathon‑pace finish unless you feel fully recovered.
-
-**Workout (typical Saturday long‑run)**  
-- **Warm‑up:** 10‑15 min easy
+- **Decision** – Run today, but treat it as an easy‑day long run; if you feel unusually tight or the warm‑up HR spikes, trim the distance or end with a gentle cooldown.  
+- **Warm‑up** – 10‑15 min easy jog (≈7:30 /km) + 2‑3 × dynamic drills (high‑knees, butt‑kicks, A‑skips).  
+- **Main set** – Stay in the Easy aerobic zone (≈6:45‑7:15 /km, HR 145‑155 bpm). Aim for the planned long‑run distance (as per your schedule) at that pace; if you’re feeling strong and the heat is tolerable, you may add a short HM‑finish: 2 × 10 min at Sub‑threshold pace (≈5:30 /km) with 2 min easy between, but keep the overall effort easy.  
+- **Cool‑down** – 10 min very easy jog (≥7:45 /km) + light stretching, especially calves and hips.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
