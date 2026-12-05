@@ -19,18 +19,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Sunday run, but **skip the optional hill‑sprints** and keep the effort strictly easy/recovery.
+**Decision –** Run, but keep it strictly easy/recovery; skip the optional hill‑sprints.  
 
-**Workout execution** – - Warm‑up: 10 min easy jog, staying ≤150 bpm (Recovery zone).  
-- Main set: 30–45 min continuous easy run at 7:10–7:45 km⁻¹ (≈145‑155 bpm).  
-- Cool‑down: 5 min very easy jog + light stretch.  
-- No strides or hill repeats today.
+**Workout –**  
+- Warm‑up: 10‑15 min easy jog (≈7:30 – 8:00 min/km, HR ≤150 bpm).  
+- Main set: 30‑45 min steady aerobic run at 6:40 – 7:15 min/km, keeping HR ~145‑155 bpm.  
+- Cool‑down: 10 min very easy jog + light stretch.  
 
-**Readiness rationale** – Sleep was short (≈4.8 h) but HRV is “balanced/very good” and ACWR is optimal (0.8), indicating the body is handling load well. Recovery‑time score is high (85 %) and acute load is below chronic, so overall stress is manageable; however the modest sleep score suggests a conservative effort is prudent.
-
-**In‑session guardrails** – - Watch heart‑rate: if you breach 155 bpm early, trim the run by 5–10 min.  
-- If you feel unusually fatigued or notice calf tightness, stop the run and opt for a short walk‑/stretch‑only recovery.  
-- Heat is typical for early‑morning (
+**Readiness rationale –** Sleep was only
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
