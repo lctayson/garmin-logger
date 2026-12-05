@@ -19,10 +19,17 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s scheduled Sunday easy/recovery run, but **skip the optional hill‑sprint block** – your sleep was short (≈ 4 h 50 min) and the moderate readiness score suggests a low‑intensity day.  
-- **Execution:** Warm‑up ≈ 10 min easy jog, then **30‑45 min steady aerobic running** at ~6:40–7:15 min/km (HR ≈ 145‑155 bpm, RPE 2‑3). Finish with a 5‑10 min jog cool‑down.  
-- **Readiness rationale:** Resting HR is low (55 bpm) and HRV is “balanced/very good,” while ACWR is optimal (0.8). The main red flag is low sleep; other recovery metrics (recovery‑time, HRV, load) are solid, so a light run is appropriate but no extra stress.  
-- **In‑session guardrails:** If HR spikes > 160 b
+**Decision – go easy, skip the optional hill sprints**  
+- Your readiness score is moderate (54) driven mainly by low sleep (≈4.8 h). HRV and recovery‑time are good, and ACWR is optimal, so a light session is safe, but the extra stress of hills isn’t needed today.
+
+**Workout plan (Sunday – easy/recovery run)**  
+- **Warm‑up:** 5‑10 min easy jog (RPE ≈ 2, HR < 150 bpm).  
+- **Main set:** 30–45 min continuous easy run at recovery/easy pace (≈7:10–7:45 min/km, HR ≈ 145–155 bpm).  
+- **Optional finish:** If you feel fully recovered, add 4‑6 × 10 s hill sprints with full walk‑back recovery; otherwise skip.  
+- **Cool‑down:** 5 min very easy jog + gentle stretch.
+
+**Readiness rationale**  
+- Sleep was short, but HRV (55 ms) and 7‑day avg (51 ms) sit in the “balanced/very good” band, indicating your autonomic
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
