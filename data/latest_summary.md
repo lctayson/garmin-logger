@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.5 · anaerobic 0
   - MS: 14.02k @ 7:19 146bpm 0.82m 167spm 278ms 8.0cm 245w
   - Readiness 69 → 47 (Focus On Energy Levels) · Recovery 1d 6h 8m
-  - 🧠 The 14 km main set averaged 7:19 /km (range 7:06–7:57) with a steady HR rise from 127 bpm to 153 bpm, keeping the work firmly in the easy‑aerobic zone and well below sub‑threshold intensity. Consequently the session delivered a solid aerobic base (AEROBIC 3.5) but no measurable anaerobic stimulus, which aligns with the scheduled Saturday long‑run rather than a quality Tuesday/Thursday effort. Your morning readiness was moderate (score 69) and the post‑run drop to 47 reflects the expected cost of a 130‑load, 14 km effort in warm conditions. To keep progressing toward the HM goal, ensure the upcoming Thursday VO2/threshold session provides the needed higher‑intensity stimulus.
+  - 🧠 The 14 km main set stayed squarely in the easy aerobic zone (average 7:19 /km, HR 146 bpm, rising to ~153 bpm in the final reps), matching the Saturday long‑run prescription and producing the expected aerobic‑base effect (3.5) with no anaerobic contribution. Pace drift was modest—early reps dipped to 7:06 /km before a brief slowdown to 7:57 /km and then returned to the 7:08–7:20 range—consistent with gradual fatigue in the early‑afternoon heat rather than a loss of effort. Stamina fell to 69 % (minimum 69 %) and the post
 
 ## Next Session
 - **Planned:** Sun, Dec 6 — 8K EZ; hills only if fully recovered
