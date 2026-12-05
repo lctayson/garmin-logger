@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.5 · anaerobic 0
   - MS: 14.02k @ 7:19 146bpm 0.82m 167spm 278ms 8.0cm 245w
   - Readiness 69 → 47 (Focus On Energy Levels) · Recovery 1d 6h 8m
-  - 🧠 The 14 km Saturday run stayed within the easy‑aerobic range, with the main‑set average rep pace of 7:19 /km (just above the 6:40‑7:15 /km easy zone) and a time‑weighted HR of 146 bpm, matching the prescribed easy long‑run intensity. Pace variability was modest, but rep 8 slowed to 7:57 /km before returning to the low‑7:00s, and HR rose from 127 bpm early to 153 bpm in the final reps—still well below sub‑threshold thresholds. Stamina fell from 100 % to 69 % and the post‑run readiness score dropped to 47, indicating the run taxed the system as expected for a bridge‑phase long effort.
+  - 🧠 The 14 km main set stayed squarely in the easy‑aerobic zone (average pace 7:19 /km, HR 146 bpm, range 7:06–7:57), matching the Wednesday easy‑run prescription and producing the expected “no anaerobic benefit” training effect. Stamina fell from 100 % to 69 % and the body‑battery impact was –15, which is typical for a long easy run in the early‑morning heat. Morning readiness was moderate (score 69) with good sleep, so the session was appropriately paced and not a red flag for overload.
 
 ## Next Session
 - **Planned:** Sun, Dec 6 — 8K EZ; hills only if fully recovered
