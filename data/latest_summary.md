@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.5 · anaerobic 0
   - MS: 14.02k @ 7:19 146bpm 0.82m 167spm 278ms 8.0cm 245w
   - Readiness 69 → 47 (Focus On Energy Levels) · Recovery 1d 6h 8m
-  - 🧠 The 14‑rep main set averaged 7:19 /km with a time‑weighted HR of 146 bpm, keeping the effort solidly within the easy aerobic zone (≈6:40‑7:15 /km, ≤155 bpm). Pace drifted from a low of 7:06 to a high of 7:57, and HR rose modestly to 153 bpm in the final reps, indicating the expected fatigue of a 14 km run but no VO2‑max or threshold stimulus (aerobic TE 3
+  - 🧠 The 14‑km Saturday run stayed squarely in the easy‑aerobic zone: the main‑set average pace was 7:19 /km (range 7:06‑7:57) with a time‑weighted HR of 146 bpm, matching the 6:40‑7:15 /km, 145‑155 bpm prescription and producing no anaerobic benefit as expected. Stamina fell from 100 % to 69 % and the post‑run readiness dropped to 47, reflecting the cumulative load of a 1:42 effort in warm (28‑33 °C) conditions but without any concerning HR spikes or pace drift. Overall execution was on target for the long‑run phase, and no risk factors (e.g., insufficient VO2 stimulus) appeared.
 
 ## Next Session
 - **Planned:** Sun, Dec 6 — 8K EZ; hills only if fully recovered
