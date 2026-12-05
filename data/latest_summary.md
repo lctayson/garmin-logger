@@ -11,44 +11,30 @@
 - ⚠️ **Limiter:** Stress History (52%)
 - **Also soft:** Sleep Score, Sleep History
 
-## Today's Session
-- **Planned:** Sun, Dec 6 — 8K EZ; hills only if fully recovered
+## Today's Workout
+
+- **Malolos Running** — 7.03km · 48:58 · 6:58/km · HR 146/155 max
+  - Impact load: 7.1 km
+  - TE: Aerobic Base · aerobic 3.2 · anaerobic 0
+  - MS: 7.03k @ 6:58 146bpm 0.85m 168spm 274ms 8.2cm 253w
+  - Readiness 54 → 45 (Find Time To Relax) · Recovery 22h 26m
+  - 🧠 The 7 km main set stayed within the easy aerobic window (6:53–7:14 min/km, HR 127–152 bpm) and the average pace of 6:58 min/km aligns with the prescribed 6:40–7:15 km zone, so the session met its intended intensity. Stamina dropped from 100 % at the start to 80 % by the finish, reflecting the cumulative cardiac cost of the heat‑laden morning run. Readiness was moderate (score 54) before the run, and the post‑exercise snapshot fell to 45, driven by the acute load of 643 ACWR rather than any apparent recovery deficit.
+
+## Next Session
+- **Planned:** Mon, Dec 7 — Strength A
 - **Recommendation:** Keep it easy
 - **Reason:** very short sleep last night (4.8h); HRV is trending down.
 - **Action:** Avoid adding intensity or volume; shorten the session if effort is unusually high.
 
-### 🧠 AI Coaching Guidance
-
-**Decision – go easy, skip the optional hill sprints**  
-- Your readiness score is moderate (54) driven mainly by low sleep (≈4.8 h). HRV and recovery‑time are good, and ACWR is optimal, so a light session is safe, but the extra stress of hills isn’t needed today.
-
-**Workout plan (Sunday – easy/recovery run)**  
-- **Warm‑up:** 5‑10 min easy jog (RPE ≈ 2, HR < 150 bpm).  
-- **Main set:** 30–45 min continuous easy run at recovery/easy pace (≈7:10–7:45 min/km, HR ≈ 145–155 bpm).  
-- **Optional finish:** If you feel fully recovered, add 4‑6 × 10 s hill sprints with full walk‑back recovery; otherwise skip.  
-- **Cool‑down:** 5 min very easy jog + gentle stretch.
-
-**Readiness rationale**  
-- Sleep was short, but HRV (55 ms) and 7‑day avg (51 ms) sit in the “balanced/very good” band, indicating your autonomic
-
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
-
-## Latest Activity
-
-_Most recent activity (2026-12-05):_
-- **Malolos Running** — 14.02km · 1:42:29 · 7:18/km · HR 146/156 max
-  - Impact load: 14.1 km
-  - TE: Aerobic Base · aerobic 3.5 · anaerobic 0
-  - MS: 14.02k @ 7:19 146bpm 0.82m 167spm 278ms 8.0cm 245w
-  - 🧠 The 14 km main set stayed squarely in the easy aerobic zone (average 7:19 /km, HR 146 bpm, rising to ~153 bpm in the final reps), matching the Saturday long‑run prescription and producing the expected aerobic‑base effect (3.5) with no anaerobic contribution. Pace drift was modest—early reps dipped to 7:06 /km before a brief slowdown to 7:57 /km and then returned to the 7:08–7:20 range—consistent with gradual fatigue in the early‑afternoon heat rather than a loss of effort. Stamina fell to 69 % (minimum 69 %) and the post
 
 ## Load & Trends
 
-- **ACWR:** 0.8 (Optimal) — acute 512 / chronic 595 (chronic range 476–892.5)
-- **7-day volume:** 33.12km vs 28-day avg 38.8km (-15%)
-- **Running tolerance:** 63.9% (Medium) — 33.1km of 65.3km weekly cap
-- **Impact load:** 41.7 km
-- **Aerobic Low:** 1067.2 (target 600–1144 — in range)
+- **ACWR:** 1.0 (Optimal) — acute 643 / chronic 619 (chronic range 495.2–928.5)
+- **7-day volume:** 40.15km vs 28-day avg 40.6km (-1%)
+- **Running tolerance:** 74.7% (Medium) — 40.1km of 65.3km weekly cap
+- **Impact load:** 48.8 km
+- ⚠️ **Aerobic Low:** 1170.1 (target 600–1144 — +26 over)
 - **Aerobic High:** 1196.3 (target 922–1466 — in range)
 - ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
@@ -60,7 +46,7 @@ _Most recent activity (2026-12-05):_
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| S | Rest | — | — |
+| S | Malolos Run | 7k · 48:58 | 103 |
 | S | Malolos Run | 14k · 1:42:29 | 130 |
 | F | Core & | 21:27 | 4 |
 | T | 5x3min VO₂ Int | 7k · 46:42 | 140 |
@@ -70,14 +56,14 @@ _Most recent activity (2026-12-05):_
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 6 | 33.12 km | 4:43:53 | 481.7 |
+| 7 | 40.15 km | 5:32:51 | 584.6 |
 
 ## Recent 4 Weeks
-_Average weekly running: 38.8 km_
+_Average weekly running: 40.6 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Nov 30–Dec 6 | 33.12 km | 48 min | 481.7 |
+| Nov 30–Dec 6 | 40.15 km | 48 min | 584.6 |
 | Nov 23–29 | 33.69 km | 23 min | 603.5 |
 | Nov 16–22 | 44.18 km | 49 min | 625.4 |
 | Nov 9–15 | 44.29 km | 68 min | 669.5 |
