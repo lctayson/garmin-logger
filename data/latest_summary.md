@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.5 · anaerobic 0
   - MS: 14.02k @ 7:19 146bpm 0.82m 167spm 278ms 8.0cm 245w
   - Readiness 69 → 47 (Focus On Energy Levels) · Recovery 1d 6h 8m
-  - 🧠 The 14‑km Saturday run stayed squarely in the easy‑aerobic zone: the main‑set average pace was 7:19 /km (range 7:06‑7:57) with a time‑weighted HR of 146 bpm, matching the 6:40‑7:15 /km, 145‑155 bpm prescription and producing no anaerobic benefit as expected. Stamina fell from 100 % to 69 % and the post‑run readiness dropped to 47, reflecting the cumulative load of a 1:42 effort in warm (28‑33 °C) conditions but without any concerning HR spikes or pace drift. Overall execution was on target for the long‑run phase, and no risk factors (e.g., insufficient VO2 stimulus) appeared.
+  - 🧠 The 14‑km main set was run at an average pace of 7:19 /km (range 7:06–7:57) with a time‑weighted HR of 146 bpm, which sits just at the upper edge of your easy aerobic zone (6:40–7:15 /km, ~145–155 bpm) and matches the expected sub‑threshold effort for a Saturday long run. Stamina fell from 100 % to 69 % and body‑battery dropped –15, reflecting the cumulative load (130) and early‑morning heat rather than any missed intensity, and the session produced no anaerobic benefit as intended. Your morning readiness score of 69 (moderate) and good sleep history suggest the workout was appropriately calibrated for today’s recovery state.
 
 ## Next Session
 - **Planned:** Sun, Dec 6 — 8K EZ; hills only if fully recovered
