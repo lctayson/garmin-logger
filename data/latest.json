@@ -56,6 +56,24 @@
           "recovery_time_change": "REACHED_ZERO"
         },
         {
+          "timestamp_local": "2026-12-05T12:12:26.0",
+          "context": "UPDATE_REALTIME_VARIABLES",
+          "score": 50,
+          "feedback": "LISTEN_TO_YOUR_BODY",
+          "recovery_minutes": 1579,
+          "acute_load": 628,
+          "factor_overrides": {
+            "recovery_time": {
+              "percent": 57,
+              "feedback": "Moderate"
+            },
+            "acwr": {
+              "percent": 90,
+              "feedback": "Good"
+            }
+          }
+        },
+        {
           "timestamp_local": "2026-12-05T08:22:57.0",
           "context": "AFTER_POST_EXERCISE_RESET",
           "score": 47,
@@ -122,7 +140,7 @@
       "rem": 1.0,
       "awake": 0.48
     },
-    "total_steps": 18052
+    "total_steps": 18444
   },
   "training_status": {
     "status": "Maintaining 2",
@@ -978,9 +996,9 @@
     {
       "date": "2026-12-05",
       "charged": 31,
-      "drained": 18,
+      "drained": 30,
       "high": 52,
-      "low": 21
+      "low": 11
     }
   ],
   "activities": [
