@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.5 · anaerobic 0
   - MS: 14.02k @ 7:19 146bpm 0.82m 167spm 278ms 8.0cm 245w
   - Readiness 69 → 47 (Focus On Energy Levels) · Recovery 1d 6h 8m
-  - 🧠 The 14 km main set averaged 7:19 min/km (range 7:06–7:57) with a time‑weighted heart rate that rose from 127 bpm early to 153 bpm at the end, staying inside the easy aerobic zone (≤155 bpm) despite a ~26‑bpm drift. Stamina dropped from 100 % to 69 % and body‑battery fell –15, which matches the moderate 69 readiness score and a “Good Sleep History.” No specific sub‑threshold or VO2max target was prescribed for this run, so compliance cannot be judged, but the intensity was appropriate for an easy long‑run in the bridge phase.
+  - 🧠 The 14‑rep main set averaged 7:19 /km with a time‑weighted HR of 146 bpm, keeping the effort solidly within the easy aerobic zone (≈6:40‑7:15 /km, ≤155 bpm). Pace drifted from a low of 7:06 to a high of 7:57, and HR rose modestly to 153 bpm in the final reps, indicating the expected fatigue of a 14 km run but no VO2‑max or threshold stimulus (aerobic TE 3
 
 ## Next Session
 - **Planned:** Sun, Dec 6 — 8K EZ; hills only if fully recovered
