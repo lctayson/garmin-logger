@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.5 · anaerobic 0
   - MS: 14.02k @ 7:19 146bpm 0.82m 167spm 278ms 8.0cm 245w
   - Readiness 69 → 47 (Focus On Energy Levels) · Recovery 1d 6h 8m
-  - 🧠 The 14‑rep main set held an average pace of 7:19 / km (range 7:06–7:57) with a time‑weighted HR of 146 bpm, which sits squarely in the Easy aerobic zone (≈6:40‑7:15 / km, 145‑155 bpm) expected for a bridge‑phase long run. Stamina fell from 100 to 69 mid‑run and the training‑effect shows 3.5 aerobic points but zero anaerobic contribution, confirming the session delivered the intended aerobic volume without a VO2‑max stimulus. With a moderate morning readiness score of 69 and good sleep (75 sleep‑score, 61 bpm resting HR), the load of 130 appears appropriate and no red‑flag risk factors are evident.
+  - 🧠 The 14 km run was broken into
 
 ## Next Session
 - **Planned:** Sun, Dec 6 — 8K EZ; hills only if fully recovered
