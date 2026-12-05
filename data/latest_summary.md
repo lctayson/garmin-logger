@@ -19,9 +19,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Run an easy‑recovery session and skip the optional hill sprints. Keep the effort low to offset the <5 h sleep debt.  
-- **Execution:** 10 min easy jog warm‑up → 30‑45 min steady aerobic run at 6:40‑7:15 min/km (HR ≤ 150 bpm, RPE ≤ 3) → 5‑10 min easy jog cool‑down + light stretch.  
-- **Readiness rationale:** Sleep score and total
+- **Decision:** Proceed with today’s scheduled Sunday easy/recovery run, but **skip the optional hill‑sprint block** – your sleep was short (≈ 4 h 50 min) and the moderate readiness score suggests a low‑intensity day.  
+- **Execution:** Warm‑up ≈ 10 min easy jog, then **30‑45 min steady aerobic running** at ~6:40–7:15 min/km (HR ≈ 145‑155 bpm, RPE 2‑3). Finish with a 5‑10 min jog cool‑down.  
+- **Readiness rationale:** Resting HR is low (55 bpm) and HRV is “balanced/very good,” while ACWR is optimal (0.8). The main red flag is low sleep; other recovery metrics (recovery‑time, HRV, load) are solid, so a light run is appropriate but no extra stress.  
+- **In‑session guardrails:** If HR spikes > 160 b
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
