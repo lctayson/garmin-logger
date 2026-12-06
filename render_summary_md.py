@@ -30,12 +30,12 @@ from metrics_summary import build_summary
 
 _ARROW = {"rising": "up", "falling": "down", "flat": "flat"}
 _MAIN_SET_FIELDS = (
-    ("avg_hr", "HR ", "bpm", 0),
-    ("stride_length", "SL ", "m", 2),
-    ("avg_run_cadence", "Cad ", "spm", 0),
-    ("avg_ground_contact_time", "GCT ", "ms", 0),
-    ("avg_vertical_oscillation", "VO ", "cm", 1),
-    ("avg_power", "Power ", "w", 0),
+    ("avg_hr", "bpm", 0),
+    ("stride_length", "m", 2),
+    ("avg_run_cadence", "spm", 0),
+    ("avg_ground_contact_time", "ms", 0),
+    ("avg_vertical_oscillation", "cm", 1),
+    ("avg_power", "w", 0),
 )
 
 
@@ -186,7 +186,7 @@ def _main_set_line(act: dict[str, Any]) -> str | None:
 
     total_time = 0.0
     total_distance = 0.0
-    weighted_sums = {field: 0.0 for field, _, _, _ in _MAIN_SET_FIELDS}
+    weighted_sums = {field: 0.0 for field, _, _ in _MAIN_SET_FIELDS}
     have = {field: False for field in weighted_sums}
     for row in main_rows:
         secs = _parse_time_seconds(row[col["time"]]) if col["time"] < len(row) else None
@@ -206,12 +206,12 @@ def _main_set_line(act: dict[str, Any]) -> str | None:
 
     pace = total_time / total_distance
     bits = [f"{_round_half_up(total_distance, 2):.2f}k @ {_format_pace(pace)}"]
-    for field, label, unit, places in _MAIN_SET_FIELDS:
+    for field, unit, places in _MAIN_SET_FIELDS:
         if not have[field]:
             continue
         value = _round_half_up(weighted_sums[field] / total_time, places)
         text = f"{value:.{places}f}" if places else f"{int(value)}"
-        bits.append(f"{label}{text}{unit}")
+        bits.append(f"{text}{unit}")
 
     return "  - MS: " + " ".join(bits)
 
