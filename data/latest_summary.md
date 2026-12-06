@@ -19,15 +19,12 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Monday Strength‑A (hip‑extension / power) session**. The moderate readiness score is driven mainly by slightly low sleep; HRV and load metrics are solid, so a normal strength day is appropriate.
+**Decision** – Proceed with today’s planned **Monday Strength‑A (hip‑extension / power) session**, but keep the load moderate (RPE 6‑7) given the “moderate” sleep score.
 
-**Workout execution** – • **Warm‑up:** 8‑10 min of easy jog or bike + dynamic hip‑mobility drills (leg swings, glute bridges, lunges).  
-• **Main set:** 3 × 8–10 reps of hip‑dominant power moves (single‑leg Romanian deadlift, kettlebell swings, step‑ups) at a load that feels like RPE 6–7; keep rest 60‑90 s between sets.  
-• **Cool‑down:** 5 min light cardio + static stretch of hamstrings, glutes, quads.
-
-**Readiness rationale** – Sleep 6.8 h (moderate) is the only mild dip; HRV (49 ms) matches your 7‑day average and is flagged “BALANCED,” resting HR 61 bpm is low, and ACWR 0.8 is optimal. Together these indicate you’re recovered enough for a strength day; there’s no acute load warning.
-
-**In‑session guardrails** – If the warm‑up feels unusually sluggish, heart rate spikes > 150 bpm or you notice joint pain, cut the load or drop a set. Should fatigue build quickly, finish with lighter‑weight reps and extra rest. Keep hydration up for the early‑morning heat, and stop
+**Workout execution**  
+- **Warm‑up (≈10 min):** light jog or bike 3 min, then dynamic hip mobility (leg swings, hip circles, glute bridges, walking lunges).  
+- **Main set:** 3 × 8 reps of each hip‑extension power move (e.g., single‑leg RDL, barbell hip thrust, kettlebell swing). Rest 90 s between sets; aim for RPE 6‑7 – focus on clean technique rather than max weight.  
+- **Cool‑down (5‑8 min):** static hamstring/hip‑flexor stretch + foam‑roll quads/glutes; finish with 2
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
