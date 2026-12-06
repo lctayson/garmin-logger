@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.2 · anaerobic 0
   - MS: 7.03k @ 6:58 146bpm 0.85m 168spm 274ms 8.2cm 253w
   - Readiness 54 → 45 (Find Time To Relax) · Recovery 22h 26m
-  - 🧠 The main‑set was a single 48 min continuous effort with rep paces ranging 6:53–7:14 min/km (average 6:58) and time‑weighted HR 146 bpm, which sits squarely in the easy‑aerobic zone (≈145–155 bpm) rather than the sub‑threshold range (≈5:20–5:35 min/km, 158‑168 bpm). Because no sub‑threshold or VO2‑max target is recorded for this workout, the session can be confirmed only as an aerobic‑base run, matching the AEROBIC_BASE training effect and the modest stamina drop from 100 % to 80 %. Your morning readiness was moderate (score 54), and the post‑run readiness dip to 45 reflects the expected acute fatigue from a near‑hour effort in warm conditions. No red flags appear, but if today was intended as a Tuesday sub‑threshold interval, the intensity fell short of the prescribed zone.
+  - 🧠 The 7‑km continuous effort stayed squarely in your easy‑aerobic zone (average rep pace 6:58 km, time‑weighted HR 146 bpm, rep HRs climbing from 127 to 152 bpm), matching the bridge‑phase sub‑threshold/steady intent and delivering the expected aerobic‑base stimulus (AEROBIC_BASE 3.2, no anaerobic load). Your stamina dropped from 100 % to 80 % and the post‑run readiness fell to 45 (‑9 points), reflecting the moderate acute load (643 vs 512 pre‑run) and a recovery‑time penalty of 64 %—a normal response for a near‑hour run in the warm morning heat. No compliance issues are evident; the session was executed as prescribed.
 
 ## Next Session
 - **Planned:** Mon, Dec 7 — Strength A
