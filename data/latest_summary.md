@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.2 · anaerobic 0
   - MS: 7.03k @ 6:58 146bpm 0.85m 168spm 274ms 8.2cm 253w
   - Readiness 54 → 45 (Find Time To Relax) · Recovery 22h 26m
-  - 🧠 The 7‑km run stayed at an average 6:58 /km (range 6:53–7:14) with heart rates climbing from 127 bpm to 152 bpm, keeping the effort solidly within the Easy aerobic zone (≈145–155 bpm) that matches today’s bridge‑phase easy‑run prescription. The aerobic training effect of 3.
+  - 🧠 The 7 km run was executed as a continuous easy‑aerobic block (average rep pace 6:58 /km, HR 146 bpm), staying squarely within the prescribed Easy aerobic zone (6:40‑7:15 /km, ~145‑155 bpm). Heart‑rate rose modestly across the reps (127 → 152 bpm) while pace remained stable, indicating a typical gradual warm‑up rather than any unintended intensity drift. Stamina dipped to 80 % but, given a moderate readiness score (54) and ample recovery hours (9.4 h), the session was appropriate for today’s non‑quality run in the bridge phase. No anaerobic stimulus was present, which aligns with the plan to keep Monday activity easy.
 
 ## Next Session
 - **Planned:** Mon, Dec 7 — Strength A
