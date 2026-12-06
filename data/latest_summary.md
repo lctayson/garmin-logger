@@ -19,12 +19,16 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **Monday Strength‑A (hip‑extension / power) session**, but keep the load moderate (RPE 6‑7) given the “moderate” sleep score.
+**Decision** – Proceed with today’s Strength A session, but keep the load **moderate** (avoid heavy maximal lifts) given the only‑slightly‑low sleep (6.8 h, sleep‑score 78 / moderate).
 
-**Workout execution**  
-- **Warm‑up (≈10 min):** light jog or bike 3 min, then dynamic hip mobility (leg swings, hip circles, glute bridges, walking lunges).  
-- **Main set:** 3 × 8 reps of each hip‑extension power move (e.g., single‑leg RDL, barbell hip thrust, kettlebell swing). Rest 90 s between sets; aim for RPE 6‑7 – focus on clean technique rather than max weight.  
-- **Cool‑down (5‑8 min):** static hamstring/hip‑flexor stretch + foam‑roll quads/glutes; finish with 2
+**Workout execution** – - Warm‑up: 8‑10 min of dynamic mobility (leg swings, hip‑hinge drills, light band work).  
+- Main set: follow the prescribed Power/Hip‑Extension routine (e.g., 3 × 8 – 10 reps of hip thrusts, kettlebell swings, single‑leg dead‑lifts, etc.). Use a weight you can move with solid technique for 2–3 RPE below “hard.”  
+- Recovery: 60‑90 s rest between sets; keep breathing steady and stay upright.  
+- Cool‑down: 5 min of light foam‑rolling and gentle static stretches for glutes/hamstrings.
+
+**Readiness rationale** – HRV is balanced (49 ms vs 7‑day 50 ms) and resting HR is low (61 bpm), indicating good autonomic recovery. ACWR is optimal (0.8) and stress history is only moderate, so overall load is acceptable. The only flag is sleep‑pattern modestly low, so the nervous system may be a touch more sensitive – hence the recommendation to stay at a moderate intensity rather than push heavy.
+
+**In‑session guardrails** – If you feel unusually sluggish,
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
