@@ -417,7 +417,7 @@
         ]
       },
       "lap_count": 8,
-      "ai_analysis": "The 7‑km main set was run essentially continuously at a 6:58 /km average (range 6:53–7:14) with heart rate climbing from 127 bpm to 152 bpm, keeping the effort solidly within the easy aerobic zone (≈6:40–7:15 /km, 145–155 bpm). The aerobic training effect of 3.2 and zero anaerobic contribution confirm that the session delivered the intended low‑intensity volume without any VO₂max‑type stimulus. Morning readiness was moderate (score 54, 9.4 h recovery) and the load of 103 AU is typical for an easy run, so there’s no sign of overreaching or execution issues.",
+      "ai_analysis": "The 7‑km session was essentially a single continuous work block, with rep paces ranging from 6:53 to 7:14 /km (average 6:58) and heart rates climbing from 127 bpm early to 152 bpm late, staying within the Easy aerobic zone (≈6:40‑7:15 /km, 145‑155 bpm) prescribed for Wednesday runs. Stamina fell from 100 % to 80 % and the aerobic training effect was 3.2, both typical for a ~49‑minute easy effort and not indicative of excessive fatigue. Morning readiness was moderate (score 54) with 9.4 h of recovery and a sleep score of 71, so the run was well‑matched to the athlete’s current recovery state. No anaerobic stimulus or pacing deviation was observed, which aligns with the bridge‑phase focus on steady aerobic volume.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
