@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.2 · anaerobic 0
   - MS: 7.03k @ 6:58 146bpm 0.85m 168spm 274ms 8.2cm 253w
   - Readiness 54 → 45 (Find Time To Relax) · Recovery 22h 26m
-  - 🧠 The seven‑rep main set was essentially a continuous 48 min run at 6:53–7:14 /km, with heart rate climbing from 127 bpm early to 152 bpm late and stamina dropping from 100 % to 80 %, yielding a modest aerobic‑base effect (3.2) and zero anaerobic contribution. Compared with the sub‑threshold target of ≈5:20–5:35 /km for Tuesdays in the bridge phase, this session delivered an easy‑aerobic stimulus rather than the intended threshold work, which is appropriate only if it was scheduled as a recovery or easy run. Your morning readiness was “Moderate” (score 54) and fell to 45 after the workout, reflecting the acute load of 102.9 AU rather than any chronic deficit. No red‑flag risk factors (e.g., insufficient VO₂‑max stimulus) appear in the data.
+  - 🧠 The seven‑rep main set stayed squarely in the easy‑aerobic range (6 53 – 7 14 min/km, HR 127 → 152 bpm) with a modest upward HR drift, matching the prescribed Wednesday easy run and delivering the expected aerobic‑base stimulus (AEROBIC_BASE 3.2, no anaerobic load). The overall work duration (48:47 min) and average rep pace (6:58 min/km) align with the current bridge‑phase focus on steady mileage, and the moderate morning readiness score (54) plus the post‑run dip to 45 are typical for a session of this length and intensity. No deviations from the plan are evident.
 
 ## Next Session
 - **Planned:** Mon, Dec 7 — Strength A
