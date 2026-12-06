@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.2 · anaerobic 0
   - MS: 7.03k @ 6:58 146bpm 0.85m 168spm 274ms 8.2cm 253w
   - Readiness 54 → 45 (Find Time To Relax) · Recovery 22h 26m
-  - 🧠 The 7 × ~7‑minute reps stayed firmly in the easy aerobic zone (pace 6:53–7:14 /km, HR 127‑152 bpm), matching the prescribed easy run for this phase; the modest HR rise across the block is normal as fatigue accumulated and stamina fell from 100 % to 80 %. No anaerobic stimulus was present, which is appropriate for a Wednesday easy day, and the workout’s load (≈103 ) aligns with a moderate‑readiness score of 54. All metrics suggest the session was executed as intended, with no red flags for the upcoming half‑marathon build.
+  - 🧠 The main‑set was essentially a single 48 min continuous effort at an average pace of 6:58 /km and a time‑weighted HR of 146 bpm, which sits squarely in your easy‑aerobic zone (6:40–7:15 /km, ~145–155 bpm). Accordingly, the training effect shows only aerobic‑base benefit (aerobic 3.2, anaerobic 0), and there was no meaningful VO₂‑max or sub‑threshold stimulus. Your morning readiness score of 54 (moderate) dropped to 45 after the run, with recovery‑time at 64 % of baseline, reflecting the modest load (load ≈ 103) rather than any acute fatigue. No red flags appear, but the session did not deliver the higher‑intensity work typical of a Tuesday threshold day.
 
 ## Next Session
 - **Planned:** Mon, Dec 7 — Strength A
