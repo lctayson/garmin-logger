@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.2 · anaerobic 0
   - MS: 7.03k @ 6:58 146bpm 0.85m 168spm 274ms 8.2cm 253w
   - Readiness 54 → 45 (Find Time To Relax) · Recovery 22h 26m
-  - 🧠 The 7‑km continuous effort stayed squarely in your easy‑aerobic zone (average rep pace 6:58 km, time‑weighted HR 146 bpm, rep HRs climbing from 127 to 152 bpm), matching the bridge‑phase sub‑threshold/steady intent and delivering the expected aerobic‑base stimulus (AEROBIC_BASE 3.2, no anaerobic load). Your stamina dropped from 100 % to 80 % and the post‑run readiness fell to 45 (‑9 points), reflecting the moderate acute load (643 vs 512 pre‑run) and a recovery‑time penalty of 64 %—a normal response for a near‑hour run in the warm morning heat. No compliance issues are evident; the session was executed as prescribed.
+  - 🧠 The 7‑km main set was run essentially continuously at a 6:58 /km average (range 6:53–7:14) with heart rate climbing from 127 bpm to 152 bpm, keeping the effort solidly within the easy aerobic zone (≈6:40–7:15 /km, 145–155 bpm). The aerobic training effect of 3.2 and zero anaerobic contribution confirm that the session delivered the intended low‑intensity volume without any VO₂max‑type stimulus. Morning readiness was moderate (score 54, 9.4 h recovery) and the load of 103 AU is typical for an easy run, so there’s no sign of overreaching or execution issues.
 
 ## Next Session
 - **Planned:** Mon, Dec 7 — Strength A
