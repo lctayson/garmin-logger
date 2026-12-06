@@ -107,3 +107,20 @@ if __name__ == "__main__":
     import pytest
 
     raise SystemExit(pytest.main([__file__, "-v"]))
+
+def test_main_set_labels_stride_length_separately_from_vertical_oscillation():
+    act = activity([
+        row("INTERVAL", "7:14", 127, 1.00, stride=0.80, vosc=7.8),
+        row("INTERVAL", "6:53", 143, 1.00, stride=0.86, vosc=8.2),
+        row("INTERVAL", "6:53", 147, 1.00, stride=0.86, vosc=8.2),
+        row("INTERVAL", "6:55", 150, 1.00, stride=0.86, vosc=8.2),
+        row("INTERVAL", "6:59", 151, 1.00, stride=0.86, vosc=8.2),
+        row("INTERVAL", "6:58", 151, 1.00, stride=0.86, vosc=8.2),
+        row("INTERVAL", "6:55", 152, 1.00, stride=0.87, vosc=8.3),
+        row("INTERVAL", "0:11", 151, 0.03, stride=0.85, vosc=8.2),
+    ])
+    line = _main_set_line(act)
+    assert line is not None
+    assert "SL 0.85m" in line
+    assert "VO 8.2cm" in line
+
