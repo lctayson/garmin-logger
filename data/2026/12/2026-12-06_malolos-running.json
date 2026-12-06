@@ -417,7 +417,7 @@
         ]
       },
       "lap_count": 8,
-      "ai_analysis": "The main‑set was essentially a single 48 min continuous effort at an average pace of 6:58 /km and a time‑weighted HR of 146 bpm, which sits squarely in your easy‑aerobic zone (6:40–7:15 /km, ~145–155 bpm). Accordingly, the training effect shows only aerobic‑base benefit (aerobic 3.2, anaerobic 0), and there was no meaningful VO₂‑max or sub‑threshold stimulus. Your morning readiness score of 54 (moderate) dropped to 45 after the run, with recovery‑time at 64 % of baseline, reflecting the modest load (load ≈ 103) rather than any acute fatigue. No red flags appear, but the session did not deliver the higher‑intensity work typical of a Tuesday threshold day.",
+      "ai_analysis": "The seven‑rep main set was essentially a continuous 48 min run at 6:53–7:14 /km, with heart rate climbing from 127 bpm early to 152 bpm late and stamina dropping from 100 % to 80 %, yielding a modest aerobic‑base effect (3.2) and zero anaerobic contribution. Compared with the sub‑threshold target of ≈5:20–5:35 /km for Tuesdays in the bridge phase, this session delivered an easy‑aerobic stimulus rather than the intended threshold work, which is appropriate only if it was scheduled as a recovery or easy run. Your morning readiness was “Moderate” (score 54) and fell to 45 after the workout, reflecting the acute load of 102.9 AU rather than any chronic deficit. No red‑flag risk factors (e.g., insufficient VO₂‑max stimulus) appear in the data.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
