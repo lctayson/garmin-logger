@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.2 · anaerobic 0
   - MS: 7.03k @ 6:58 146bpm 0.85m 168spm 274ms 8.2cm 253w
   - Readiness 54 → 45 (Find Time To Relax) · Recovery 22h 26m
-  - 🧠 The 7 km main set stayed within the easy aerobic window (6:53–7:14 min/km, HR 127–152 bpm) and the average pace of 6:58 min/km aligns with the prescribed 6:40–7:15 km zone, so the session met its intended intensity. Stamina dropped from 100 % at the start to 80 % by the finish, reflecting the cumulative cardiac cost of the heat‑laden morning run. Readiness was moderate (score 54) before the run, and the post‑exercise snapshot fell to 45, driven by the acute load of 643 ACWR rather than any apparent recovery deficit.
+  - 🧠 The 7‑rep, 48‑minute main set stayed squarely in the Easy aerobic zone (6:53–7:14 /km, HR 127–152 bpm), matching the prescribed Wednesday easy‑run intensity and showing a modest HR rise that stayed well below sub‑threshold levels. Stamina fell from 100 % to 80 % and body‑battery dropped 11 points, while the acute load of 102.9 pushed the post‑run readiness score to 45 % with recovery‑time only at 64 % of optimal, suggesting you’ll need a solid recovery day before Thursday’s VO2‑max quality work.
 
 ## Next Session
 - **Planned:** Mon, Dec 7 — Strength A

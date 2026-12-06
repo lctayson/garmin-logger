@@ -50,6 +50,17 @@
           "recovery_time": {"percent": 64, "feedback": "Moderate"},
           "acwr": {"percent": 89, "feedback": "Good"}
         }
+      },
+      {
+        "timestamp_local": "2026-12-06T07:12:26.0",
+        "context": "UPDATE_REALTIME_VARIABLES",
+        "score": 45,
+        "feedback": "FIND_TIME_TO_RELAX",
+        "recovery_minutes": 1346,
+        "acute_load": 512,
+        "factor_overrides": {
+          "recovery_time": {"percent": 64, "feedback": "Moderate"}
+        }
       }
     ]
   },
