@@ -1,14 +1,66 @@
 {
   "date": "2026-12-07",
   "readiness": {
+    "vo2_max": 45.0,
+    "vo2_max_precise": 45.2,
+    "score": 59,
+    "level": "Moderate",
+    "feedback": "Focus On Sleep Patterns",
     "resting_hr": 61,
-    "ai_analysis": "**Decision** – Proceed with today’s scheduled Strength A (power/hip‑extension) session as planned.  \n\n**Workout execution** – 1️⃣ Warm‑up: 5 min of dynamic mobility (leg swings, hip circles, body‑weight glute bridges).  \n2️⃣ Main set: follow your Strength A routine (e.g., hip thrusts, single‑leg Romanian dead‑lifts, kettlebell swings – prescribed reps/sets).  \n3️⃣ Recovery: 60‑90 s rest between sets; keep breathing steady.  \n4️⃣ Cool‑down: 3‑5 min of light stretching for glutes, hamstrings, and hip flexors.\n\n**Readiness rationale** – Resting HR = 61 bpm, well below your typical LTHR threshold, indicating good autonomic recovery. No sleep or HRV data are available, but the low HR suggests you’re not in a fatigued state; therefore there’s no objective reason to cut volume or replace the session with recovery.\n\n**In‑session guardrails** – Watch for any sudden joint pain, excessive wobble, or unusually high perceived effort; if you feel off‑balance or heart rate spikes above 150 bpm during the warm‑up, drop the load (e.g., reduce weight",
+    "hrv_last_night_avg_ms": 49.0,
+    "hrv_7_day_avg_ms": 50.0,
+    "hrv_status": "BALANCED",
+    "sleep_hours": 6.8,
+    "sleep_hours_including_previous_day_nap": 6.8,
+    "sleep_score": 78,
+    "recovery_hours": 0.0,
+    "hrv_baseline": {
+      "lowUpper": 44.0,
+      "balancedLow": 47.0,
+      "balancedUpper": 58.0,
+      "markerValue": 0.38635254
+    },
+    "factor_details": {
+      "sleep_score": {
+        "percent": 67,
+        "feedback": "Moderate"
+      },
+      "sleep_history": {
+        "percent": 58,
+        "feedback": "Moderate"
+      },
+      "recovery_time": {
+        "percent": 100,
+        "feedback": "Very Good"
+      },
+      "acwr": {
+        "percent": 96,
+        "feedback": "Good"
+      },
+      "hrv": {
+        "percent": 100,
+        "feedback": "Very Good"
+      },
+      "stress_history": {
+        "percent": 49,
+        "feedback": "Moderate"
+      }
+    },
+    "ai_analysis": "**Decision** – Proceed with today’s planned **Strength A (power/hip‑extension)** session, but cut the load to ~70 % of your usual weight × reps (e.g., 2 × 8 instead of 3 × 8) to respect the moderate sleep score.\n\n**Workout execution** – 1️⃣ Warm‑up: 5 min easy jog or bike + dynamic hip/leg drills (leg swings, glute bridges).  \n2️⃣ Main set: 2 × 8 reps of each hip‑extension/power exercise (e.g., single‑leg RDL, kettlebell swings, hip thrusts) at a controlled tempo, focusing on good form.  \n3️⃣ Recovery: 90‑s rest between sets, keep heart‑rate under 130 bpm.  \n4️⃣ Cool‑down: 5 min light mobility work (foam roll hips/quads, static stretches).\n\n**Readiness rationale** – Sleep ≈ 6.8 h (moderate) is the only modest dip; HRV (49 ms) is on‑track with your 7‑day average and flagged “BALANCED,” resting HR (61 bpm) is low, and ACWR = 0.8 (optimal) shows you’re not overloaded. The moderate readiness score is driven mainly by sleep, not by cardiovascular strain, so a slightly reduced strength volume is prudent but not a full recovery day.\n\n**In‑session guardrails** – If heart‑rate spikes >140 bpm during the warm‑up, feel unusually fatigued, or notice joint/muscle pain, stop the set and finish with only the mobility cool‑down. If the session feels easy, you may add a third set, but keep the weight moderate and avoid pushing to failure.",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
+  "health": {
+    "steps": 11
+  },
   "sleep": {
+    "deep_h": 0.58,
+    "light_h": 5.17,
+    "rem_h": 1.05,
+    "awake_h": 0.28,
     "baseline_h": 7.0,
     "need_h": 7.67,
+    "next_need_h": 7.5,
     "feedback": "Increased",
     "training_feedback": "Chronic",
     "sleep_history_adjustment": "Increasing",
@@ -16,11 +68,43 @@
     "nap_adjustment": "No Change",
     "previous_day_nap": null
   },
+  "load": {
+    "acute_load": 527,
+    "chronic_load": 598,
+    "acwr": 0.8,
+    "acwr_percent": 33,
+    "acwr_status": "Optimal",
+    "chronic_load_range": {
+      "min": 478.4,
+      "max": 897.0
+    },
+    "training_status": "Maintaining 2"
+  },
+  "vo2_max": 45.0,
+  "vo2_max_precise": 45.2,
   "race_predictions": {
     "5k": "25:53",
     "10k": "54:48",
     "half_marathon": "2:05:27",
     "marathon": "4:41:59"
+  },
+  "load_balance": {
+    "aerobic_low": 1166.6,
+    "aerobic_low_target": [
+      600,
+      1144
+    ],
+    "aerobic_high": 1196.3,
+    "aerobic_high_target": [
+      922,
+      1466
+    ],
+    "anaerobic": 38.1,
+    "anaerobic_target": [
+      217,
+      544
+    ],
+    "load_focus": "Anaerobic Shortage"
   },
   "running_tolerance": {
     "acute_impact_load": 42.6,
@@ -153,6 +237,14 @@
         }
       ]
     }
+  },
+  "heat_acclimation": {
+    "percentage": 100,
+    "trend": "Acclimatized"
+  },
+  "altitude_acclimation": {
+    "percentage": 0,
+    "trend": null
   },
   "trend_recent_daily": {
     "columns": [
@@ -334,16 +426,16 @@
       [
         "2026-12-07",
         61,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        49.0,
+        50.0,
+        6.8,
+        78,
+        45.0,
+        "Maintaining 2",
+        527,
+        598,
+        0.8,
+        "Optimal",
         0,
         0.0,
         0.0,
@@ -754,16 +846,16 @@
         "2026-12-01",
         "2026-12-07",
         61,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        49.0,
+        50.0,
+        6.8,
+        78,
+        45.0,
+        "Maintaining 2",
+        527,
+        598,
+        0.8,
+        "Optimal",
         6,
         5.11,
         40.15,
@@ -838,9 +930,9 @@
       ],
       [
         "2026-12-07",
-        36,
+        52,
         0,
-        48,
+        65,
         13
       ]
     ]
