@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.2 · anaerobic 0
   - MS: 7.03k @ 6:58 146bpm 0.85m 168spm 274ms 8.2cm 253w
   - Readiness 54 → 45 (Find Time To Relax) · Recovery 22h 26m
-  - 🧠 The 7‑km session was essentially a single continuous work block, with rep paces ranging from 6:53 to 7:14 /km (average 6:58) and heart rates climbing from 127 bpm early to 152 bpm late, staying within the Easy aerobic zone (≈6:40‑7:15 /km, 145‑155 bpm) prescribed for Wednesday runs. Stamina fell from 100 % to 80 % and the aerobic training effect was 3.2, both typical for a ~49‑minute easy effort and not indicative of excessive fatigue. Morning readiness was moderate (score 54) with 9.4 h of recovery and a sleep score of 71, so the run was well‑matched to the athlete’s current recovery state. No anaerobic stimulus or pacing deviation was observed, which aligns with the bridge‑phase focus on steady aerobic volume.
+  - 🧠 The 7‑km run stayed at an average 6:58 /km (range 6:53–7:14) with heart rates climbing from 127 bpm to 152 bpm, keeping the effort solidly within the Easy aerobic zone (≈145–155 bpm) that matches today’s bridge‑phase easy‑run prescription. The aerobic training effect of 3.
 
 ## Next Session
 - **Planned:** Mon, Dec 7 — Strength A
