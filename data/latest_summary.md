@@ -16,7 +16,7 @@
 - **Mon Strength A** — 0.0km · 27:13 · HR 97/118 max
   - TE: Aerobic Base · aerobic 0.3 · anaerobic 0
   - Readiness 59 → 66 (Boosted By Napping) · Recovery 0h
-  - 🧠 The strength session delivered a modest aerobic stimulus (aerobic = 0.3, “MINOR_AEROBIC_BENEFIT”) with no anaerobic load, matching the low‑intensity nature of the Monday “Strength A” day. Your body‑battery impact was slightly negative (‑1 point) and the training load was low (4.7), so the session should not meaningfully tax your running readiness. Morning readiness was moderate (score 59) but improved to 66 after a nap, indicating that the brief rest helped offset the minor fatigue from the workout. This pattern is typical for a strength‑only day and suggests you’re on track with the current bridge‑phase schedule.
+  - 🧠 The Monday Strength‑A session delivered a very low aerobic stimulus (aerobic 0.3 AEROBIC_BASE, no anaerobic contribution) and a modest load of 4.7, which is exactly what the bridge phase calls for on strength days. Your body‑battery impact was –1, reflecting a small fatigue cost, while the morning readiness score of 59 (moderate) and the “focus on sleep patterns” feedback highlight that sleep quality is the primary recovery limiter right now. Given the low cardio demand, there’s no running‑specific compliance to assess, but ensuring better sleep will help you absorb the upcoming Tuesday sub‑threshold and Thursday VO2 sessions.
 
 ## Next Session
 - **Planned:** Tue, Dec 8 — 9k as 3×10min SUT @ 5:28–5:32 ≤168bpm; 2min walk-jog
