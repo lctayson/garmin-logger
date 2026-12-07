@@ -19,13 +19,12 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Strength A (power / hip‑extension) session, but keep the load a notch lighter than a “hard” day (≈‑10‑15 % volume or intensity) given the moderate sleep score.
+**Decision – go ahead, but keep the session light‑to‑moderate**  
+- Your readiness score is “Moderate” (59) driven mainly by sleep‑pattern feedback.  HRV is balanced and resting HR is low (61 bpm), while ACWR is optimal (0.8).  Overall recovery is good, so you can complete today’s planned **Strength A (power/hip‑extension)** session, but trim intensity/volume if you feel unusually fatigued.
 
-**Workout execution** – - Warm‑up: 8‑10 min of easy jogging or bike + dynamic drills (leg swings, walking lunges, hip circles).  
-- Main set: follow the programmed hip‑extension circuit (e.g., kettlebell swings, glute bridges, single‑leg Romanian dead‑lifts, hip thrusts). Stick to the prescribed rep scheme and rest intervals; just reduce the weight or drop one set if you feel unusually heavy.  
-- Cool‑down: 5 min of light mobility work and foam‑rolling for the hips/quads.
-
-**Readiness rationale** – HRV is “
+**Execution (as prescribed in your program)**  
+- **Warm‑up:** 5‑10 min of dynamic mobility (leg swings, hip circles, body‑weight glute bridges) plus a few light activation sets of the first exercise.  
+- **Main‑set:** Follow the exact rep/sets listed in your Strength A plan (e.g., single‑leg deadlifts, hip thrusts, kettlebell swings, etc.). Aim for a **controlled, explosive tempo** (2‑0‑1) and stop the set if form breaks down or you feel a sharp rise in heart rate above
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
