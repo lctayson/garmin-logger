@@ -19,19 +19,17 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision – proceed as planned**  
-Your readiness is “Moderate” (score 59) with balanced HRV, low resting HR (61 bpm) and optimal ACWR (0.8). Sleep was a bit short (6.8 h) but not enough to warrant skipping today’s strength‑day; just keep an eye on fatigue.
+**Decision** – Proceed with today’s planned **Monday Strength A (power/hip‑extension) session**. The readiness score is moderate, but HRV is balanced, resting HR is low (61 bpm), and ACWR is in the optimal range, so a full strength workout is supported.  
 
-**Workout execution (Strength A – power/hip‑extension)**  
-- **Warm‑up**: 5 min of easy jog or bike + dynamic moves (leg swings, glute bridges, walking lunges).  
-- **Main set**: Follow the prescribed power/hip‑extension circuit (e.g., kettlebell swings, single‑leg deadlifts, banded hip thrusts) at the load and rep scheme listed in the plan; keep each set 2‑3 min rest to stay in the strength‑quality zone (RPE 6‑7).  
-- **Cool‑down**: 5 min light mobility work (foam‑roll hips/quads, static stretch).
+**Workout execution**  
+- **Warm‑up**: 8‑10 min of dynamic mobility (leg swings, hip circles, body‑weight lunges) + 3 min easy jog or bike to raise core temp.  
+- **Main set** – Power/hip‑extension focus:  
+  1. **Hip‑thrusts** – 3 × 8 reps @ 70‑75 % of 1RM, 2‑min rest.  
+  2. **Single‑leg Romanian dead‑lifts** – 3 × 6 reps each leg, moderate load, 2‑min rest.  
+  3. **Cable/banded hip‑abductions** – 3 × 12 reps each side, light‑moderate resistance, 90‑sec rest.  
+- **Cool‑down**: 5 min of light foam‑rolling + static hip/hamstring stretches (30 sec each).  
 
-**Readiness rationale**  
-- HRV is “BALANCED” and 100 % of its 7‑day norm, indicating good autonomic recovery.  
-- Resting HR is low (61 bpm), a sign of favorable cardiovascular state.  
-- Sleep score is only “Moderate” (78 pts, 6.8 h), the primary limiter – stay attentive to any lingering sleep‑driven sluggishness.  
-- Load metrics (acute 527 vs chronic 598, ACWR 0.
+**Readiness rationale** – Sleep was 6.8 h (sleep‑score 78 → moderate) and the trend is flat; HRV (49 ms) sits at the 7‑day average, indicating balanced autonom
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
