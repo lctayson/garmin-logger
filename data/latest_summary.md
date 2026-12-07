@@ -11,37 +11,35 @@
 - ⚠️ **Limiter:** Stress History (49%)
 - **Also soft:** Sleep History, Sleep Score
 
-## Today's Session
-- **Planned:** Mon, Dec 7 — Strength A
-- **Recommendation:** Proceed as planned
+## Today's Workout
+
+- **Mon Strength A** — 0.0km · 27:13 · HR 97/118 max
+  - TE: Aerobic Base · aerobic 0.3 · anaerobic 0
+  - Readiness 59 → 66 (Boosted By Napping) · Recovery 0h
+  - 🧠 The strength session delivered a very small aerobic stimulus (aerobic = 0.3, “minor aerobic benefit”) and no anaerobic load, with a modest overall training load of 4.7 and a slight body‑battery dip (‑1 %). Your morning readiness was 59 (moderate) and the post‑exercise snapshot rose to 66, but the sleep score of 78 and the “focus on sleep patterns” feedback suggest sleep quality remains a limiting factor for recovery. Keep the session light as prescribed and prioritize improving sleep consistency before adding higher‑intensity strength work.
+
+## Next Session
+- **Planned:** Tue, Dec 8 — 9k as 3×10min SUT @ 5:28–5:32 ≤168bpm; 2min walk-jog
+if RHR ≤58, HRV ≥47, sleep ≥6.5 h OR 
+7k as 2x10 min SUT at 5:30-5:32 (floor 5:28; up to 5:35 only if HR is above 166 early). 2:00 walk-jog, HR ≤168. Last 2 min of each rep no faster than 5:30, rep 2 no faster than rep 1. Cool-down 5-8 min
+Green Gates: RHR ≤58, HRV ≥47 and sleep ≥6.5 h need "legs normal" and "warm-up feels easy"
+5:30-5:32, floor 5:28. First 60 s of each rep no faster than 5:32.
+Each rep no faster than the previous one. Last 2 min of each rep no faster than 5:30.
+2:00 walk-jog between reps.
+Run rep 3 only if the rep 3 gate above is met. Otherwise finish as 2x10.
+- **Recommendation:** Adjust the workout
 - **Reason:** ongoing sleep debt (7-day average 6.6h), 6/7 nights below need; HRV is trending down.
-- **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
-
-### 🧠 AI Coaching Guidance
-
-- **Decision:** Proceed with today’s scheduled Strength A (hip‑extension/power) session, but trim the load (≈‑20 % volume or lighter weight) because sleep was sub‑optimal and the overall readiness score is only “moderate.”  
-- **Warm‑up / Main set / Cool‑down:** 5 min easy jog or bike + dynamic leg swings, hip circles, and body‑weight glute bridges; then the planned strength circuit (e.g., 3 × 8 single‑leg glute bridges, 3 × 10 step‑ups, 3 × 12 kettlebell dead‑backs) using a weight that feels “light‑to‑moderate” (RPE ≈ 6); finish with 5 min foam‑roll + static hip‑flexor and hamstring stretch.  
-- **Readiness rationale:** Sleep‑hours (6.8 h) and sleep‑score (78 → moderate) are the only limiting factors; HRV is balanced (49 ms vs 7‑day 50 ms) and resting HR (61 bpm) is low, so cardiovascular strain is minimal. ACWR 0.8 and load trends are optimal, indicating no cumulative overload.  
-- **In‑session guardrails:** If your heart rate stays above ~130 bpm during the warm‑up, you feel unusually heavy, or any joint/pain emerges, stop the set and switch to a mobility‑only routine. Keep the effort “easy‑to‑moderate” rather than chasing
+- **Action:** Make this an easy aerobic run or substantially reduce the quality repetitions; keep effort controlled and stop if the warm-up feels abnormally hard. Resume the plan only if you feel normal.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
-## Latest Activity
-
-_Most recent activity (2026-12-06):_
-- **Malolos Running** — 7.03km · 48:58 · 6:58/km · HR 146/155 max
-  - Impact load: 7.1 km
-  - TE: Aerobic Base · aerobic 3.2 · anaerobic 0
-  - MS: 7.03k @ 6:58 146bpm 0.85m 168spm 274ms 8.2cm 253w
-  - 🧠 The 7 km run was executed as a continuous easy‑aerobic block (average rep pace 6:58 /km, HR 146 bpm), staying squarely within the prescribed Easy aerobic zone (6:40‑7:15 /km, ~145‑155 bpm). Heart‑rate rose modestly across the reps (127 → 152 bpm) while pace remained stable, indicating a typical gradual warm‑up rather than any unintended intensity drift. Stamina dipped to 80 % but, given a moderate readiness score (54) and ample recovery hours (9.4 h), the session was appropriate for today’s non‑quality run in the bridge phase. No anaerobic stimulus was present, which aligns with the plan to keep Monday activity easy.
-
 ## Load & Trends
 
-- **ACWR:** 0.8 (Optimal) — acute 527 / chronic 598 (chronic range 478.4–897)
+- **ACWR:** 0.8 (Optimal) — acute 533 / chronic 600 (chronic range 480–900)
 - **7-day volume:** 40.15km vs 28-day avg 40.6km (-1%)
 - **Running tolerance:** 65.2% (Medium) — 40.1km of 65.3km weekly cap
 - **Impact load:** 42.6 km
-- ⚠️ **Aerobic Low:** 1166.6 (target 600–1144 — +23 over)
+- ⚠️ **Aerobic Low:** 1171.3 (target 600–1144 — +27 over)
 - **Aerobic High:** 1196.3 (target 922–1466 — in range)
 - ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
@@ -53,7 +51,7 @@ _Most recent activity (2026-12-06):_
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| M | Rest | — | — |
+| M | Strength A | 27:13 | 5 |
 | S | Malolos Run | 7k · 48:58 | 103 |
 | S | Malolos Run | 14k · 1:42:29 | 130 |
 | F | Core & | 21:27 | 4 |
@@ -63,14 +61,14 @@ _Most recent activity (2026-12-06):_
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 6 | 40.15 km | 5:06:28 | 581.6 |
+| 7 | 40.15 km | 5:33:41 | 586.3 |
 
 ## Recent 4 Weeks
 _Average weekly running: 40.6 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Dec 1–7 | 40.15 km | 22 min | 581.6 |
+| Dec 1–7 | 40.15 km | 49 min | 586.3 |
 | Nov 24–30 | 33.69 km | 26 min | 604.2 |
 | Nov 17–23 | 44.18 km | 46 min | 620.4 |
 | Nov 10–16 | 44.29 km | 50 min | 673.3 |
