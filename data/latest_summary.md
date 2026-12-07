@@ -19,17 +19,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s Strength A session, but trim the load (≈‑10 % volume or weight) to respect the moderate sleep score.
+**Decision** – Proceed with today’s scheduled Strength A (power / hip‑extension) session, but keep the load a notch lighter than a “hard” day (≈‑10‑15 % volume or intensity) given the moderate sleep score.
 
-**Workout execution** – 1️⃣ Warm‑up: 5 min easy jog or bike + dynamic hip‑mobility (leg swings, world’s greatest stretch).  
-2️⃣ Main‑set (example, keep the same movement pattern as your usual Strength A):  
-  • Hip‑thrusts 3 × 12 @ moderate RPE (≈6/10).  
-  • Single‑leg Romanian dead‑lifts 3 × 8 each leg @ moderate RPE.  
-  • Bulgarian split‑squat 3 × 10 each leg @ moderate RPE.  
-  • Core/hip‑stability circuit (plank 3 × 45 s, side‑plank 3 × 30 s).  
-3️⃣ Cool‑down: 5 min light walk + static hip & hamstring stretch.
+**Workout execution** – - Warm‑up: 8‑10 min of easy jogging or bike + dynamic drills (leg swings, walking lunges, hip circles).  
+- Main set: follow the programmed hip‑extension circuit (e.g., kettlebell swings, glute bridges, single‑leg Romanian dead‑lifts, hip thrusts). Stick to the prescribed rep scheme and rest intervals; just reduce the weight or drop one set if you feel unusually heavy.  
+- Cool‑down: 5 min of light mobility work and foam‑rolling for the hips/quads.
 
-**Readiness rationale** – Sleep 6.8 h (moderate) is the only mild dip; HRV is balanced (49 ms vs 7‑day 50 ms) and resting HR 61 b
+**Readiness rationale** – HRV is “
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
