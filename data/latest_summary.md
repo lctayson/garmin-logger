@@ -19,17 +19,17 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **Monday Strength A (power/hip‑extension) session**. The readiness score is moderate, but HRV is balanced, resting HR is low (61 bpm), and ACWR is in the optimal range, so a full strength workout is supported.  
+**Decision** – Proceed with today’s Strength A session, but trim the load (≈‑10 % volume or weight) to respect the moderate sleep score.
 
-**Workout execution**  
-- **Warm‑up**: 8‑10 min of dynamic mobility (leg swings, hip circles, body‑weight lunges) + 3 min easy jog or bike to raise core temp.  
-- **Main set** – Power/hip‑extension focus:  
-  1. **Hip‑thrusts** – 3 × 8 reps @ 70‑75 % of 1RM, 2‑min rest.  
-  2. **Single‑leg Romanian dead‑lifts** – 3 × 6 reps each leg, moderate load, 2‑min rest.  
-  3. **Cable/banded hip‑abductions** – 3 × 12 reps each side, light‑moderate resistance, 90‑sec rest.  
-- **Cool‑down**: 5 min of light foam‑rolling + static hip/hamstring stretches (30 sec each).  
+**Workout execution** – 1️⃣ Warm‑up: 5 min easy jog or bike + dynamic hip‑mobility (leg swings, world’s greatest stretch).  
+2️⃣ Main‑set (example, keep the same movement pattern as your usual Strength A):  
+  • Hip‑thrusts 3 × 12 @ moderate RPE (≈6/10).  
+  • Single‑leg Romanian dead‑lifts 3 × 8 each leg @ moderate RPE.  
+  • Bulgarian split‑squat 3 × 10 each leg @ moderate RPE.  
+  • Core/hip‑stability circuit (plank 3 × 45 s, side‑plank 3 × 30 s).  
+3️⃣ Cool‑down: 5 min light walk + static hip & hamstring stretch.
 
-**Readiness rationale** – Sleep was 6.8 h (sleep‑score 78 → moderate) and the trend is flat; HRV (49 ms) sits at the 7‑day average, indicating balanced autonom
+**Readiness rationale** – Sleep 6.8 h (moderate) is the only mild dip; HRV is balanced (49 ms vs 7‑day 50 ms) and resting HR 61 b
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
