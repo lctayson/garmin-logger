@@ -26,11 +26,10 @@ Run rep 3 only if the rep 3 gate above is met. Otherwise finish as 2x10.
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned Tuesday sub‑threshold workout. The readiness score is moderate but all key markers (resting HR 58 bpm, balanced HRV, good sleep score, low ACWR) indicate you’re recovered enough for a quality session.
+**Decision** – Proceed with today’s scheduled Tuesday Sub‑Threshold (SUT) interval session; the readiness score (72 / moderate) and low ACWR (0.7) indicate you’re adequately recovered.
 
-**Workout execution** – Warm‑up: 10 min easy (6:40‑7:15 /km) + 4 × 20‑sec strides. Main set: 3 × 8 min sub‑threshold intervals at ~5:25 /km (≈158‑166 bpm, RPE 6‑7) with 2‑min easy jog between repeats. Cool‑down: 10 min easy + light stretching.
-
-**Readiness rationale** – Resting HR is low, HRV is within your balanced band, and sleep quality was solid (81 %). Acute load is well below chronic (ACWR 0.7), so cumulative fatigue is low. The only mild flag is the “moderate” overall readiness level, but it’s driven mainly by the 6.9 h of sleep—not a red
+**Workout execution** – 1️⃣ Warm‑up: 12 min easy run (≈7:30 /km) + 4 × 20‑s strides, keeping HR < 150 bpm.  
+2️⃣ Main set: 3 × 8 min sub‑threshold intervals at ~5:
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
