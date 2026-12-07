@@ -19,16 +19,19 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Monday Strength A (power/hip‑extension)** session, but keep the load moderate; if you feel unusually sluggish after the warm‑up, trim a set or reduce the weight.
+**Decision – proceed as planned**  
+Your readiness is “Moderate” (score 59) with balanced HRV, low resting HR (61 bpm) and optimal ACWR (0.8). Sleep was a bit short (6.8 h) but not enough to warrant skipping today’s strength‑day; just keep an eye on fatigue.
 
-**Execution** – 1️⃣ Dynamic warm‑up (10 min: leg swings, glute bridges, light kettlebell swings) to raise core temp in the 28‑33 °C morning.  
-2️⃣ Main‑set: prescribed hip‑extension power work (e.g., hip‑thrusts, glute bridges, single‑leg Romanian dead‑lifts). Stick to the rep/weight scheme from the plan; aim for 2–3 × 8–10 reps at a challenging but controllable RPE ≈ 6–7.  
-3️⃣ Rest intervals: 90–120 s between sets to keep HR manageable.  
-4️⃣ Cool‑down: 5 min of easy mobility (foam‑roll hips/quads, static stretch) and light walking to bring HR back down.
+**Workout execution (Strength A – power/hip‑extension)**  
+- **Warm‑up**: 5 min of easy jog or bike + dynamic moves (leg swings, glute bridges, walking lunges).  
+- **Main set**: Follow the prescribed power/hip‑extension circuit (e.g., kettlebell swings, single‑leg deadlifts, banded hip thrusts) at the load and rep scheme listed in the plan; keep each set 2‑3 min rest to stay in the strength‑quality zone (RPE 6‑7).  
+- **Cool‑down**: 5 min light mobility work (foam‑roll hips/quads, static stretch).
 
-**Readiness rationale** – Your sleep was a bit short (6.8 h) and the readiness score is “Moderate,” but HRV is balanced, resting HR is low (61 bpm), and ACWR is optimal (0.8). The primary signal is sleep‑quality, not systemic fatigue, so a full‑intensity strength day is still acceptable; just watch subjective energy.
-
-**In‑session guardrails** – • If heart rate stays > 140 bpm during the warm‑up or you feel excessive
+**Readiness rationale**  
+- HRV is “BALANCED” and 100 % of its 7‑day norm, indicating good autonomic recovery.  
+- Resting HR is low (61 bpm), a sign of favorable cardiovascular state.  
+- Sleep score is only “Moderate” (78 pts, 6.8 h), the primary limiter – stay attentive to any lingering sleep‑driven sluggishness.  
+- Load metrics (acute 527 vs chronic 598, ACWR 0.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
