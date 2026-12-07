@@ -570,7 +570,7 @@
         ]
       },
       "lap_count": 13,
-      "ai_analysis": "The three 10‑minute threshold reps were run at 5:31‑5:32 /km, which sits squarely in the prescribed sub‑threshold range (≈5:20‑5:35 /km) and HR stayed between 160‑167 bpm, also within the target 158‑168 bpm zone. Pace efficiency drifted –3.9 % across the reps while HR rose 7 bpm, indicating a modest progressive stimulus without a noticeable slowdown. Stamina fell from 99 % to 62 % over the set, reflecting the expected fatigue of three 10‑minute efforts. Morning readiness was moderate (score 72) and the post‑run drop to 41 aligns with the high acute load (≈199)",
+      "ai_analysis": "The three 10‑minute threshold reps were held at 5:31–5:32 /km, comfortably inside the sub‑threshold target range (5:20–5:35 /km) and the time‑weighted HR of 164 bpm stayed within the 158‑168 bpm zone. Pace efficiency drift was –3.9 % (the reps got marginally faster) while HR rose 7 bpm across the set, a typical cardiovascular progression for a threshold effort. Stamina dropped to 62 % and the load reached ≈199 pts (acute load 668), yet your morning readiness of 72 (Moderate) indicates you started the session with adequate recovery.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]

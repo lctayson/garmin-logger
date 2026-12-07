@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -3.9% · HR +7bpm
   - MS: 5.43k @ 5:31 164bpm 1.01m 179spm 247ms 8.3cm 313w
   - Readiness 72 → 41 (High Recovery Needs) · Recovery 1d 14h 24m
-  - 🧠 The three 10‑minute threshold reps were run at 5:31‑5:32 /km, which sits squarely in the prescribed sub‑threshold range (≈5:20‑5:35 /km) and HR stayed between 160‑167 bpm, also within the target 158‑168 bpm zone. Pace efficiency drifted –3.9 % across the reps while HR rose 7 bpm, indicating a modest progressive stimulus without a noticeable slowdown. Stamina fell from 99 % to 62 % over the set, reflecting the expected fatigue of three 10‑minute efforts. Morning readiness was moderate (score 72) and the post‑run drop to 41 aligns with the high acute load (≈199)
+  - 🧠 The three 10‑minute threshold reps were held at 5:31–5:32 /km, comfortably inside the sub‑threshold target range (5:20–5:35 /km) and the time‑weighted HR of 164 bpm stayed within the 158‑168 bpm zone. Pace efficiency drift was –3.9 % (the reps got marginally faster) while HR rose 7 bpm across the set, a typical cardiovascular progression for a threshold effort. Stamina dropped to 62 % and the load reached ≈199 pts (acute load 668), yet your morning readiness of 72 (Moderate) indicates you started the session with adequate recovery.
 
 ## Next Session
 - **Planned:** Wed, Dec 9 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
