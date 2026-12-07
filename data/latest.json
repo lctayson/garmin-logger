@@ -79,7 +79,7 @@
       "rem": 0.85,
       "awake": 0.1
     },
-    "total_steps": 7,
+    "total_steps": 18,
     "naps": [
       {
         "start": "2026-12-07T07:02:17",
