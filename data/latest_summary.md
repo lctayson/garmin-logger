@@ -19,17 +19,16 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **Strength A (power/hip‑extension)** session; keep the load moderate (≈70 % of 1RM) rather than max‑effort.
+**Decision** – Proceed with today’s scheduled **Monday Strength A (power/hip‑extension)** session, but keep the load moderate; if you feel unusually sluggish after the warm‑up, trim a set or reduce the weight.
 
-**Workout execution** – 1️⃣ **Warm‑up**: 5 min easy jog or bike + dynamic hip‑mobility (leg swings, world’s greatest stretch) + 2 × 10 body‑weight glute bridges.  
-2️⃣ **Main set** (typical Strength A):  
-  • Hip thrusts – 3 × 8‑10 reps, 2 min rest  
-  • Single‑leg RDL – 3 × 8 each leg, 2 min rest  
-  • Bulgarian split‑squat – 3 × 8 each leg, 2 min rest  
-  • Core plank series – 3 × 30 s, 45 s rest.  
-3️⃣ **Cool‑down**: 5 min light bike or walk + foam‑roll hips/quads.
+**Execution** – 1️⃣ Dynamic warm‑up (10 min: leg swings, glute bridges, light kettlebell swings) to raise core temp in the 28‑33 °C morning.  
+2️⃣ Main‑set: prescribed hip‑extension power work (e.g., hip‑thrusts, glute bridges, single‑leg Romanian dead‑lifts). Stick to the rep/weight scheme from the plan; aim for 2–3 × 8–10 reps at a challenging but controllable RPE ≈ 6–7.  
+3️⃣ Rest intervals: 90–120 s between sets to keep HR manageable.  
+4️⃣ Cool‑down: 5 min of easy mobility (foam‑roll hips/quads, static stretch) and light walking to bring HR back down.
 
-**Readiness rationale** – Sleep = 6.8 h (moderate) and sleep‑score 78, HRV ≈ baseline (balanced) and resting HR 61 bpm (good).
+**Readiness rationale** – Your sleep was a bit short (6.8 h) and the readiness score is “Moderate,” but HRV is balanced, resting HR is low (61 bpm), and ACWR is optimal (0.8). The primary signal is sleep‑quality, not systemic fatigue, so a full‑intensity strength day is still acceptable; just watch subjective energy.
+
+**In‑session guardrails** – • If heart rate stays > 140 bpm during the warm‑up or you feel excessive
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
