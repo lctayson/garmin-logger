@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -3.9% · HR +7bpm
   - MS: 5.43k @ 5:31 164bpm 1.01m 179spm 247ms 8.3cm 313w
   - Readiness 72 → 41 (High Recovery Needs) · Recovery 1d 14h 24m
-  - 🧠 Your three 10‑minute reps averaged 5:31 /km (5:32–5:31) with HR climbing from 160 bpm to 167 bpm, staying just below LTHR (171 bpm) and squarely inside the prescribed sub‑threshold window (5:20–5:35 /km). The –3.9 % pace drift shows a slight improvement across reps, confirming a consistent threshold stimulus rather than a loss of quality. Stamina fell from 99 % to 62 % over the 30‑minute block, which is expected for this effort, and the moderate morning readiness (score 72) appears sufficient for the session. No execution gaps are evident; the workout delivered the intended sub‑threshold load.
+  - 🧠 The three 10‑minute reps hit 5:32–5:31 /km (average 5:31), right inside the prescribed sub‑threshold window (5:20–5:35 /km) and the HR rose from 160 to 167 bpm, staying within the target 158–168 bpm range. The –3.9 % pace‑efficiency drift together with a 7‑bpm HR increase and stamina falling from 99 % to 62 % indicate the work became progressively harder, which aligns with the intended lactate‑threshold stimulus (aerobic 4.1, anaerobic 0.5). Morning readiness was moderate (72) but the post‑run drop to 41 reflects the high acute load (≈199) and body‑battery dip (‑11), a normal response for a hard Tuesday threshold day. No red‑flag deviations were seen, but keep an eye on the upward HR trend to ensure the Thursday VO2‑max session still provides a true high‑intensity stimulus.
 
 ## Next Session
 - **Planned:** Wed, Dec 9 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
