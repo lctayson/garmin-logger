@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -3.9% · HR +7bpm
   - MS: 5.43k @ 5:31 164bpm 1.01m 179spm 247ms 8.3cm 313w
   - Readiness 72 → 41 (High Recovery Needs) · Recovery 1d 14h 24m
-  - 🧠 The three 10‑minute reps averaged 5:31 /km (range 5:31‑5:32) with HR climbing from 160 to 167 bpm, landing squarely in the sub‑threshold zone (5:20‑5:35 /km, 158‑168 bpm) prescribed for Tuesday SUT work. A –3.9 % pace‑efficiency drift and a modest 7 bpm HR rise across reps show the effort stayed steady and slightly improved, while stamina fell from 99 % to 62 %—a typical fatigue pattern for a 30‑minute threshold block. The session delivered a strong lactate‑threshold stimulus (aerobic 4.1, “highly improving”), but the anaerobic contribution remained minimal, which
+  - 🧠 The three 10‑minute threshold reps were run at 5:31 /km (range 5:31–5:32), squarely inside the sub‑threshold window (5:20–5:35 /km) and the HR stayed between 160 and 167 bpm, also within the 158–168 bpm target zone. A –3.9 % pace drift and a stamina dip from 99 % to 62 % are expected for a 30‑minute block at this intensity and show no loss of quality. Morning readiness was moderate (72) and the post‑run drop to 41 is typical after a threshold effort, so there’s no indication of under‑recovery or execution issues. Overall the session met its sub‑threshold goal without any concerning deviations.
 
 ## Next Session
 - **Planned:** Wed, Dec 9 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
