@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 2.3 · anaerobic 0
   - MS: 6.02k @ 8:04 143bpm 0.75m 166spm 285ms 7.7cm 223w
   - Readiness 44 → 43 (Listen To Your Body) · Recovery 20h 7m
-  - 🧠 The six‑rep main set stayed at an easy‑aerobic pace (average 8:04 min/km, range 7:46–8:27), matching the prescribed easy‑run intensity for Wednesday and producing only aerobic‑base training effect (aerobic 2.3, anaerobic 0). Heart‑rate drift from 128 bpm in the first rep to 150 bpm by the last rep shows a modest rise but remained well below your LTHR 171 bpm, confirming the session stayed comfortably in zone 6. Your stamina metric fell from 98 % to 90 % over the 6‑km effort, which is typical for an easy run of this length and does not indicate undue fatigue. Given the low readiness score (44 / Low) the workout was still appropriately easy and did not add unexpected stress.
+  - 🧠 The six‑rep main set averaged 8:04 /km (range 8:27 → 7:46 /km) with rep‑by‑rep HR climbing from 128 bpm to 150 bpm, keeping the entire effort well below LTHR (171 bpm) and within the recovery/easy aerobic zones prescribed for a bridge‑phase easy run. The training‑effect output (Aerobic 2.3, “MAINTAINING_AEROBIC_BASE”, no anaerobic credit) confirms the session delivered only a modest aerobic stimulus, matching the intent of a low‑load recovery day. Although the load score was modest (43.9), your morning readiness was low (44, “Low”), so the run was appropriate but you may still need extra recovery before the next quality session.
 
 ## Next Session
 - **Planned:** Thu, Dec 10 — 9k as 3x2K at 5:24-5:27 (floor 5:22, rep 1 no faster than 5:27), 2:30 walk-jog. Finish the rep whose average HR reaches 169, then stop. Marginal markers: 5:35-5:40. Poor markers: easy 6K plus strides. Cool-down 5-8 min OR
