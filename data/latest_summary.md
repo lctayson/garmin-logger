@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -3.9% · HR +7bpm
   - MS: 5.43k @ 5:31 164bpm 1.01m 179spm 247ms 8.3cm 313w
   - Readiness 72 → 41 (High Recovery Needs) · Recovery 1d 14h 24m
-  - 🧠 The three 10‑minute sub‑threshold reps were spot‑on: all three paces (5:32 → 5:31 → 5:31 min/km) sit inside the prescribed 5:20‑5:35 km range and the HR rose from 160 → 164 → 167 bpm, staying within the 158‑168 bpm window for sub‑threshold work. The –3.9 % pace‑efficiency drift and modest 7 bpm HR increase reflect the expected gradual warm‑up and the early‑morning heat impact rather than a loss of form. Aerobic training effect was high (4.1) while anaerobic contribution was negligible, which aligns with the Tuesday SUT focus and shows no missing VO2‑max stimulus. With a morning readiness score of 72 (“moderate, recovered”), the session appears well‑executed and appropriate for the current bridge phase.
+  - 🧠 The three 10‑minute threshold reps hit 5:31–5:32 /km (average 5:31) with heart rates climbing from 160 bpm to 167 bpm, staying squarely inside the prescribed sub‑threshold window of 5:20–5:35 /km and 158–168 bpm, so the session was executed as intended. The –3.9 % pace‑efficiency drift reflects a slight improvement in later reps rather than a slowdown, while the 7 bpm HR rise is the normal cardiovascular build‑up for a 30‑minute threshold block. Stamina fell from 99 % to 62 % and the post‑run readiness dropped to 41, which is expected after a 199‑load threshold workout but signals you’ll need a solid recovery day before the next hard session. Overall compliance was good; just ensure the HR does not push past the upper sub‑threshold range on future Tuesdays.
 
 ## Next Session
 - **Planned:** Wed, Dec 9 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
