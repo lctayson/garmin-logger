@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -3.9% · HR +7bpm
   - MS: 5.43k @ 5:31 164bpm 1.01m 179spm 247ms 8.3cm 313w
   - Readiness 72 → 41 (High Recovery Needs) · Recovery 1d 14h 24m
-  - 🧠 The three 10‑minute threshold reps were spot‑on for the bridge phase: each rep averaged 5:31 /km (within the 5:20‑5:35 /km sub‑threshold window) and HR rose from 160 bpm to 167 bpm, matching the expected ~158‑168 bpm range and showing a modest 7 bpm upward drift. Pace drift was negligible (‑3.9 % across reps) and stamina fell from 99 % to 62 %, a typical depletion for a 30‑minute threshold block, while the aerobic training effect (4.1) was high and anaerobic impact remained minimal as prescribed. Morning readiness was 72 (moderate), and the post‑run drop to 41 simply reflects the acute load of 198.6 AU; there’s no indication of under‑performance or excess fatigue beyond what this session should demand.
+  - 🧠 Your three 10‑minute reps averaged 5:31 /km (5:32–5:31) with HR climbing from 160 bpm to 167 bpm, staying just below LTHR (171 bpm) and squarely inside the prescribed sub‑threshold window (5:20–5:35 /km). The –3.9 % pace drift shows a slight improvement across reps, confirming a consistent threshold stimulus rather than a loss of quality. Stamina fell from 99 % to 62 % over the 30‑minute block, which is expected for this effort, and the moderate morning readiness (score 72) appears sufficient for the session. No execution gaps are evident; the workout delivered the intended sub‑threshold load.
 
 ## Next Session
 - **Planned:** Wed, Dec 9 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
