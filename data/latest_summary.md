@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -3.9% · HR +7bpm
   - MS: 5.43k @ 5:31 164bpm 1.01m 179spm 247ms 8.3cm 313w
   - Readiness 72 → 41 (High Recovery Needs) · Recovery 1d 14h 24m
-  - 🧠 The three 10‑minute sub‑threshold reps hit the prescribed 5:20‑5:35 /km window (5:32, 5:31, 5:31) and stayed within the target HR band (160 → 167 bpm, 158‑168 bpm), so the interval intensity was on point. The –3.9 % pace‑efficiency drift and a modest HR rise suggest a small fatigue build‑up across the set, reflected by stamina dropping from 99 % to 62 % but without any loss of pace control. With a morning readiness of 72 (moderate) and a post‑run drop to 41 driven by the acute load (acute load = 668), the session’s cost was as expected for a Tuesday SUT and did not raise any red flags.
+  - 🧠 The three 10‑minute threshold reps were spot‑on for the bridge phase: each rep averaged 5:31 /km (within the 5:20‑5:35 /km sub‑threshold window) and HR rose from 160 bpm to 167 bpm, matching the expected ~158‑168 bpm range and showing a modest 7 bpm upward drift. Pace drift was negligible (‑3.9 % across reps) and stamina fell from 99 % to 62 %, a typical depletion for a 30‑minute threshold block, while the aerobic training effect (4.1) was high and anaerobic impact remained minimal as prescribed. Morning readiness was 72 (moderate), and the post‑run drop to 41 simply reflects the acute load of 198.6 AU; there’s no indication of under‑performance or excess fatigue beyond what this session should demand.
 
 ## Next Session
 - **Planned:** Wed, Dec 9 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
