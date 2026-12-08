@@ -570,7 +570,7 @@
         ]
       },
       "lap_count": 13,
-      "ai_analysis": "The three 10‑minute threshold reps hit the prescribed sub‑threshold range (5:31–5:32 /km) and stayed within the HR window (160–167 bpm, avg 164 bpm), so the intensity was on target. A –3.9 % pace drift and a 7‑bpm HR rise across reps show the expected progressive load, while stamina fell to 62 % by the end, reflecting the taxing nature of a 30‑minute threshold block. Morning readiness was moderate (score 72) and the post‑run drop to 41 aligns with the high aerobic training effect (TE 4.1) and minimal anaerobic contribution. No red flags appear; the session delivered the intended sub‑threshold stimulus.",
+      "ai_analysis": "The three 10‑minute threshold reps averaged 5:31 /km (range 5:31‑5:32), comfortably inside the prescribed 5:20‑5:35 /km window, and heart‑rate rose from 160 to 167 bpm, staying within the 158‑168 bpm target zone. A –3.9 % pace drift alongside a +7 bpm HR drift indicates a slight efficiency gain rather than a loss of intensity. Stamina fell to 62 % by the end of the 30‑minute work block, which is typical for this load and matches the high aerobic (4.1) but low anaerobic (0.5) training‑effect profile. Morning readiness was 72 (moderate)",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
