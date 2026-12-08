@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -3.9% · HR +7bpm
   - MS: 5.43k @ 5:31 164bpm 1.01m 179spm 247ms 8.3cm 313w
   - Readiness 72 → 41 (High Recovery Needs) · Recovery 1d 14h 24m
-  - 🧠 The three 10‑minute threshold reps averaged 5:31 /km (range 5:31‑5:32), comfortably inside the prescribed 5:20‑5:35 /km window, and heart‑rate rose from 160 to 167 bpm, staying within the 158‑168 bpm target zone. A –3.9 % pace drift alongside a +7 bpm HR drift indicates a slight efficiency gain rather than a loss of intensity. Stamina fell to 62 % by the end of the 30‑minute work block, which is typical for this load and matches the high aerobic (4.1) but low anaerobic (0.5) training‑effect profile. Morning readiness was 72 (moderate)
+  - 🧠 The three 10‑minute threshold reps held a steady 5:31 /km (range 5:31‑5:32) with HR climbing from 160 bpm to 167 bpm, staying within the prescribed sub‑threshold/threshold zone (5:20‑5:35 /km, 158‑168 bpm). A –3.9 % pace drift indicates a modest speed gain across the reps, while the 7‑bpm HR rise and –4.5 % power drift show the effort was progressively harder but still controlled. Stamina fell from 99 % to 62 % and the body‑battery impact was –11, reflecting the expected fatigue from a solid 30‑minute threshold block given today’s moderate readiness (score 72, resting HR 58). No execution issue is evident; the session delivered the intended threshold stimulus without missing the target intensity.
 
 ## Next Session
 - **Planned:** Wed, Dec 9 — 6k EZ @ 6:50–7:20 ≤150bpm w/ strides
