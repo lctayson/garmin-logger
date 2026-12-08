@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 2.3 · anaerobic 0
   - MS: 6.02k @ 8:04 143bpm 0.75m 166spm 285ms 7.7cm 223w
   - Readiness 44 → 43 (Listen To Your Body) · Recovery 20h 7m
-  - 🧠 The six‑rep main set ran essentially as a continuous easy run, with paces ranging from 7:46 to 8:27 min/km (≈5 % spread) and a time‑weighted HR that climbed from 128 bpm early to 150 bpm by the last rep, staying well below your LTHR of 171 bpm. This matches the prescribed easy‑aerobic zone (≈6:40–7:15 min/km, ~145–155 bpm) and produced the expected low‑intensity training effect (Aerobic 2.3, no anaerobic benefit). Given the low readiness score (44 / Low) and modest acute load (≈614 acwr), the session’s volume and intensity were appropriate for a recovery day in the bridge phase. No drift or overload signals warrant concern.
+  - 🧠 The 6 km main set averaged 8:04 /km (range 7:46–8:27) with rep‑average HRs from 128 bpm to 150 bpm, staying well below the sub‑threshold HR zone (LTHR 171) and therefore matching an easy aerobic effort rather than the prescribed Tuesday sub‑threshold interval work. The training‑effect (
 
 ## Next Session
 - **Planned:** Thu, Dec 10 — 9k as 3x2K at 5:24-5:27 (floor 5:22, rep 1 no faster than 5:27), 2:30 walk-jog. Finish the rep whose average HR reaches 169, then stop. Marginal markers: 5:35-5:40. Poor markers: easy 6K plus strides. Cool-down 5-8 min OR

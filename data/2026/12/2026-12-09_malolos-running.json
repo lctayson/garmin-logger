@@ -387,7 +387,7 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The six‑rep main set ran essentially as a continuous easy run, with paces ranging from 7:46 to 8:27 min/km (≈5 % spread) and a time‑weighted HR that climbed from 128 bpm early to 150 bpm by the last rep, staying well below your LTHR of 171 bpm. This matches the prescribed easy‑aerobic zone (≈6:40–7:15 min/km, ~145–155 bpm) and produced the expected low‑intensity training effect (Aerobic 2.3, no anaerobic benefit). Given the low readiness score (44 / Low) and modest acute load (≈614 acwr), the session’s volume and intensity were appropriate for a recovery day in the bridge phase. No drift or overload signals warrant concern.",
+      "ai_analysis": "The 6 km main set averaged 8:04 /km (range 7:46–8:27) with rep‑average HRs from 128 bpm to 150 bpm, staying well below the sub‑threshold HR zone (LTHR 171) and therefore matching an easy aerobic effort rather than the prescribed Tuesday sub‑threshold interval work. The training‑effect (",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
