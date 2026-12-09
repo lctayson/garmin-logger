@@ -387,8 +387,8 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The six‑rep main set held a steady average pace of 8:04 /km (range 7:46–8:27) with a time‑weighted HR of 143 bpm, keeping you firmly in the recovery/easy aerobic zone and delivering no anaerobic training effect (ANAEROBIC = 0). Your heart‑rate rose modestly across the reps (128 → 150 bpm), which aligns with the gradual warm‑up and the early‑morning heat you train in and does not indicate excessive strain. With a low readiness score (44) but ample recovery hours (≈19 h) and a modest acute load increase (558 → 614), the session was appropriate for an easy‑day load. No compliance issues or risk‑factor alerts appear from the data.",
-      "ai_analysis_provider": "groq:openai/gpt-oss-120b"
+      "ai_analysis": "Given your morning readiness of 44, this was an appropriately disciplined recovery run. You kept the internal effort firmly in check, averaging 143 bpm across the 48 minutes with rep heart rates climbing gradually from 128 to 150 bpm and staying safely below your aerobic ceiling. The negative performance condition (-4 to -6) reflects the accumulated fatigue you started with, but holding paces between 7:46 and 8:27/km kept total load to a modest 43.9 and absorbed zero unnecessary cost.",
+      "ai_analysis_provider": "gemini:gemini-3.8-flash"
     }
   ]
 }
