@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 2.3 · anaerobic 0
   - MS: 6.02k @ 8:04 143bpm 0.75m 166spm 285ms 7.7cm 223w
   - Readiness 44 → 43 (Listen To Your Body) · Recovery 20h 7m
-  - 🧠 The six‑rep main set stayed firmly in a recovery‑pace band (7 : 46 – 8 : 27 /km, avg 8 : 04) with HR ranging from 128 to 150 bpm, well below your LTHR and the sub‑threshold zone, so the session delivered only an aerobic‑base stimulus as reflected by the “AEROBIC_BASE” label and zero anaerobic effect. Pace drifted slightly faster toward the end (7 : 46 /km in the last rep) but stayed within a narrow 40‑second range, indicating consistent effort rather than a loss of form. With a modest training load of 44 AU and a low‑readiness score (44), the easy intensity was appropriate and did not exacerbate the current fatigue.
+  - 🧠 The six‑rep main set stayed firmly in a recovery‑zone pace (7 : 46–8 : 27 /km) with a modest upward HR trend from 128 bpm early to 150 bpm late, confirming the session was an easy aerobic effort rather than a sub‑threshold or VO₂max workout. The training‑effect output (AEROBIC_BASE = 2.3, no anaerobic benefit) matches that intensity and aligns with the bridge phase’s Tuesday easy‑run focus. With a low readiness score (44) and a modest load of 44 AU, the –3 body‑battery impact suggests the workout was appropriately scaled to today’s recovery state. No compliance concerns appear; the session delivered the intended low‑stress aerobic stimulus.
 
 ## Next Session
 - **Planned:** Thu, Dec 10 — 9k as 3x2K at 5:24-5:27 (floor 5:22, rep 1 no faster than 5:27), 2:30 walk-jog. Finish the rep whose average HR reaches 169, then stop. Marginal markers: 5:35-5:40. Poor markers: easy 6K plus strides. Cool-down 5-8 min OR
