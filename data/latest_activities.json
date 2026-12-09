@@ -387,8 +387,8 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "Given your morning readiness of 44, this was an appropriately disciplined recovery run. You kept the internal effort firmly in check, averaging 143 bpm across the 48 minutes with rep heart rates climbing gradually from 128 to 150 bpm and staying safely below your aerobic ceiling. The negative performance condition (-4 to -6) reflects the accumulated fatigue you started with, but holding paces between 7:46 and 8:27/km kept total load to a modest 43.9 and absorbed zero unnecessary cost.",
-      "ai_analysis_provider": "gemini:gemini-3.8-flash"
+      "ai_analysis": "The six‑rep main set stayed firmly in a recovery‑pace band (7 : 46 – 8 : 27 /km, avg 8 : 04) with HR ranging from 128 to 150 bpm, well below your LTHR and the sub‑threshold zone, so the session delivered only an aerobic‑base stimulus as reflected by the “AEROBIC_BASE” label and zero anaerobic effect. Pace drifted slightly faster toward the end (7 : 46 /km in the last rep) but stayed within a narrow 40‑second range, indicating consistent effort rather than a loss of form. With a modest training load of 44 AU and a low‑readiness score (44), the easy intensity was appropriate and did not exacerbate the current fatigue.",
+      "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
 }

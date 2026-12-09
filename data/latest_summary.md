@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 2.3 · anaerobic 0
   - MS: 6.02k @ 8:04 143bpm 0.75m 166spm 285ms 7.7cm 223w
   - Readiness 44 → 43 (Listen To Your Body) · Recovery 20h 7m
-  - 🧠 Given your morning readiness of 44, this was an appropriately disciplined recovery run. You kept the internal effort firmly in check, averaging 143 bpm across the 48 minutes with rep heart rates climbing gradually from 128 to 150 bpm and staying safely below your aerobic ceiling. The negative performance condition (-4 to -6) reflects the accumulated fatigue you started with, but holding paces between 7:46 and 8:27/km kept total load to a modest 43.9 and absorbed zero unnecessary cost.
+  - 🧠 The six‑rep main set stayed firmly in a recovery‑pace band (7 : 46 – 8 : 27 /km, avg 8 : 04) with HR ranging from 128 to 150 bpm, well below your LTHR and the sub‑threshold zone, so the session delivered only an aerobic‑base stimulus as reflected by the “AEROBIC_BASE” label and zero anaerobic effect. Pace drifted slightly faster toward the end (7 : 46 /km in the last rep) but stayed within a narrow 40‑second range, indicating consistent effort rather than a loss of form. With a modest training load of 44 AU and a low‑readiness score (44), the easy intensity was appropriate and did not exacerbate the current fatigue.
 
 ## Next Session
 - **Planned:** Thu, Dec 10 — 9k as 3x2K at 5:24-5:27 (floor 5:22, rep 1 no faster than 5:27), 2:30 walk-jog. Finish the rep whose average HR reaches 169, then stop. Marginal markers: 5:35-5:40. Poor markers: easy 6K plus strides. Cool-down 5-8 min OR
