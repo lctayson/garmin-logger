@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 2.3 · anaerobic 0
   - MS: 6.02k @ 8:04 143bpm 0.75m 166spm 285ms 7.7cm 223w
   - Readiness 44 → 43 (Listen To Your Body) · Recovery 20h 7m
-  - 🧠 The main set comprised six continuous 8‑minute reps at an average pace of 8:04 min/km (range 7:46–8:27) with a progressive HR rise to 150 bpm, which sits comfortably in the easy aerobic zone rather than the sub‑threshold or VO2‑max range prescribed for Tuesdays/Thursdays. Training‑effect data (aerobic 2.3, anaerobic 0.0) and a modest load of 44 AU confirm the session functioned as a low‑intensity base day, matching the athlete’s low readiness score (44) and the expected stamina dip from 98 % to 90 %. No red flags appear, but ensure upcoming quality days deliver the higher HR/pace targets to keep anaerobic development on track.
+  - 🧠 The six‑rep main set stayed solidly in the easy aerobic zone (rep HR 128‑150 bpm, pace 7:46‑8:27 / km) and produced the expected modest aerobic‑base training effect (AEROBIC 2.3, no anaerobic load). Your stamina dropped from 98 % to 90 % and the load was only 44 AU, which aligns with the low‑readiness score (44) and suggests the session was appropriately conservative. The gradual HR rise across reps (≈+22 bpm) and the ~5 % pace spread are typical for a steady easy run in this heat, so no execution issue is evident. Continue to honor the low‑readiness flag by keeping today’s effort comfortably below sub‑threshold pace and monitoring HR drift on future easy days.
 
 ## Next Session
 - **Planned:** Thu, Dec 10 — 9k as 3x2K at 5:24-5:27 (floor 5:22, rep 1 no faster than 5:27), 2:30 walk/jog/walk (45/1:15/30). Finish the rep whose average HR reaches 169, then stop. Marginal markers: 5:35-5:40. Poor markers: easy 6K plus strides. Cool-down 5-8 min OR

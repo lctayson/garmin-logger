@@ -387,7 +387,7 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The main set comprised six continuous 8‑minute reps at an average pace of 8:04 min/km (range 7:46–8:27) with a progressive HR rise to 150 bpm, which sits comfortably in the easy aerobic zone rather than the sub‑threshold or VO2‑max range prescribed for Tuesdays/Thursdays. Training‑effect data (aerobic 2.3, anaerobic 0.0) and a modest load of 44 AU confirm the session functioned as a low‑intensity base day, matching the athlete’s low readiness score (44) and the expected stamina dip from 98 % to 90 %. No red flags appear, but ensure upcoming quality days deliver the higher HR/pace targets to keep anaerobic development on track.",
+      "ai_analysis": "The six‑rep main set stayed solidly in the easy aerobic zone (rep HR 128‑150 bpm, pace 7:46‑8:27 / km) and produced the expected modest aerobic‑base training effect (AEROBIC 2.3, no anaerobic load). Your stamina dropped from 98 % to 90 % and the load was only 44 AU, which aligns with the low‑readiness score (44) and suggests the session was appropriately conservative. The gradual HR rise across reps (≈+22 bpm) and the ~5 % pace spread are typical for a steady easy run in this heat, so no execution issue is evident. Continue to honor the low‑readiness flag by keeping today’s effort comfortably below sub‑threshold pace and monitoring HR drift on future easy days.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
