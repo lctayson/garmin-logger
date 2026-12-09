@@ -6,6 +6,9 @@
     "hrv_last_night_avg_ms": 46.0,
     "hrv_7_day_avg_ms": 45.0,
     "hrv_status": "UNBALANCED",
+    "sleep_hours": 7.33,
+    "sleep_hours_including_previous_day_nap": 7.33,
+    "sleep_score": 76,
     "training_status": "Maintaining 2",
     "acute_load": 508,
     "chronic_load": 590,
@@ -53,8 +56,7 @@
       "nap_adjustment": "No Change",
       "next_need_hours": 7.33
     },
-    "previous_day_nap": null,
-    "sleep_hours_including_previous_day_nap": null
+    "previous_day_nap": null
   },
   "health_stats": {
     "resting_heart_rate": 60,
@@ -69,8 +71,15 @@
         "markerValue": 0.15551758
       }
     },
-    "sleep_stages_hours": {},
-    "total_steps": 34
+    "sleep_score": 76,
+    "total_sleep_hours": 7.33,
+    "sleep_stages_hours": {
+      "deep": 0.98,
+      "light": 5.77,
+      "rem": 0.58,
+      "awake": 0.23
+    },
+    "total_steps": 102
   },
   "training_status": {
     "status": "Maintaining 2",
@@ -410,7 +419,7 @@
       "window_start": "2026-12-09",
       "window_end": "2026-12-09",
       "window_days": 1,
-      "resting_heart_rate": 62,
+      "resting_heart_rate": 63,
       "hrv_last_night_avg_ms": 37.0,
       "hrv_seven_day_avg_ms": 46.0,
       "total_sleep_hours": 5.98,
@@ -442,6 +451,8 @@
       "resting_heart_rate": 60,
       "hrv_last_night_avg_ms": 46.0,
       "hrv_seven_day_avg_ms": 45.0,
+      "total_sleep_hours": 7.33,
+      "sleep_score": 76,
       "vo2_max": 45.0,
       "training_status": "Maintaining 2",
       "acute_load": 508,
@@ -848,6 +859,8 @@
       "resting_heart_rate": 60,
       "hrv_last_night_avg_ms": 46.0,
       "hrv_seven_day_avg_ms": 45.0,
+      "total_sleep_hours": 7.33,
+      "sleep_score": 76,
       "vo2_max": 45.0,
       "training_status": "Maintaining 2",
       "acute_load": 508,
@@ -912,15 +925,17 @@
     },
     {
       "date": "2026-12-09",
-      "charged": 33,
-      "drained": 8,
+      "charged": 39,
+      "drained": 36,
       "high": 41,
-      "low": 8
+      "low": 5
     },
     {
       "date": "2026-12-10",
-      "high": 55,
-      "low": 55
+      "charged": 45,
+      "drained": 3,
+      "high": 56,
+      "low": 11
     }
   ],
   "activities": []

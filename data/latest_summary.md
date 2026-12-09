@@ -4,8 +4,9 @@
 > Listen To Your Body
 
 - **VO₂max:** 45.2 ml/kg/min (Garmin precise)
-- ⚠️ **RHR:** 60 bpm (7d avg: 59.1 bpm, trending up)
+- ⚠️ **RHR:** 60 bpm (7d avg: 59.3 bpm, trending up)
 - ⚠️ **HRV:** 46ms (7d avg: 45ms) · below 47–58ms
+- **Sleep:** 7h20 / 7h00 need (0h20 over) · score 76 · 7d avg 6h43 · 5/7 nights below need
 - **Recovery remaining:** 0h00
 - ⚠️ **Limiter:** Stress History (38%)
 - **Also soft:** Hrv, Sleep Score, Sleep History
@@ -20,10 +21,7 @@ HM/10k bridge
 
 ### 🧠 AI Coaching Guidance
 
-* **Decision:** Proceed with Quality 2 as planned, but anchor execution strictly to perceived effort and HR response rather than rigid target paces.
-* **Workout execution:** Specific dated intervals are not detailed in the context, but Thursday calls for Quality 2 (bridge phase: VO2/shorter intervals, ~4:50–5:15/km, HR rising toward 170–178 bpm late). Include a 10–15 min easy warm-up (6:40–7:15/km), full jog recoveries between reps, and a 10 min cool-down.
-* **Readiness rationale:** ACWR is safe at 0.86 (load 508 vs 590) and recovery time is clear (0 hrs), but readiness is capped at 55 by poor stress history (38%), mediocre sleep (64% last night, 68% trend), and unbalanced HRV (46 ms vs 45 ms 7-day avg). The fatigue is autonomic/lifestyle-driven rather than muscular overload.
-* **In-session guardrails:** Account for the early-morning heat (28–33°C); if HR spikes past 170 bpm early in the warm-up or during initial reps with heavy legs, pivot immediately from VO2 work to an easy aerobic run (6:40–7:15/km, HR ≤155 bpm).
+**Decision** – Readiness is moderate (score 55) with
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -46,8 +44,8 @@ _Most recent activity (2026-12-09):_
 - **Aerobic High:** 1032.6 (target 922–1466 — in range)
 - ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
-- ⚠️ **Sleep (7d avg):** 6h36, 5/7 nights below need, trending flat
-- ⚠️ **RHR (7d avg):** 59.1, trending up
+- ⚠️ **Sleep (7d avg):** 6h43, 5/7 nights below need, trending flat
+- ⚠️ **RHR (7d avg):** 59.3, trending up
 - ⚠️ **HRV:** trending down
 
 ## This Week (Dec 4–10)

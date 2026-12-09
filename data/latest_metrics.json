@@ -10,6 +10,9 @@
     "hrv_last_night_avg_ms": 46.0,
     "hrv_7_day_avg_ms": 45.0,
     "hrv_status": "UNBALANCED",
+    "sleep_hours": 7.33,
+    "sleep_hours_including_previous_day_nap": 7.33,
+    "sleep_score": 76,
     "recovery_hours": 0.0,
     "hrv_baseline": {
       "lowUpper": 44.0,
@@ -43,14 +46,18 @@
         "feedback": "Poor"
       }
     },
-    "ai_analysis": "* **Decision:** Proceed with Quality 2 as planned, but anchor execution strictly to perceived effort and HR response rather than rigid target paces.\n* **Workout execution:** Specific dated intervals are not detailed in the context, but Thursday calls for Quality 2 (bridge phase: VO2/shorter intervals, ~4:50–5:15/km, HR rising toward 170–178 bpm late). Include a 10–15 min easy warm-up (6:40–7:15/km), full jog recoveries between reps, and a 10 min cool-down.\n* **Readiness rationale:** ACWR is safe at 0.86 (load 508 vs 590) and recovery time is clear (0 hrs), but readiness is capped at 55 by poor stress history (38%), mediocre sleep (64% last night, 68% trend), and unbalanced HRV (46 ms vs 45 ms 7-day avg). The fatigue is autonomic/lifestyle-driven rather than muscular overload.\n* **In-session guardrails:** Account for the early-morning heat (28–33°C); if HR spikes past 170 bpm early in the warm-up or during initial reps with heavy legs, pivot immediately from VO2 work to an easy aerobic run (6:40–7:15/km, HR ≤155 bpm).",
-    "ai_analysis_provider": "gemini:gemini-3.8-flash",
+    "ai_analysis": "**Decision** – Readiness is moderate (score 55) with",
+    "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "health": {
-    "steps": 34
+    "steps": 102
   },
   "sleep": {
+    "deep_h": 0.98,
+    "light_h": 5.77,
+    "rem_h": 0.58,
+    "awake_h": 0.23,
     "baseline_h": 7.0,
     "need_h": 7.0,
     "next_need_h": 7.33,
@@ -392,7 +399,7 @@
       ],
       [
         "2026-12-09",
-        62,
+        63,
         37.0,
         46.0,
         5.98,
@@ -421,8 +428,8 @@
         60,
         46.0,
         45.0,
-        null,
-        null,
+        7.33,
+        76,
         45.0,
         "Maintaining 2",
         508,
@@ -841,8 +848,8 @@
         60,
         46.0,
         45.0,
-        null,
-        null,
+        7.33,
+        76,
         45.0,
         "Maintaining 2",
         508,
@@ -916,17 +923,17 @@
       ],
       [
         "2026-12-09",
-        33,
-        8,
+        39,
+        36,
         41,
-        8
+        5
       ],
       [
         "2026-12-10",
-        null,
-        null,
-        55,
-        55
+        45,
+        3,
+        56,
+        11
       ]
     ]
   },
