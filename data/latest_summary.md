@@ -21,7 +21,11 @@ HM/10k bridge
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Readiness is moderate (score 55) with
+**Decision** – Proceed with today’s Thursday quality session, but trim the volume by one interval (or keep the last interval easy) to respect the “moderate / listen to your body” signal.
+
+**Workout (as per the bridge‑phase Thursday plan)**  
+- **Warm‑up:** 12‑15 min easy jog (≈6:45 – 7:15 /km) + 3‑4 × 100 m strides, low effort.  
+- **Main set:** 5 × 3 min at VO₂‑max pace (≈4:55 – 5:10 /km, HR climbing toward 170‑176 bpm) with 2
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
