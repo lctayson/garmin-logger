@@ -56,6 +56,24 @@
           "recovery_time_change": "NO_CHANGE_SLEEP"
         },
         {
+          "timestamp_local": "2026-12-09T16:12:26.0",
+          "context": "UPDATE_REALTIME_VARIABLES",
+          "score": 50,
+          "feedback": "LISTEN_TO_YOUR_BODY",
+          "recovery_minutes": 643,
+          "acute_load": 614,
+          "factor_overrides": {
+            "recovery_time": {
+              "percent": 83,
+              "feedback": "Good"
+            },
+            "acwr": {
+              "percent": 91,
+              "feedback": "Good"
+            }
+          }
+        },
+        {
           "timestamp_local": "2026-12-09T06:47:23.0",
           "context": "AFTER_POST_EXERCISE_RESET",
           "score": 43,
