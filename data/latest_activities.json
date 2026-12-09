@@ -387,7 +387,7 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The six‑rep main set was a continuous 48‑minute effort at an average pace of 8:04 /km (range 7:46–8:27 /km) with heart rates climbing from 128 bpm early to 150 bpm by the last rep, which places the run squarely in the recovery/very easy aerobic zone rather than the sub‑threshold range prescribed for Tuesday sessions. The modest upward drift in pace (the last two reps faster than the first) paired with the gradual HR rise suggests the runner settled into a comfortable rhythm despite the warm‑morning heat, but the lack of any anaerobic training effect (AEROBIC_BASE 2.3, ANAEROBIC 0) confirms the session delivered essentially no VO2‑max stimulus. Given the low morning readiness score (44, “Low”) and the modest recovery‑time percentage (68 % early, 83 % later), the easy intensity was appropriate and does not raise any immediate risk concerns.",
+      "ai_analysis": "The main set comprised six continuous 8‑minute reps at an average pace of 8:04 min/km (range 7:46–8:27) with a progressive HR rise to 150 bpm, which sits comfortably in the easy aerobic zone rather than the sub‑threshold or VO2‑max range prescribed for Tuesdays/Thursdays. Training‑effect data (aerobic 2.3, anaerobic 0.0) and a modest load of 44 AU confirm the session functioned as a low‑intensity base day, matching the athlete’s low readiness score (44) and the expected stamina dip from 98 % to 90 %. No red flags appear, but ensure upcoming quality days deliver the higher HR/pace targets to keep anaerobic development on track.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
