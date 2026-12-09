@@ -46,8 +46,8 @@
         "feedback": "Poor"
       }
     },
-    "ai_analysis": "**Decision** – Proceed with today’s Thursday quality session, but trim the volume by one interval (or keep the last interval easy) to respect the “moderate / listen to your body” signal.\n\n**Workout (as per the bridge‑phase Thursday plan)**  \n- **Warm‑up:** 12‑15 min easy jog (≈6:45 – 7:15 /km) + 3‑4 × 100 m strides, low effort.  \n- **Main set:** 5 × 3 min at VO₂‑max pace (≈4:55 – 5:10 /km, HR climbing toward 170‑176 bpm) with 2",
-    "ai_analysis_provider": "groq:openai/gpt-oss-120b",
+    "ai_analysis": "* **Decision:** Proceed with Quality 2 as planned, but anchor strictly to effort and heart rate rather than forcing aggressive pace splits in the morning heat.\n* **Workout execution:** Per the typical bridge-phase Thursday pattern (specific dated plan not provided), run an easy 10–15 min warm-up, execute your scheduled VO2/short interval session targeting ~4:50–5:15/km (building toward 170–178 bpm late in reps) with full recovery intervals, and finish with a 10 min easy cool-down.\n* **Readiness rationale:** ACWR (0.8, acute load 508 / chronic 590) and fully cleared recovery time (0 hrs) show you are well-absorbed aerobically, backed by a solid 7.3h of sleep (score 76). However, the readiness score of 55, \"Unbalanced\" HRV (46 ms vs 45 ms 7-day average), and poor stress history (38%) indicate residual systemic strain that warrants measured execution rather than an all-out effort.\n* **In-session guardrails:** Account for early-morning Malolos conditions (28–33°C); if HR spikes past 170 bpm early in the initial reps or warm-up feels unusually heavy (RPE > 8 at sub-threshold effort), cap the pace at steady/sub-threshold (5:20–5:35/km) or convert the remainder of the session into an easy aerobic run (6:40–7:15/km, ≤155 bpm).",
+    "ai_analysis_provider": "gemini:gemini-3.8-flash",
     "ai_analysis_version": 2
   },
   "health": {
