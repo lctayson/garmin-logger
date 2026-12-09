@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 2.3 · anaerobic 0
   - MS: 6.02k @ 8:04 143bpm 0.75m 166spm 285ms 7.7cm 223w
   - Readiness 44 → 43 (Listen To Your Body) · Recovery 20h 7m
-  - 🧠 The main‑set consisted of six ~8‑minute reps at an average pace of 8:04 /km (range 7:46–8:27 /km) with heart rate climbing from 128 bpm in the first rep to 150 bpm by the final one, staying well below sub‑threshold (≈5:20 /km) and firmly in the recovery/easy aerobic zone. Given the morning readiness score of 44 (Low) and a modest aerobic training effect 2.3 with no anaerobic contribution, the low‑intensity effort was appropriate and likely helped preserve stamina (stamina fell only from 98 % to 90 %). The gradual HR rise suggests a slight accumulation of fatigue across the run, but it did not breach the intended easy‑zone thresholds.
+  - 🧠 The six 8‑minute reps averaged 8:04 /km with HR climbing from 128 to 150 bpm, which sits squarely in the easy aerobic zone (≈6:40‑7:15 /km, ≤155 bpm) and produced only an aerobic‑base training effect (no anaerobic benefit). Because the session’s pace and HR are well below the sub‑threshold target range (≈5:20‑5:35 /km, 158‑168 bpm), it delivered the expected low‑intensity stimulus rather than the VO2/threshold work typical of Tuesday sessions. Stamina fell from 98 % to 90 % and the readiness score remained low (44), but the workout’s easy nature matches the athlete’s current recovery state and does not raise any immediate concern.
 
 ## Next Session
 - **Planned:** Thu, Dec 10 — 9k as 3x2K at 5:24-5:27 (floor 5:22, rep 1 no faster than 5:27), 2:30 walk-jog. Finish the rep whose average HR reaches 169, then stop. Marginal markers: 5:35-5:40. Poor markers: easy 6K plus strides. Cool-down 5-8 min OR

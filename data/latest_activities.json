@@ -387,7 +387,7 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The main‑set consisted of six ~8‑minute reps at an average pace of 8:04 /km (range 7:46–8:27 /km) with heart rate climbing from 128 bpm in the first rep to 150 bpm by the final one, staying well below sub‑threshold (≈5:20 /km) and firmly in the recovery/easy aerobic zone. Given the morning readiness score of 44 (Low) and a modest aerobic training effect 2.3 with no anaerobic contribution, the low‑intensity effort was appropriate and likely helped preserve stamina (stamina fell only from 98 % to 90 %). The gradual HR rise suggests a slight accumulation of fatigue across the run, but it did not breach the intended easy‑zone thresholds.",
+      "ai_analysis": "The six 8‑minute reps averaged 8:04 /km with HR climbing from 128 to 150 bpm, which sits squarely in the easy aerobic zone (≈6:40‑7:15 /km, ≤155 bpm) and produced only an aerobic‑base training effect (no anaerobic benefit). Because the session’s pace and HR are well below the sub‑threshold target range (≈5:20‑5:35 /km, 158‑168 bpm), it delivered the expected low‑intensity stimulus rather than the VO2/threshold work typical of Tuesday sessions. Stamina fell from 98 % to 90 % and the readiness score remained low (44), but the workout’s easy nature matches the athlete’s current recovery state and does not raise any immediate concern.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
