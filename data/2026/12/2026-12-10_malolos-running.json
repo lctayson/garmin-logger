@@ -390,7 +390,7 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The three 5:26 /km reps (32 min 38 s total) sat squarely in the prescribed sub‑threshold zone (5:20–5:35 /km, HR ≈ 158‑168 bpm), and the time‑weighted HR of 161 bpm confirms the intensity stayed on target. However, the 7‑bpm rise in HR across the reps (157→164 bpm) while pace stayed flat suggests a modest drift toward higher cardiovascular cost within the block, which aligns with the stamina dip from 99 % to 63 % by the end. Readiness was only “moderate” (55) this morning and the post‑run snapshot dropped to 24 with a 38‑hour recovery estimate, flagging that today’s load (193 AU) was taxing and should be followed by ample rest before the next hard Tuesday session.",
+      "ai_analysis": "The three 5:26 km reps hit the sub‑threshold pace window (5:20‑5:35 km) and stayed within the expected HR band (157‑164 bpm), so the work block met its prescribed intensity. However, the -4.3 % pace‑efficiency drift together with the rising rep HR and a stamina drop from 99 % to 63 % indicate accumulating aerobic fatigue, which aligns with the high lactate‑threshold training effect (aerobic 4.1) but the negligible anaerobic contribution (0.5). Your morning readiness was only moderate (score 55) and the session’s load of 193 AU pushed recovery time into the “poor” range, so consider a lighter effort or",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]

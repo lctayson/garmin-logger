@@ -56,6 +56,24 @@
           "recovery_time_change": "REACHED_ZERO"
         },
         {
+          "timestamp_local": "2026-12-10T08:12:26.0",
+          "context": "UPDATE_REALTIME_VARIABLES",
+          "score": 25,
+          "feedback": "LISTEN_TO_YOUR_BODY",
+          "recovery_minutes": 2258,
+          "acute_load": 754,
+          "factor_overrides": {
+            "recovery_time": {
+              "percent": 39,
+              "feedback": "Poor"
+            },
+            "acwr": {
+              "percent": 83,
+              "feedback": "Good"
+            }
+          }
+        },
+        {
           "timestamp_local": "2026-12-10T07:26:19.0",
           "context": "AFTER_POST_EXERCISE_RESET",
           "score": 24,
