@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -4.3% · HR +7bpm
   - MS: 6.00k @ 5:26 161bpm 1.01m 181spm 243ms 8.1cm 314w
   - Readiness 55 → 24 (Time To Slow Down) · Recovery 1d 14h 24m
-  - 🧠 The three 2 km reps were run exactly at the prescribed 5:26 /km (sub‑threshold) pace, with a progressive HR rise from 157 to 164 bpm and a –4.3 % pace‑efficiency drift that confirms the work stayed on target despite the heat. Stamina fell from 99 % to 63 % and the aerobic training effect is high (4.1) while the anaerobic contribution is negligible, indicating the session delivered a solid lactate‑threshold stimulus but also taxed your recovery capacity. With a moderate morning readiness score of 55 and a post‑run acute load now at 754, the drop in stamina and the rising HR suggest you’ll need a lighter day or extra sleep before the next quality workout.
+  - 🧠 The three 2‑km reps were each run at 5:26 /km (157‑164 bpm), right on target for a sub‑threshold Tuesday interval (5:20‑5:35 /km, 158‑168 bpm), so the work block met the prescribed intensity. Across the reps HR rose by 7 bpm while the efficiency drift metric shows a –4.3 % pace‑efficiency decline, indicating a modest increase in cardiovascular strain despite the steady pace. Stamina fell from 99 % to 63 % and the post‑run readiness score dropped to the low‑20s, which is typical after a hard sub‑threshold session in the early‑morning heat. Overall the workout was executed as intended; no anaerobic stimulus was expected and the data reflect a clean sub‑threshold stimulus.
 
 ## Next Session
 - **Planned:** Fri, Dec 11 — REST + Core
