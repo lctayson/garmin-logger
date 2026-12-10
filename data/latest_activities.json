@@ -390,7 +390,7 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The three 5:26 /km reps sat squarely in the sub‑threshold window (5:20‑5:35 /km, 158‑168 bpm) with a time‑weighted HR of 161 bpm, so the intensity was on target and the −4.3 % pace‑drift indicates no loss of efficiency across the block. Stamina fell from 99 % to 63 % over the 32‑minute work set, which is a normal depletion for a hard Tuesday SUT but flags a sizable acute load (754 acwr) that drove the post‑run readiness score down to 24. With the next quality session coming Thursday, prioritize recovery (sleep, easy mileage) to avoid compounding the fatigue evident in today’s low post‑exercise readiness.",
+      "ai_analysis": "The three 5:26 /km reps (32 min 38 s total) sat squarely in the prescribed sub‑threshold zone (5:20–5:35 /km, HR ≈ 158‑168 bpm), and the time‑weighted HR of 161 bpm confirms the intensity stayed on target. However, the 7‑bpm rise in HR across the reps (157→164 bpm) while pace stayed flat suggests a modest drift toward higher cardiovascular cost within the block, which aligns with the stamina dip from 99 % to 63 % by the end. Readiness was only “moderate” (55) this morning and the post‑run snapshot dropped to 24 with a 38‑hour recovery estimate, flagging that today’s load (193 AU) was taxing and should be followed by ample rest before the next hard Tuesday session.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
