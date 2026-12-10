@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -4.3% · HR +7bpm
   - MS: 6.00k @ 5:26 161bpm 1.01m 181spm 243ms 8.1cm 314w
   - Readiness 55 → 24 (Time To Slow Down) · Recovery 1d 14h 24m
-  - 🧠 The three 5:26 km reps (average HR 161 bpm) sit squarely in your prescribed sub‑threshold zone (5:20‑5:35 km, 158‑168 bpm), so the work was executed as intended. A ‑4.3 % pace‑efficiency drift and a 7 bpm HR rise across the reps line up, indicating a modest loss of efficiency as the block progressed, which is reflected in the stamina dip from 99 % to 63 %. The lactate‑threshold training effect (aerobic 4.1, anaerobic 0.5) confirms the session delivered strong sub‑threshold stimulus without appreciable VO₂‑max load, matching the bridge‑phase focus. Morning readiness was moderate (score 55), and the post‑run drop to 24 simply records the acute fatigue from this demanding sub‑threshold block.
+  - 🧠 The three 5 : 26 /km sub‑threshold reps (average HR 161 bpm) hit the prescribed sub‑threshold pace range (5 : 20–5 : 35) and stayed within the HR zone (≈158–168 bpm), so the work block was executed as planned. However, the interval drift shows a 7 bpm rise in HR across reps and a –4.3 % pace‑efficiency drift, indicating that cardiovascular stress was climbing even though the pace was flat, and stamina fell from 99 % to 63 % over the 32‑minute effort. With a moderate morning readiness score (55) but a post‑run readiness of 24, the session likely contributed a sizable acute load (754) and will need a good recovery before the next quality day.
 
 ## Next Session
 - **Planned:** Fri, Dec 11 — REST + Core
