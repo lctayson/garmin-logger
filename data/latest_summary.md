@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -4.3% · HR +7bpm
   - MS: 6.00k @ 5:26 161bpm 1.01m 181spm 243ms 8.1cm 314w
   - Readiness 55 → 24 (Time To Slow Down) · Recovery 1d 14h 24m
-  - 🧠 The three 5:26 /km reps (total 32:38 min) sat squarely in the sub‑threshold range (5:20‑5:35 /km, HR ≈ 158‑168 bpm) and the –4.3 % pace‑efficiency drift shows a modest pick‑up rather than a slowdown, while HR rose about 7 bpm across reps as expected. Stamina fell from 99 % to 63 % and the post‑run readiness dropped to 24, reflecting a solid but taxing Tuesday SUT given the moderate morning score (55). The lactate‑threshold effect was high (aerobic 4.1) but anaerobic impact remained negligible (0.5), so Thursday’s VO2‑max interval session remains crucial for adding the missing high‑intensity stimulus.
+  - 🧠 The three 5:26 /km sub‑threshold reps hit the Tuesday SUT target (5:20‑5:35 /km) and stayed in the expected HR window (157‑164 bpm, time‑weighted 161 bpm), so the work block was executed on pace. The -4.3 % pace‑efficiency drift reflects a modest improvement across reps despite a 7 bpm HR rise, while stamina fell from 99 % to 63 % and the lactate‑threshold training effect was high (aerobic 4.1, anaerobic 0.5), confirming a solid sub‑threshold stimulus. Morning readiness was only moderate (score 55) and the post‑run snapshot shows poor recovery time, so the session’s fatigue load was higher than usual and should be accounted for in the next day’s easy run.
 
 ## Next Session
 - **Planned:** Fri, Dec 11 — REST + Core
