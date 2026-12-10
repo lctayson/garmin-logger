@@ -19,7 +19,6 @@
   - Intervals: 3 work reps · pace drift -4.3% · HR +7bpm
   - MS: 6.00k @ 5:26 161bpm 1.01m 181spm 243ms 8.1cm 314w
   - Readiness 55 → 24 (Time To Slow Down) · Recovery 1d 14h 24m
-  - 🧠 The three 2‑km reps were each run at 5:26 /km (157‑164 bpm), right on target for a sub‑threshold Tuesday interval (5:20‑5:35 /km, 158‑168 bpm), so the work block met the prescribed intensity. Across the reps HR rose by 7 bpm while the efficiency drift metric shows a –4.3 % pace‑efficiency decline, indicating a modest increase in cardiovascular strain despite the steady pace. Stamina fell from 99 % to 63 % and the post‑run readiness score dropped to the low‑20s, which is typical after a hard sub‑threshold session in the early‑morning heat. Overall the workout was executed as intended; no anaerobic stimulus was expected and the data reflect a clean sub‑threshold stimulus.
 
 ## Next Session
 - **Planned:** Fri, Dec 11 — REST + Core
