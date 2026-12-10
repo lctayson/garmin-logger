@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -4.3% · HR +7bpm
   - MS: 6.00k @ 5:26 161bpm 1.01m 181spm 243ms 8.1cm 314w
   - Readiness 55 → 24 (Time To Slow Down) · Recovery 1d 14h 24m
-  - 🧠 The three 5 : 26 /km sub‑threshold reps (average HR 161 bpm) hit the prescribed sub‑threshold pace range (5 : 20–5 : 35) and stayed within the HR zone (≈158–168 bpm), so the work block was executed as planned. However, the interval drift shows a 7 bpm rise in HR across reps and a –4.3 % pace‑efficiency drift, indicating that cardiovascular stress was climbing even though the pace was flat, and stamina fell from 99 % to 63 % over the 32‑minute effort. With a moderate morning readiness score (55) but a post‑run readiness of 24, the session likely contributed a sizable acute load (754) and will need a good recovery before the next quality day.
+  - 🧠 The three 5:26 /km reps sat squarely in the prescribed sub‑threshold zone (5:20‑5:35 /km, ~158‑168 bpm), and the time‑weighted HR of 161 bpm confirms you stayed within that intensity. Your stamina fell from 99 % to 63 % and HR rose about 7 bpm across the reps, indicating a solid cumulative load but no sign of anaerobic stimulus, which is appropriate for today’s Tuesday SUT session. The –4.3 % pace‑efficiency drift suggests a modest improvement in running economy despite the rising heart rate. Morning readiness was moderate (55) and, as expected, dropped sharply after a taxing sub‑threshold effort; no additional red flags appear.
 
 ## Next Session
 - **Planned:** Fri, Dec 11 — REST + Core
