@@ -19,7 +19,7 @@
   - Intervals: 3 work reps · pace drift -4.3% · HR +7bpm
   - MS: 6.00k @ 5:26 161bpm 1.01m 181spm 243ms 8.1cm 314w
   - Readiness 55 → 24 (Time To Slow Down) · Recovery 1d 14h 24m
-  - 🧠 The three 5:26 /km sub‑threshold reps hit the Tuesday SUT target (5:20‑5:35 /km) and stayed in the expected HR window (157‑164 bpm, time‑weighted 161 bpm), so the work block was executed on pace. The -4.3 % pace‑efficiency drift reflects a modest improvement across reps despite a 7 bpm HR rise, while stamina fell from 99 % to 63 % and the lactate‑threshold training effect was high (aerobic 4.1, anaerobic 0.5), confirming a solid sub‑threshold stimulus. Morning readiness was only moderate (score 55) and the post‑run snapshot shows poor recovery time, so the session’s fatigue load was higher than usual and should be accounted for in the next day’s easy run.
+  - 🧠 The three 5:26 /km sub‑threshold reps (average HR 161 bpm) sit squarely within the prescribed 5:20‑5:35 /km / 158‑168 bpm zone, so the work block was executed as intended; the pace was unchanged across reps but HR rose about 7 bpm, yielding a –4.3 % efficiency drift and a modest +3 W power increase. Stamina fell from 99 % to 63 % and body‑battery dropped 10 points, reflecting the expected cumulative load of a 32‑minute threshold session in the early‑morning heat. The morning readiness score of 55 (moderate) fell to 24 post‑run, signalling a substantial short‑term recovery demand that aligns with the high lactate‑threshold training effect (aerobic 4.1, anaerobic 0.5).
 
 ## Next Session
 - **Planned:** Fri, Dec 11 — REST + Core
