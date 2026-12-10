@@ -19,11 +19,9 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s **Friday strength/hip‑stability session**, but trim volume/intensity (≈70 % of the usual load) to respect the low‑readiness signal.
+**Decision** – Proceed with today’s planned core/hip‑stability strength session, but keep the load light (RPE ≈ 5–6) and skip any heavy weighted or high‑volume work.  
 
-**Workout execution (per plan)**  
-- **Warm‑up:** 5‑10 min easy jog or dynamic mobility (leg swings, hip circles, inchworms).  
-- **Main set:** 3 × circuits of core/hip moves – e.g., plank 30 s, side‑plank 20 s/side, glute‑bridge 15 reps, single‑leg Romanian dead‑lift 8 reps/leg, banded monster‑walks 15 yds. Keep effort around
+**Workout execution (per the plan)** – *Warm‑up*: 5
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
