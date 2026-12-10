@@ -1,21 +1,29 @@
 # Daily Check — 2026-12-11
 
-## Readiness: -/100
+## Readiness: 36/100 (Low)
+> Take It Easy
 
+- **VO₂max:** 45.3 ml/kg/min (Garmin precise)
 - ⚠️ **RHR:** 61 bpm (7d avg: 59.6 bpm, trending up)
+- ⚠️ **HRV:** 40ms (7d avg: 44ms) · below 47–58ms
+- ⚠️ **Sleep:** 6h17 / 6h30 need (0h13 short) · score 73 · 7d avg 6h25 · 3/7 nights below need
+- **Recovery remaining:** 14h24
+- ⚠️ **Limiter:** Hrv (35%)
+- **Also soft:** Stress History, Sleep Score, Sleep History
 
 ## Today's Session
 - **Planned:** Fri, Dec 11 — REST + Core
 - **Recommendation:** Keep it easy
-- **Reason:** low 7-day sleep average (6.4h); resting heart rate is trending up; HRV is trending down; RHR-up/HRV-down recovery pattern.
+- **Reason:** low readiness (36/100); low 7-day sleep average (6.4h); resting heart rate is trending up; HRV is trending down; last-night HRV is below the balanced band; RHR-up/HRV-down recovery pattern.
 - **Action:** Avoid adding intensity or volume; shorten the session if effort is unusually high.
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s planned Friday strength session (Power/Hip‑Extension routine). Your resting HR = 61 bpm is lower than your usual baseline, indicating good recovery; nothing forces a skip.  
-- **Workout execution:** *Warm‑up* – 8‑10 min of easy jog or bike plus dynamic moves (leg swings, hip circles, walking lunges). *Main set* – 3 × 8 reps each: single‑leg Romanian deadlift, kettlebell swing, hip‑thrust, and glute‑bridge with pause; rest 60 s between sets, focus on controlled tempo (2‑0‑2). *Core/hip stability finisher* – 2 × 30 s each: side‑plank, bird‑dog, and clamshells; rest 30 s. *Cool‑down* – 5 min of light stretching (hamstrings, quads, glutes).  
-- **Readiness rationale:** The low resting HR suggests autonomic recovery is solid; absence of elevated HRV or sleep data means we can’t flag hidden fatigue, but no red‑flag trends appear. Load for the week is light (no hard runs on Thursday), so the strength work fits comfortably within your current ACWR.  
-- **In‑session guardrails:** If you feel unusually tight hips, a sudden HR spike > 180 bpm during the swings, or form breakdown, drop the load (e.g., reduce to 2 × 8 reps or shorten the finisher). Keep hydration up for
+**Decision** – Proceed with today’s **Friday strength/hip‑stability session**, but trim volume/intensity (≈70 % of the usual load) to respect the low‑readiness signal.
+
+**Workout execution (per plan)**  
+- **Warm‑up:** 5‑10 min easy jog or dynamic mobility (leg swings, hip circles, inchworms).  
+- **Main set:** 3 × circuits of core/hip moves – e.g., plank 30 s, side‑plank 20 s/side, glute‑bridge 15 reps, single‑leg Romanian dead‑lift 8 reps/leg, banded monster‑walks 15 yds. Keep effort around
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -31,10 +39,15 @@ _Most recent activity (2026-12-10):_
 
 ## Load & Trends
 
+- **ACWR:** 1.0 (Optimal) — acute 624 / chronic 617 (chronic range 493.6–925.5)
 - **7-day volume:** 45.61km vs 28-day avg 40.9km (+12%)
 - **Running tolerance:** 73.5% (Medium) — 45.6km of 65.3km weekly cap
 - **Impact load:** 48 km
-- **Sleep (7d avg):** 6h26, 2/7 nights below need, trending up
+- ⚠️ **Aerobic Low:** 1147.4 (target 602–1146 — +1 over)
+- **Aerobic High:** 1219.3 (target 920–1464 — in range)
+- ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
+- ⚠️ **Load focus:** Anaerobic Shortage
+- **Sleep (7d avg):** 6h25, 3/7 nights below need, trending up
 - ⚠️ **RHR (7d avg):** 59.6, trending up
 - ⚠️ **HRV:** trending down
 
