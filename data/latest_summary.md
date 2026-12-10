@@ -13,13 +13,13 @@
 
 ## Today's Workout
 
-- **Malolos Running** — 9.51km · 1:01:10 · 6:26/km · HR 151/169 max
+- **BHM W12: 3 x 2k** — 9.51km · 1:01:10 · 6:26/km · HR 151/169 max
   - Impact load: 13.4 km
   - TE: Threshold (High Aerobic) · aerobic 4.1 · anaerobic 0.5
   - Intervals: 3 work reps · pace drift -4.3% · HR +7bpm
   - MS: 6.00k @ 5:26 161bpm 1.01m 181spm 243ms 8.1cm 314w
   - Readiness 55 → 24 (Time To Slow Down) · Recovery 1d 14h 24m
-  - 🧠 The three 5:26 /km sub‑threshold reps (average HR 161 bpm) sit squarely within the prescribed 5:20‑5:35 /km / 158‑168 bpm zone, so the work block was executed as intended; the pace was unchanged across reps but HR rose about 7 bpm, yielding a –4.3 % efficiency drift and a modest +3 W power increase. Stamina fell from 99 % to 63 % and body‑battery dropped 10 points, reflecting the expected cumulative load of a 32‑minute threshold session in the early‑morning heat. The morning readiness score of 55 (moderate) fell to 24 post‑run, signalling a substantial short‑term recovery demand that aligns with the high lactate‑threshold training effect (aerobic 4.1, anaerobic 0.5).
+  - 🧠 The three 2 km reps were run exactly at the prescribed 5:26 /km (sub‑threshold) pace, with a progressive HR rise from 157 to 164 bpm and a –4.3 % pace‑efficiency drift that confirms the work stayed on target despite the heat. Stamina fell from 99 % to 63 % and the aerobic training effect is high (4.1) while the anaerobic contribution is negligible, indicating the session delivered a solid lactate‑threshold stimulus but also taxed your recovery capacity. With a moderate morning readiness score of 55 and a post‑run acute load now at 754, the drop in stamina and the rising HR suggest you’ll need a lighter day or extra sleep before the next quality workout.
 
 ## Next Session
 - **Planned:** Fri, Dec 11 — REST + Core
@@ -47,7 +47,7 @@
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| T | Malolos Run | 9.5k · 1:01:10 | 193 |
+| T | BHM W12: 3x2k | 9.5k · 1:01:10 | 193 |
 | W | Malolos Run | 6k · 48:36 | 44 |
 | T | 3x10min Thr | 9k · 58:51 | 199 |
 | M | Strength A | 27:13 | 5 |

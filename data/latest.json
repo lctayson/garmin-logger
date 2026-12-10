@@ -101,7 +101,7 @@
       "sleep_history_adjustment": "No Change",
       "hrv_adjustment": "No Change",
       "nap_adjustment": "No Change",
-      "next_need_hours": 7.5
+      "next_need_hours": 6.5
     },
     "previous_day_nap": null
   },
@@ -126,7 +126,14 @@
       "rem": 0.58,
       "awake": 0.23
     },
-    "total_steps": 11647
+    "total_steps": 12100,
+    "naps": [
+      {
+        "start": "2026-12-10T06:42:11",
+        "end": "2026-12-10T07:33:11",
+        "duration_min": 51.0
+      }
+    ]
   },
   "training_status": {
     "status": "Maintaining 2",
@@ -987,15 +994,15 @@
     },
     {
       "date": "2026-12-10",
-      "charged": 45,
-      "drained": 15,
+      "charged": 47,
+      "drained": 46,
       "high": 56,
       "low": 11
     }
   ],
   "activities": [
     {
-      "name": "Malolos Running",
+      "name": "BHM W12: 3 x 2k",
       "activity_id": 25347712454,
       "type": "running",
       "distance": 9.51,
