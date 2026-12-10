@@ -19,9 +19,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned core/hip‑stability strength session, but keep the load light (RPE ≈ 5–6) and skip any heavy weighted or high‑volume work.  
-
-**Workout execution (per the plan)** – *Warm‑up*: 5
+- **Decision:** Proceed with today’s Friday strength‑hip‑stability session, but **scale back volume and load** (e.g., drop 1‑2 sets, use lighter weights) to honor the low HRV and sub‑6 h sleep.  
+- **Warm‑up / Main set / Cool‑down:** 5 min easy mobility (leg swings, hip circles, glute bridges), then core/hip circuit – e.g., 2 × 10 single‑leg bridges, 2 × 12 clam shells, 2 × 30‑s plank variations, 2 × 12 body‑weight hip thrusts. Finish with 3 min of gentle stretching (hamstrings, hip flexors).  
+- **Readiness rationale:** HRV 40 ms (below 7‑day avg 44 ms) and only 6.3 h sleep flag incomplete recovery, even though ACWR is optimal (1.0) and recovery‑time score is good. The resting HR (61 bpm) is unchanged, suggesting the cardiovascular strain is modest; the dominant signal is the autonomic stress, so a lighter strength day is prudent.  
+- **In‑session guardrails:** If heart rate spikes > 150 bpm during the circuit, you feel excessive fatigue, or joint discomfort appears, cut the remaining set(s) or stop. Keep the effort at “easy‑moderate
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
