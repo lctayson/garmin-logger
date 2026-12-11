@@ -19,13 +19,8 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Friday core/hip‑stability strength** session, but dial the load back to a light‑to‑moderate effort (focus on form, not heavy weight).
-
-**Workout execution** –   
-- **Warm‑up:** 5 min easy dynamic mobility (leg swings, hip circles, body‑weight glute bridges).  
-- **Main set:** 2‑3 sets of each core/hip exercise (e.g., planks, side‑planks, single‑leg dead‑bugs, clamshells, banded monster walks). Aim for 30‑45 s per hold or 12‑15 reps per side at a resistance that lets you keep flawless technique.  
-- **Recovery:** 60‑90 s between sets; use the time for light walking or deep breathing.  
-- **Cool‑down:** 4‑5 min gentle stretching of hip flexors, hamstrings, and thoracic mobility.
+- **Decision:** Do the scheduled Friday core/hip‑stability strength session, but cut the load ≈ 30 % (lighter weights, fewer sets) and keep the effort in the “easy‑moderate” zone.  
+- **Warm‑up / Main set / Cool‑down (as per plan):** 10 min of dynamic mobility (leg swings, hip circles, light band activation), then the prescribed core/hip circuit (e.g., 3 ×  plank 30 s + bird‑dog 12 reps + clamshells 15 reps per side) with the reduced
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
