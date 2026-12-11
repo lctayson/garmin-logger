@@ -1,28 +1,31 @@
-# Daily Check — 2026-12-11
+# Daily Check — 2026-12-12
 
 ## Readiness: 36/100 (Low)
 > Take It Easy
 
 - **VO₂max:** 45.3 ml/kg/min (Garmin precise)
-- ⚠️ **RHR:** 61 bpm (7d avg: 59.6 bpm, trending up)
-- ⚠️ **HRV:** 40ms (7d avg: 44ms) · below 47–58ms
-- ⚠️ **Sleep:** 6h17 / 6h30 need (0h13 short) · score 73 · 7d avg 6h25 · 3/7 nights below need
-- **Recovery remaining:** 14h24
-- ⚠️ **Limiter:** Hrv (35%)
-- **Also soft:** Stress History, Sleep Score, Sleep History
+- ⚠️ **RHR:** 64 bpm (7d avg: 60.1 bpm, trending up)
+- ⚠️ **HRV:** 39ms (7d avg: 44ms) · below 47–58ms
+- ⚠️ **Sleep:** 4h31 / 6h30 need (1h59 short) · score 60 · 7d avg 6h05 · 4/7 nights below need
+- **Recovery remaining:** 0h00
+- ⚠️ **Limiter:** Hrv (39%)
+- **Also soft:** Sleep Score, Stress History, Sleep History
 
 ## Today's Session
-- **Planned:** Fri, Dec 11 — REST + Core
+- **Planned:** Sat, Dec 12 — 15K. Default is easy at HR ≤150. Optional 3K finish at 5:40-5:50 (floor 5:40) only if Thursday was controlled, Friday RHR is ≤58, sleep is ≥6.5 h and legs are normal.
 - **Recommendation:** Keep it easy
-- **Reason:** low readiness (36/100); low 7-day sleep average (6.4h); resting heart rate is trending up; HRV is trending down; last-night HRV is below the balanced band; RHR-up/HRV-down recovery pattern.
+- **Reason:** very short sleep last night (4.5h); low readiness (36/100); low 7-day sleep average (6.1h); resting heart rate is trending up; HRV is trending down; last-night HRV is below the balanced band; RHR-up/HRV-down recovery pattern.
 - **Action:** Avoid adding intensity or volume; shorten the session if effort is unusually high.
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s scheduled core‑hip stability strength session, but trim volume (e.g., drop the last superset) and keep the load moderate; you’re not in a “skip‑workout” zone but the low sleep/HRV suggests a gentler effort.  
-- **Execution:** Warm‑up 5 min of dynamic mobility (leg swings, hip circles, plank walk‑outs). Main set: 3 × 10 min circuits of planks, side‑planks, glute bridges, single‑leg dead‑downs, and banded clams; aim for RPE 5–6, stop the 3rd circuit early if form degrades. Cool‑down 3 min of light stretching (hamstrings, hip flexors, thoracic spine).  
-- **Readiness rationale:** Sleep ≈ 6.3 h (moderate) and HRV 40 ms (well below 7‑day avg 44 ms) signal nervous‑system fatigue, but resting HR 61 bpm is low, ACWR 1.0 is optimal, and you’ve logged ~14 h recovery time – a strength‑only day is low cardiac stress, so a scaled‑down session balances recovery with maintaining the weekly stimulus.  
-- **Guardrails:** If your heart rate spikes >
+**Decision** – Proceed, but scale back the Saturday long‑run to a pure easy effort (no HM‑specific finish).  
+
+**Workout execution** – Warm‑up: 10 min easy jog + 4 × 20 s strides (full‑speed, easy back‑off). Main set: 60‑80 min continuous run at easy aerobic pace (≈6:40–7:15 km, HR ≈ 145‑155 bpm). Cool‑down: 5‑10 min very easy jog + light stretching.  
+
+**Readiness rationale** – Sleep was only 4.5 h (moderate‑low) and HRV is down 5 ms vs 7‑day avg, pulling the readiness score to “Low”. Resting HR (64 bpm) and ACWR (0.8, optimal) are fine, and the acute load is below chronic, so the body isn’t overreaching. The dominant signal is poor sleep/HRV, which suggests limiting cardiovascular stress and volume today.  
+
+**In‑session guardrails** – Keep HR ≤ 155 bpm and RPE ≤ 5; if
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -38,40 +41,40 @@ _Most recent activity (2026-12-10):_
 
 ## Load & Trends
 
-- **ACWR:** 1.0 (Optimal) — acute 624 / chronic 617 (chronic range 493.6–925.5)
-- **7-day volume:** 45.61km vs 28-day avg 40.9km (+12%)
-- **Running tolerance:** 73.5% (Medium) — 45.6km of 65.3km weekly cap
-- **Impact load:** 48 km
-- ⚠️ **Aerobic Low:** 1147.4 (target 602–1146 — +1 over)
+- **ACWR:** 0.8 (Optimal) — acute 511 / chronic 596 (chronic range 476.8–894)
+- **7-day volume:** 31.59km vs 28-day avg 37.4km (-16%)
+- **Running tolerance:** 62.6% (Medium) — 31.6km of 65.3km weekly cap
+- **Impact load:** 40.9 km
+- **Aerobic Low:** 1006.3 (target 602–1146 — in range)
 - **Aerobic High:** 1219.3 (target 920–1464 — in range)
 - ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
-- **Sleep (7d avg):** 6h25, 3/7 nights below need, trending up
-- ⚠️ **RHR (7d avg):** 59.6, trending up
+- ⚠️ **Sleep (7d avg):** 6h05, 4/7 nights below need, trending flat
+- ⚠️ **RHR (7d avg):** 60.1, trending up
 - ⚠️ **HRV:** trending down
 
-## This Week (Dec 5–11)
+## This Week (Dec 6–12)
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
+| S | Rest | — | — |
 | F | Rest | — | — |
 | T | BHM W12: 3x2k | 9.5k · 1:01:10 | 193 |
 | W | Malolos Run | 6k · 48:36 | 44 |
 | T | 3x10min Thr | 9k · 58:51 | 199 |
 | M | Strength A | 27:13 | 5 |
 | S | Malolos Run | 7k · 48:58 | 103 |
-| S | Malolos Run | 14k · 1:42:29 | 130 |
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 6 | 45.61 km | 5:47:17 | 673.4 |
+| 5 | 31.59 km | 4:04:48 | 543.4 |
 
 ## Recent 4 Weeks
-_Average weekly running: 40.9 km_
+_Average weekly running: 37.4 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Dec 5–11 | 45.61 km | 27 min | 673.4 |
-| Nov 28–Dec 4 | 34.68 km | 48 min | 682.6 |
-| Nov 21–27 | 40.19 km | 23 min | 473.4 |
-| Nov 14–20 | 43.15 km | 49 min | 645.3 |
+| Dec 6–12 | 31.59 km | 27 min | 543.4 |
+| Nov 29–Dec 5 | 39.15 km | 48 min | 556.9 |
+| Nov 22–28 | 35.71 km | 23 min | 603.2 |
+| Nov 15–21 | 43.15 km | 49 min | 630 |
