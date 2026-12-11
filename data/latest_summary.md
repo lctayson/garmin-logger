@@ -19,9 +19,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s **Strength A (hip‑extension) session**, but **dial the load down** (≈ 60‑70 % of your usual working weight) and keep volume modest (2‑3 × 8‑10 reps per exercise).  
+**Decision** – Proceed with today’s *core/hip‑stability strength* session, but **scale it back** (light load, reduced volume) to match the low‑readiness score.  
 
-**Workout execution** –
+**Workout execution** – - **Warm‑up**: 5 min easy jog or brisk walk + dynamic hip‑mobility (leg swings, hip circles, glute bridges).  
+- **Main set** (≈30 min total, RPE 5‑6): 2 × 8–10 reps each of body‑weight or very light‑loaded single‑leg dead‑lift, clamshells, side‑plank (30 s/side), banded hip‑abductions, and a set of 10 min core circuit (bird‑dog, dead‑bug, plank). Keep tempo controlled; avoid heavy loading or max‑eff
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
