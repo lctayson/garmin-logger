@@ -19,17 +19,11 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision – Scale back**  
-- Keep today’s Saturday “long‑run” but cut the duration to ~45 min‑1 h easy running; skip any HM‑effort finish. If you feel unusually tired after 20 min, stop and treat it as a recovery day.
+**Decision** – Because sleep was only 4.5 h and HRV is markedly low, keep today’s Saturday run *easy‑only* and trim the usual mileage (≈ 50 % of the planned long‑run distance). Skip any HM‑effort finish or added tempo work.
 
-**Workout execution (per plan, trimmed)**  
-- **Warm‑up:** 5‑10 min easy jog, staying in Zone 6 (≈6:40‑7:15 / km, HR ≈145‑155 bpm).  
-- **Main set:** Continuous easy run at the same Zone 6 pace; no intervals or fast work.  
-- **Cool‑down:** 5 min very easy jog + light stretching.
-
-**Readiness rationale**  
-- Sleep: only 4.5 h (moderate‑low) and sleep‑score 60 → limited recovery.  
-- HRV: 39 ms vs 7‑day avg 44 ms (↓ ≈11 %) and “LOW” status, indicating autonomic stress
+**Workout execution (based on the generic Saturday prescription)**  
+- **Warm‑up:** 10 min easy jog + 4 × 20 s light strides, staying ≤ 145 bpm.  
+- **Main set:** Continuous easy run at Easy‑Aerobic pace (≈ 6:40‑7:15 km⁻¹), HR 145‑155 bpm, RPE ≤ 3. Limit to the reduced distance you set (e.g., 6‑8 km).
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
