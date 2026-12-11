@@ -19,13 +19,17 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed, but scale back the Saturday long‑run to a pure easy effort (no HM‑specific finish).  
+**Decision – Scale back**  
+- Keep today’s Saturday “long‑run” but cut the duration to ~45 min‑1 h easy running; skip any HM‑effort finish. If you feel unusually tired after 20 min, stop and treat it as a recovery day.
 
-**Workout execution** – Warm‑up: 10 min easy jog + 4 × 20 s strides (full‑speed, easy back‑off). Main set: 60‑80 min continuous run at easy aerobic pace (≈6:40–7:15 km, HR ≈ 145‑155 bpm). Cool‑down: 5‑10 min very easy jog + light stretching.  
+**Workout execution (per plan, trimmed)**  
+- **Warm‑up:** 5‑10 min easy jog, staying in Zone 6 (≈6:40‑7:15 / km, HR ≈145‑155 bpm).  
+- **Main set:** Continuous easy run at the same Zone 6 pace; no intervals or fast work.  
+- **Cool‑down:** 5 min very easy jog + light stretching.
 
-**Readiness rationale** – Sleep was only 4.5 h (moderate‑low) and HRV is down 5 ms vs 7‑day avg, pulling the readiness score to “Low”. Resting HR (64 bpm) and ACWR (0.8, optimal) are fine, and the acute load is below chronic, so the body isn’t overreaching. The dominant signal is poor sleep/HRV, which suggests limiting cardiovascular stress and volume today.  
-
-**In‑session guardrails** – Keep HR ≤ 155 bpm and RPE ≤ 5; if
+**Readiness rationale**  
+- Sleep: only 4.5 h (moderate‑low) and sleep‑score 60 → limited recovery.  
+- HRV: 39 ms vs 7‑day avg 44 ms (↓ ≈11 %) and “LOW” status, indicating autonomic stress
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
