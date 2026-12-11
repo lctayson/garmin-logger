@@ -19,10 +19,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s *core/hip‑stability strength* session, but **scale it back** (light load, reduced volume) to match the low‑readiness score.  
-
-**Workout execution** – - **Warm‑up**: 5 min easy jog or brisk walk + dynamic hip‑mobility (leg swings, hip circles, glute bridges).  
-- **Main set** (≈30 min total, RPE 5‑6): 2 × 8–10 reps each of body‑weight or very light‑loaded single‑leg dead‑lift, clamshells, side‑plank (30 s/side), banded hip‑abductions, and a set of 10 min core circuit (bird‑dog, dead‑bug, plank). Keep tempo controlled; avoid heavy loading or max‑eff
+* **Decision:** Proceed with the scheduled Friday routine—strength/stability work only, strictly no running.
+* **Workout execution:** Execute your planned Friday core and hip stability routine; keep muscular tension controlled and avoid heavy systemic loading. 
+* **Readiness rationale:** Overall readiness is Low (36) driven by suppressed autonomic markers (nightly HRV 40 ms vs. 44 ms baseline, rated "LOW") alongside modest sleep (6.28 hrs), though training load itself is perfectly balanced (ACWR 1.0, acute 624 / chronic 617). A non-impact, running-free day fits these recovery metrics cleanly before tomorrow's long run.
+* **In-session guardrails:** Keep rest intervals generous between core/hip sets and stop if you experience sluggish coordination or central fatigue; prioritize hydration and an early bedtime to absorb Thursday's quality work and reset HRV ahead of Saturday's volume.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
