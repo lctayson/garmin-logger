@@ -19,14 +19,12 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision – prioritize recovery** – the low sleep (4.5 h) and markedly reduced HRV outweigh the otherwise modest training load; keep today’s run very easy or skip it if you feel any residual fatigue.
+**Decision** – Proceed, but treat today as a **recovery‑focused long run**: keep it easy, shorten the duration (≈ 45‑60 min) or cut the distance in half if you feel any dip in energy or HR spikes.
 
-**If you run – execution**  
-- **Warm‑up:** 5‑10 min easy jog + 2‑3 min of dynamic leg swings, keeping HR ≤ 145 bpm.  
-- **Main set:** 30‑45 min continuous at Recovery pace (≈7:10‑7:45 / km), HR ≤ 150 bpm, RPE ≤ 4. **No** threshold or VO₂‑max intervals, and **skip** any HM‑effort finish.  
-- **Cool‑down:** 5 min very easy jog or walk, stretch calves/hamstrings.
-
-**Readiness rationale** – sleep score (60) and HRV (39 ms, 12 % below 7‑day avg) signal acute fatigue; resting HR (
+**Workout execution (per the plan’s long‑run template)**  
+- **Warm‑up**: 10‑15 min very easy jog (≤ 7:45 /km, HR ≤ 150 bpm).  
+- **Main set**: steady easy aerobic effort, 6:40‑7:15 /km (HR 145‑155 bpm). Aim for 45‑60 min total time; if you feel fresh you may extend to 90 min, but stop early if HR > 160 bpm or RPE > 3.  
+- **Cool
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
