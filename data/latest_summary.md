@@ -19,11 +19,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **core/hip‑stability strength session**, but keep the load light‑to‑moderate (≈50 % of usual volume) and skip any heavy weighted work.  
+**Decision** – Proceed with today’s scheduled **Friday core/hip‑stability strength** session, but dial the load back to a light‑to‑moderate effort (focus on form, not heavy weight).
 
-**Workout execution** – *Warm‑up*: 5 min easy jog or brisk walk + dynamic hip circles, leg swings, and 2 × 30‑sec glute bridges. *Main set*: 2‑3 rounds of body‑weight core/hip moves (plank 30 s, side‑plank 20 s each side, clamshell 15 reps/leg, bird‑dog 12 reps/side, single‑leg RDL 10 reps/leg) with 60‑sec active recovery (easy marching or light band work). *Cool‑down*: 5 min gentle walk + static hip/flexor stretch.  
-
-**Readiness rationale** – Sleep was only 6.3 h (moderate) and HRV is ↓ to 40 ms (poor), driving the low readiness score. Recovery‑time and ACWR are still good, and chronic load is
+**Workout execution** –   
+- **Warm‑up:** 5 min easy dynamic mobility (leg swings, hip circles, body‑weight glute bridges).  
+- **Main set:** 2‑3 sets of each core/hip exercise (e.g., planks, side‑planks, single‑leg dead‑bugs, clamshells, banded monster walks). Aim for 30‑45 s per hold or 12‑15 reps per side at a resistance that lets you keep flawless technique.  
+- **Recovery:** 60‑90 s between sets; use the time for light walking or deep breathing.  
+- **Cool‑down:** 4‑5 min gentle stretching of hip flexors, hamstrings, and thoracic mobility.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
