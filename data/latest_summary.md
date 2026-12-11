@@ -19,14 +19,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **core/hip‑stability strength** session, but scale the volume/intensity down (focus on quality, not load).  
+**Decision** – Follow today’s planned **Friday strength/hip‑stability session**, but dial the load back (light‑to‑moderate weight, fewer reps) and treat it as an “active‑recovery” day.
 
-**Workout execution** –   
-- **Warm‑up:** 5 min easy dynamic mobility (leg swings, hip circles, body‑weight glute bridges).  
-- **Main set:** 2‑3 rounds of the prescribed core/hip circuit (e.g., 30‑s plank, 30‑s side‑plank each side, 12 × glute bridges, 15 × clamshells per side) performed at “moderate‑effort” (RPE ≈ 5–6), keeping the rest between exercises to 30‑45 s.  
-- **Cool‑down:** 4‑5 min light stretching of hip flexors, hamstrings, and low‑back; finish with 1‑2 min diaphragmatic breathing.  
+**Workout execution** –  
+- **Warm‑up:** 8‑10 min of easy dynamic drills (leg swings, hip circles, body‑weight lunges).  
+- **Main set:** 2 × 8‑12 reps of each hip‑extension / glute‑bridge / single‑leg‑RDL exercise at ~50‑60 % of your usual load; add 2 × 10‑15 reps of core‑stability moves (plank variations, bird‑dogs).  
+- **Cool‑down:** 5 min of gentle mobility (standing quad stretch, hip flexor stretch) and light foam‑rolling.
 
-**Readiness rationale** – Sleep was only 6.3 h and HRV is 40 ms (≈ 10
+**Readiness rationale** – Sleep was only 6.3 h (moderate‑low) and HRV dropped to 40 ms (well below 7‑day avg 44 ms), driving the overall “Low” readiness score. Resting HR (61 bpm) is unchanged, and ACWR is optimal, so the strain from the week isn’t the issue—recovery quality is. Hence keep the stimulus modest
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 

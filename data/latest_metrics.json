@@ -46,12 +46,12 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "**Decision** – Proceed with today’s scheduled **core/hip‑stability strength** session, but scale the volume/intensity down (focus on quality, not load).  \n\n**Workout execution** –   \n- **Warm‑up:** 5 min easy dynamic mobility (leg swings, hip circles, body‑weight glute bridges).  \n- **Main set:** 2‑3 rounds of the prescribed core/hip circuit (e.g., 30‑s plank, 30‑s side‑plank each side, 12 × glute bridges, 15 × clamshells per side) performed at “moderate‑effort” (RPE ≈ 5–6), keeping the rest between exercises to 30‑45 s.  \n- **Cool‑down:** 4‑5 min light stretching of hip flexors, hamstrings, and low‑back; finish with 1‑2 min diaphragmatic breathing.  \n\n**Readiness rationale** – Sleep was only 6.3 h and HRV is 40 ms (≈ 10",
+    "ai_analysis": "**Decision** – Follow today’s planned **Friday strength/hip‑stability session**, but dial the load back (light‑to‑moderate weight, fewer reps) and treat it as an “active‑recovery” day.\n\n**Workout execution** –  \n- **Warm‑up:** 8‑10 min of easy dynamic drills (leg swings, hip circles, body‑weight lunges).  \n- **Main set:** 2 × 8‑12 reps of each hip‑extension / glute‑bridge / single‑leg‑RDL exercise at ~50‑60 % of your usual load; add 2 × 10‑15 reps of core‑stability moves (plank variations, bird‑dogs).  \n- **Cool‑down:** 5 min of gentle mobility (standing quad stretch, hip flexor stretch) and light foam‑rolling.\n\n**Readiness rationale** – Sleep was only 6.3 h (moderate‑low) and HRV dropped to 40 ms (well below 7‑day avg 44 ms), driving the overall “Low” readiness score. Resting HR (61 bpm) is unchanged, and ACWR is optimal, so the strain from the week isn’t the issue—recovery quality is. Hence keep the stimulus modest",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "health": {
-    "steps": 74
+    "steps": 703
   },
   "sleep": {
     "deep_h": 0.87,
@@ -930,8 +930,8 @@
       ],
       [
         "2026-12-11",
-        43,
-        0,
+        48,
+        44,
         54,
         11
       ]
