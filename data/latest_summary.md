@@ -19,14 +19,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Follow today’s planned **Friday strength/hip‑stability session**, but dial the load back (light‑to‑moderate weight, fewer reps) and treat it as an “active‑recovery” day.
+**Decision** – Proceed, but keep today’s strength work *light* (core/hip stability only); skip heavy loading or extra volume.
 
-**Workout execution** –  
-- **Warm‑up:** 8‑10 min of easy dynamic drills (leg swings, hip circles, body‑weight lunges).  
-- **Main set:** 2 × 8‑12 reps of each hip‑extension / glute‑bridge / single‑leg‑RDL exercise at ~50‑60 % of your usual load; add 2 × 10‑15 reps of core‑stability moves (plank variations, bird‑dogs).  
-- **Cool‑down:** 5 min of gentle mobility (standing quad stretch, hip flexor stretch) and light foam‑rolling.
+**Workout execution** – Warm‑up: 5 min easy dynamic mobility (leg swings, hip circles, body‑weight lunges). Main set: 2 × 30‑s front plank, 2 × 30‑s side plank each side, 3 × 12 glute bridges, 2 × 15 clamshells per side, 2 × 10 single‑leg dead‑lifts with body‑weight only. Rest 45‑60 s between exercises. Cool‑down: 3‑4 min gentle stretching of hips, hamstrings, lower back.
 
-**Readiness rationale** – Sleep was only 6.3 h (moderate‑low) and HRV dropped to 40 ms (well below 7‑day avg 44 ms), driving the overall “Low” readiness score. Resting HR (61 bpm) is unchanged, and ACWR is optimal, so the strain from the week isn’t the issue—recovery quality is. Hence keep the stimulus modest
+**Readiness rationale** – Sleep was only 6.3 h (below optimal) and HRV is 10 ms under the 7‑day average, driving the “Low” score. Recovery‑time and ACWR look good, so the acute load isn’t the issue; the primary limiter is acute fatigue from insufficient rest.
+
+**In‑session guardrails** – If you feel a noticeable dip in energy, heart‑rate spikes > 120 bpm during planks, or any hip/knee discomfort, cut the set count in half or end the session early. Keep the effort at a “moderate” RPE (≈4/10); prioritize good form over completing every rep
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
