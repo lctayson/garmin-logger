@@ -46,7 +46,7 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "**Decision** – Proceed, but treat today as a **recovery‑focused long run**: keep it easy, shorten the duration (≈ 45‑60 min) or cut the distance in half if you feel any dip in energy or HR spikes.\n\n**Workout execution (per the plan’s long‑run template)**  \n- **Warm‑up**: 10‑15 min very easy jog (≤ 7:45 /km, HR ≤ 150 bpm).  \n- **Main set**: steady easy aerobic effort, 6:40‑7:15 /km (HR 145‑155 bpm). Aim for 45‑60 min total time; if you feel fresh you may extend to 90 min, but stop early if HR > 160 bpm or RPE > 3.  \n- **Cool",
+    "ai_analysis": "**Decision – Recovery‑first:** Because you logged only 4.5 h of sleep and HRV is well below your 7‑day average, keep today’s run easy and skip any hard finish. If you feel unusually fatigued, stop after the warm‑up and treat the day as a recovery jog or rest.\n\n**Planned workout (Saturday long‑run template):**  \n- **Warm‑up:** 10 min easy jog (≈7:30 / km, HR ≤ 150 bpm).  \n- **Main set:** Easy aerobic distance (≈15–18 km) at 7:10‑7:45 / km, staying in HR zone ≤ 155 bpm (RPE 3‑4).  \n- **Cool‑down:** 10 min very easy jog or walk, same HR zone as warm‑up.\n\n**Readiness rationale:**  \n- Sleep = 4.5 h (moderate‑low) and HRV = 39 ms (↓ 11 ms from 7‑day avg) are the main red flags; they outweigh the “good” ACWR (0.8) and normal resting HR (64 bpm).  \n- Recent load is moderate (acute 511 vs chronic 596), so you’re not overloaded, but the acute recovery deficit suggests a conservative effort.\n\n**In‑session guardrails & fallback:**  \n- Keep an eye on HR; if it climbs > 155 bpm early or you hit RPE > 4, drop the",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
