@@ -19,11 +19,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Because sleep was only 4.5 h and HRV is markedly low, keep today’s Saturday run *easy‑only* and trim the usual mileage (≈ 50 % of the planned long‑run distance). Skip any HM‑effort finish or added tempo work.
+**Decision – prioritize recovery** – the low sleep (4.5 h) and markedly reduced HRV outweigh the otherwise modest training load; keep today’s run very easy or skip it if you feel any residual fatigue.
 
-**Workout execution (based on the generic Saturday prescription)**  
-- **Warm‑up:** 10 min easy jog + 4 × 20 s light strides, staying ≤ 145 bpm.  
-- **Main set:** Continuous easy run at Easy‑Aerobic pace (≈ 6:40‑7:15 km⁻¹), HR 145‑155 bpm, RPE ≤ 3. Limit to the reduced distance you set (e.g., 6‑8 km).
+**If you run – execution**  
+- **Warm‑up:** 5‑10 min easy jog + 2‑3 min of dynamic leg swings, keeping HR ≤ 145 bpm.  
+- **Main set:** 30‑45 min continuous at Recovery pace (≈7:10‑7:45 / km), HR ≤ 150 bpm, RPE ≤ 4. **No** threshold or VO₂‑max intervals, and **skip** any HM‑effort finish.  
+- **Cool‑down:** 5 min very easy jog or walk, stretch calves/hamstrings.
+
+**Readiness rationale** – sleep score (60) and HRV (39 ms, 12 % below 7‑day avg) signal acute fatigue; resting HR (
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
