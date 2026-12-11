@@ -19,10 +19,11 @@
 
 ### 🧠 AI Coaching Guidance
 
-* **Decision:** Proceed with the scheduled Friday routine—strength/stability work only, strictly no running.
-* **Workout execution:** Execute your planned Friday core and hip stability routine; keep muscular tension controlled and avoid heavy systemic loading. 
-* **Readiness rationale:** Overall readiness is Low (36) driven by suppressed autonomic markers (nightly HRV 40 ms vs. 44 ms baseline, rated "LOW") alongside modest sleep (6.28 hrs), though training load itself is perfectly balanced (ACWR 1.0, acute 624 / chronic 617). A non-impact, running-free day fits these recovery metrics cleanly before tomorrow's long run.
-* **In-session guardrails:** Keep rest intervals generous between core/hip sets and stop if you experience sluggish coordination or central fatigue; prioritize hydration and an early bedtime to absorb Thursday's quality work and reset HRV ahead of Saturday's volume.
+**Decision** – Proceed with today’s scheduled **core/hip‑stability strength session**, but keep the load light‑to‑moderate (≈50 % of usual volume) and skip any heavy weighted work.  
+
+**Workout execution** – *Warm‑up*: 5 min easy jog or brisk walk + dynamic hip circles, leg swings, and 2 × 30‑sec glute bridges. *Main set*: 2‑3 rounds of body‑weight core/hip moves (plank 30 s, side‑plank 20 s each side, clamshell 15 reps/leg, bird‑dog 12 reps/side, single‑leg RDL 10 reps/leg) with 60‑sec active recovery (easy marching or light band work). *Cool‑down*: 5 min gentle walk + static hip/flexor stretch.  
+
+**Readiness rationale** – Sleep was only 6.3 h (moderate) and HRV is ↓ to 40 ms (poor), driving the low readiness score. Recovery‑time and ACWR are still good, and chronic load is
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
