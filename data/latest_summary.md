@@ -19,13 +19,15 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed, but keep today’s strength work *light* (core/hip stability only); skip heavy loading or extra volume.
+**Decision** – Keep today’s “core/hip‑stability” day, but dial the load down to a light‑recovery session (no heavy lifts, no failure sets).
 
-**Workout execution** – Warm‑up: 5 min easy dynamic mobility (leg swings, hip circles, body‑weight lunges). Main set: 2 × 30‑s front plank, 2 × 30‑s side plank each side, 3 × 12 glute bridges, 2 × 15 clamshells per side, 2 × 10 single‑leg dead‑lifts with body‑weight only. Rest 45‑60 s between exercises. Cool‑down: 3‑4 min gentle stretching of hips, hamstrings, lower back.
+**Execution** –  
+- **Warm‑up**: 5 min easy jog or brisk walk + dynamic hip‑mobility (leg swings, world’s greatest stretch).  
+- **Main set**: 2 × each core/hip exercise (e.g., plank, side‑plank, bird‑dog, glute bridge) at a load that lets you hold good form for 30‑45 s; stop before you feel a “burn” that pushes RPE > 6.  
+- **Recovery**: 1‑min easy walk or light stretch between movements.  
+- **Cool‑down**: 5 min gentle stretching of hip flexors, hamstrings, and thoracic spine.
 
-**Readiness rationale** – Sleep was only 6.3 h (below optimal) and HRV is 10 ms under the 7‑day average, driving the “Low” score. Recovery‑time and ACWR look good, so the acute load isn’t the issue; the primary limiter is acute fatigue from insufficient rest.
-
-**In‑session guardrails** – If you feel a noticeable dip in energy, heart‑rate spikes > 120 bpm during planks, or any hip/knee discomfort, cut the set count in half or end the session early. Keep the effort at a “moderate” RPE (≈4/10); prioritize good form over completing every rep
+**Readiness rationale** – Sleep was only 6.3 h and HRV fell to 40 ms (well below the 7‑day average of 44 ms), flagging limited autonomic recovery
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
