@@ -19,11 +19,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **core/hip‑stability strength** session, but keep the load light/moderate (no max‑effort lifts).  
+**Decision** – Proceed with today’s scheduled **core/hip‑stability strength** session, but scale the volume/intensity down (focus on quality, not load).  
 
-**Execution** – 1) 5 min easy dynamic warm‑up (leg swings, hip circles, light band activation). 2) Main circuit – 2 × 8‑12 reps of each: glute bridge, banded clamshell, single‑leg RDL, side‑plank (30‑45 s each side). 3) Rest 60‑90 s between sets; finish with 5 min gentle mobility/foam‑roll. 4) Cool‑down: 3‑5 min easy walk + deep‑breathing.  
+**Workout execution** –   
+- **Warm‑up:** 5 min easy dynamic mobility (leg swings, hip circles, body‑weight glute bridges).  
+- **Main set:** 2‑3 rounds of the prescribed core/hip circuit (e.g., 30‑s plank, 30‑s side‑plank each side, 12 × glute bridges, 15 × clamshells per side) performed at “moderate‑effort” (RPE ≈ 5–6), keeping the rest between exercises to 30‑45 s.  
+- **Cool‑down:** 4‑5 min light stretching of hip flexors, hamstrings, and low‑back; finish with 1‑2 min diaphragmatic breathing.  
 
-**Readiness rationale** – Sleep was only 6.3 h (moderate‑low) and HRV 40 ms (well below 7‑day avg 44 ms), driving the “Low” readiness score. Resting HR (61 bpm) and ACWR (1.0) are normal, and you’ve already accumulated ~14 h
+**Readiness rationale** – Sleep was only 6.3 h and HRV is 40 ms (≈ 10
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
