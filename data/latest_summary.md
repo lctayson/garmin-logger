@@ -19,11 +19,11 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Keep today’s Friday strength day, but dial the volume/intensity down (~30 % less) and treat it as an active‑recovery session rather than a hard core workout.  
+**Decision** – Proceed with today’s planned **core/hip‑stability strength** session, but keep the load light/moderate (no max‑effort lifts).  
 
-**Execution** – *Warm‑up*: 5 min easy dynamic mobility (leg swings, hip circles, glute bridges).  
-*Main set*: Your usual core/hip circuit (planks, side‑planks, clamshells, bird‑dogs, single‑leg bridges) – cut each exercise to 2 × 10–12 sec holds or 2 × 8–10 reps per side, rest 30 s.  
-*Cool‑down*: 3 min gentle stretching of hips, hamstrings, and lower back; focus
+**Execution** – 1) 5 min easy dynamic warm‑up (leg swings, hip circles, light band activation). 2) Main circuit – 2 × 8‑12 reps of each: glute bridge, banded clamshell, single‑leg RDL, side‑plank (30‑45 s each side). 3) Rest 60‑90 s between sets; finish with 5 min gentle mobility/foam‑roll. 4) Cool‑down: 3‑5 min easy walk + deep‑breathing.  
+
+**Readiness rationale** – Sleep was only 6.3 h (moderate‑low) and HRV 40 ms (well below 7‑day avg 44 ms), driving the “Low” readiness score. Resting HR (61 bpm) and ACWR (1.0) are normal, and you’ve already accumulated ~14 h
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
