@@ -19,15 +19,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Keep today’s “core/hip‑stability” day, but dial the load down to a light‑recovery session (no heavy lifts, no failure sets).
-
-**Execution** –  
-- **Warm‑up**: 5 min easy jog or brisk walk + dynamic hip‑mobility (leg swings, world’s greatest stretch).  
-- **Main set**: 2 × each core/hip exercise (e.g., plank, side‑plank, bird‑dog, glute bridge) at a load that lets you hold good form for 30‑45 s; stop before you feel a “burn” that pushes RPE > 6.  
-- **Recovery**: 1‑min easy walk or light stretch between movements.  
-- **Cool‑down**: 5 min gentle stretching of hip flexors, hamstrings, and thoracic spine.
-
-**Readiness rationale** – Sleep was only 6.3 h and HRV fell to 40 ms (well below the 7‑day average of 44 ms), flagging limited autonomic recovery
+- **Decision:** Proceed with today’s scheduled core‑hip stability strength session, but trim volume (e.g., drop the last superset) and keep the load moderate; you’re not in a “skip‑workout” zone but the low sleep/HRV suggests a gentler effort.  
+- **Execution:** Warm‑up 5 min of dynamic mobility (leg swings, hip circles, plank walk‑outs). Main set: 3 × 10 min circuits of planks, side‑planks, glute bridges, single‑leg dead‑downs, and banded clams; aim for RPE 5–6, stop the 3rd circuit early if form degrades. Cool‑down 3 min of light stretching (hamstrings, hip flexors, thoracic spine).  
+- **Readiness rationale:** Sleep ≈ 6.3 h (moderate) and HRV 40 ms (well below 7‑day avg 44 ms) signal nervous‑system fatigue, but resting HR 61 bpm is low, ACWR 1.0 is optimal, and you’ve logged ~14 h recovery time – a strength‑only day is low cardiac stress, so a scaled‑down session balances recovery with maintaining the weekly stimulus.  
+- **Guardrails:** If your heart rate spikes >
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
