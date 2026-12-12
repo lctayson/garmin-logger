@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.6 · anaerobic 0
   - MS: 15.02k @ 7:16 146bpm 0.82m 169spm 277ms 8.0cm 243w
   - Readiness 36 → 12 (Focus On Recovery) · Recovery 1d 8h 19m
-  - 🧠 Given the low morning readiness score of 36 following a mediocre 60 sleep score, this 15 km long run was paced with appropriate discipline. Across the 109-minute continuous block, you averaged 7:17/km with a time-weighted heart rate of 146 bpm, keeping the internal cost firmly in the low aerobic zone. Heart rate remained remarkably stable at 147–148 bpm through kilometer 12, rising only gently to 156 bpm on the final 6:56/km split. It was an unforced, textbook base-building effort that respected your recovery state.
+  - 🧠 The 15 km main set averaged 7:17 /km with a time‑weighted HR of 146 bpm, which sits comfortably in the Easy aerobic zone (6:40‑7:15 /km, ~145‑155 bpm) for a Saturday long run. Pace drift was modestly negative (first rep 7:28 /km, final rep 6:56 /km), showing the run finished slightly quicker rather than fading. Stamina fell to 66 % and body‑battery dropped 16 points, matching the moderate aerobic load (load ≈ 143) despite a low morning readiness score (36). No anaerobic stimulus or pacing issues appeared, so the session was executed as intended for the current bridge phase.
 
 ## Next Session
 - **Planned:** Sun, Dec 13 — 8K EZ + optional hills if recovered
