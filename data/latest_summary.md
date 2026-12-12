@@ -21,45 +21,30 @@
 - ⚠️ **Limiter:** Hrv (35%)
 - **Also soft:** Sleep History, Sleep Score, Stress History
 
-## Today's Session
-- **Planned:** Sun, Dec 13 — 8K EZ + optional hills if recovered
+## Today's Workout
+
+- **Malolos Running** — 7.03km · 51:27 · 7:19/km · HR 143/153 max
+  - Impact load: 7.1 km
+  - TE: Aerobic Base · aerobic 3 · anaerobic 0
+  - MS: 7.03k @ 7:19 143bpm 0.81m 168spm 278ms 8.0cm 241w
+  - Readiness 20 → 14 (Focus On Recovery) · Recovery 20h 29m
+  - 🧠 The 7‑rep main set covered the entire 7.03 km at a mean pace of 7:20 /km (range 7:08–7:29) while heart rate progressed from 125 bpm to 150 bpm, staying within the easy aerobic zone for most reps. The training effect reflects a pure aerobic base stimulus (AEROBIC_BASE = 3.0) with no anaerobic load, matching the bridge‑phase sub‑threshold focus. Stamina fell from 99 to 84, a normal depletion for a 51‑minute run, and given the morning readiness score of 20 (poor), the low‑intensity effort was appropriate with no evident issues.
+
+## Next Session
+- **Planned:** Mon, Dec 14 — Strength A
 - **Recommendation:** Prioritize recovery
-- **Reason:** very low readiness (20/100); very short sleep last night (4.9h); ongoing sleep debt (7-day average 6.1h), 7/7 nights below need.
+- **Reason:** very low readiness (20/100); very short sleep last night (4.9h); running tolerance is high (85.3%); ongoing sleep debt (7-day average 6.1h), 7/7 nights below need.
 - **Action:** Rest, or do only a short, very easy session if you feel well.
-
-### 🧠 AI Coaching Guidance
-
-**Decision – prioritize recovery**  
-- Your readiness score is “Poor” (sleep ≈ 5 h, HRV ≈ 49 ms, HRV % 35). Even though recovery‑time and ACWR look fine, the acute sleep deficit and low HRV outweigh the modest load, so treat today as a true recovery day.
-
-**Workout execution (Sunday – recovery run)**  
-- **Warm‑up:** 5 min easy jog at ≤ 150 bpm (≈ 7:45 +/km).  
-- **Main set:** 30‑35 min continuous easy run, staying in the Recovery zone (≈ 7:45‑8:15 /km, HR ≤ 150 bpm, RPE 2‑3).  
-- **Optional hill sprints:** Skip the 6‑8 × 10 s hill sprints; they’re only for fully recovered days.  
-- **Cool‑down:** 5 min light jog + 2 min walking, finish with gentle stretching.
-
-**Readiness rationale**  
-- Sleep < 5 h and HRV ≈ 49 ms (well below the 7‑day average) signal acute fatigue; the “Focus On Recovery” feedback aligns with this.  
--
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
-## Latest Activity
-
-_Most recent activity (2026-12-12):_
-- **Malolos Running** — 15.02km · 1:49:14 · 7:16/km · HR 146/161 max
-  - Impact load: 15.1 km
-  - TE: Aerobic Base · aerobic 3.6 · anaerobic 0
-  - MS: 15.02k @ 7:16 146bpm 0.82m 169spm 277ms 8.0cm 243w
-  - 🧠 The 15 km run was executed as a single work block (15 × ≈1 km reps) with an average rep pace of 7:17, essentially matching the overall 7:16 average and sitting at the upper edge of the easy‑aerobic zone (6:40–7:15 /km). Heart‑rate rose steadily from 129 bpm in the first rep to 156 bpm by the final rep, edging into the sub‑threshold HR range but still below the LTHR‑based threshold zone, so the stimulus remained aerobic‑base without any measurable anaerobic load. Stamina dropped from 100 % to 66 % and the training effect is listed as “AEROBIC_BASE 3.6”, confirming the session’s intended low‑intensity purpose despite a low readiness score (36). No deviation from the prescribed easy‑run intensity is evident.
-
 ## Load & Trends
 
-- **ACWR:** 0.9 (Optimal) — acute 571 / chronic 609 (chronic range 487.2–913.5)
-- **7-day volume:** 39.58km vs 28-day avg 39.4km (+0%)
-- **Running tolerance:** 74.6% (Medium) — 39.6km of 65.3km weekly cap
-- **Impact load:** 48.7 km
-- **Aerobic Low:** 1069.4 (target 602–1146 — in range)
+- **ACWR:** 1.0 (Optimal) — acute 668 / chronic 627 (chronic range 501.6–940.5)
+- **7-day volume:** 46.61km vs 28-day avg 41.2km (+13%)
+- ⚠️ **Running tolerance:** 85.3% (High) — 46.6km of 65.3km weekly cap
+- **Impact load:** 55.7 km
+- **Aerobic Low:** 1145.8 (target 602–1146 — in range)
 - **Aerobic High:** 1219.3 (target 920–1464 — in range)
 - ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
@@ -71,7 +56,7 @@ _Most recent activity (2026-12-12):_
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| S | Rest | — | — |
+| S | Malolos Run | 7k · 51:27 | 76 |
 | S | Malolos Run | 15k · 1:49:14 | 143 |
 | F | Rest | — | — |
 | T | BHM W12: 3x2k | 9.5k · 1:01:10 | 193 |
@@ -81,14 +66,14 @@ _Most recent activity (2026-12-12):_
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 5 | 39.58 km | 5:05:04 | 583.1 |
+| 6 | 46.61 km | 5:56:31 | 659.5 |
 
 ## Recent 4 Weeks
-_Average weekly running: 39.4 km_
+_Average weekly running: 41.2 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Dec 7–13 | 39.58 km | 27 min | 583.1 |
+| Dec 7–13 | 46.61 km | 27 min | 659.5 |
 | Nov 30–Dec 6 | 40.15 km | 48 min | 584.6 |
 | Nov 23–29 | 33.69 km | 23 min | 603.5 |
 | Nov 16–22 | 44.18 km | 49 min | 625.4 |
