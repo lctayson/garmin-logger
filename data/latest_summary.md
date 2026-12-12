@@ -29,13 +29,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Prioritize recovery. Do a short, easy jog (or skip the run if you feel unusually fatigued); skip any hill‑sprint work.
+**Decision** – Prioritize recovery today.  Skip the optional hill sprints and keep the run short‑easy; if you feel any lingering fatigue, consider a 20‑minute jog or simply a rest day.
 
-**Execution** – *Warm‑up*: 5‑10 min easy jog at recovery pace (≈7:10‑7:45 /km, HR ≤ 150 bpm).  
-*Main*: 30‑45 min continuous run at the same recovery zone (RPE 2‑3, HR ≈ 140‑150 bpm).  
-*Cool‑down*: 5 min very easy jog or walk, stretch calves lightly.
+**Workout (if you go out)**  
+- **Warm‑up:** 5 min easy jog (HR ≤ 150 bpm, RPE 1‑2).  
+- **Main set:** 30 min easy run at recovery pace (≈ 7:10‑7:45 / km, HR ≤ 150 bpm).  No intervals or strides.  
+- **Cool‑down:** 5 min very easy jog + gentle stretch.
 
-**Readiness rationale** – Sleep was only 4.9 h (moderate‑low score) and HRV is low (49 ms vs 7‑day avg 43 ms, “poor”). Resting HR (58 bpm) and recovery‑time estimate (12.5 h) are fine, and ACWR is optimal, but the acute sleep/HRV deficit makes a high‑intensity effort risky. Thus
+**Readiness rationale** – Sleep
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
