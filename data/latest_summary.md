@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.6 · anaerobic 0
   - MS: 15.02k @ 7:16 146bpm 0.82m 169spm 277ms 8.0cm 243w
   - Readiness 36 → 12 (Focus On Recovery) · Recovery 1d 8h 19m
-  - 🧠 The 15 km main set averaged 7:17 /km (range 6:56–7:30) with HR climbing from 129 bpm early to 156 bpm at the end, keeping the entire effort solidly in the easy aerobic zone rather than the sub‑threshold range prescribed for Tuesday sessions. Aerobic training effect of 3.6 and a “NO ANAEROBIC BENEFIT” label confirm the load was appropriate for a Saturday long run, especially given your low morning readiness score (36, “Take It Easy”). Stamina fell to 66 % by the finish, reflecting the cumulative fatigue from the low‑readiness state and suggesting you prioritize recovery before the next quality workout.
+  - 🧠 The 15‑rep main set (109 min total) averaged 7:17 /km with HR climbing from 129 bpm early to 156 bpm at the end, keeping the entire effort within the easy‑aerobic zone (≈6:40‑7:15 /km, ≤155 bpm) and well below your LTHR of 171 bpm. Pace drift was modest (fastest 6:56 /km, slowest 7:30 /km) and the HR rise stayed linear, indicating a consistent aerobic load rather than an unintended higher‑intensity stimulus. Stamina fell to 66 % mid‑run, which is typical for a 15 km easy long run, and the training effect reflects pure aerobic benefit (AEROBIC_BASE 3.6, anaerobic 0). Given your low morning readiness (score 36), the session matched the prescribed easy‑run intensity and did not add excessive strain.
 
 ## Next Session
 - **Planned:** Sun, Dec 13 — 8K EZ + optional hills if recovered
