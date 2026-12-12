@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.6 · anaerobic 0
   - MS: 15.02k @ 7:16 146bpm 0.82m 169spm 277ms 8.0cm 243w
   - Readiness 36 → 12 (Focus On Recovery) · Recovery 1d 8h 19m
-  - 🧠 The 15 km run stayed solidly in the easy‑aerobic zone, with a mean rep pace of 7:17 /km (range 6:56–7:30) and time‑weighted HR of 146 bpm—well within the 6:40–7:15 /km, ~145‑155 bpm window for easy work. The final rep accelerated to 6:56 /km while HR rose to 156 bpm, showing a modest negative‑pace drift that is typical for a finishing kick rather than a fatigue signal. Stamina fell to 66 % and body‑battery dropped –16, matching the low readiness score (36) and sub‑optimal sleep (60), so a recovery‑focused day tomorrow would be prudent.
+  - 🧠 The main‑set of 15 km held an average rep pace of 7:17 /km (range 6:56‑7:30), which sits just above the easy‑aerobic target window (6:40‑7:15 /km) and therefore reflects a largely easy effort. Heart‑rate climbed from 129 bpm in the first rep to 156 bpm by the final rep, reaching the low end
 
 ## Next Session
 - **Planned:** Sun, Dec 13 — 8K EZ + optional hills if recovered

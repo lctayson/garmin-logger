@@ -657,7 +657,7 @@
         ]
       },
       "lap_count": 16,
-      "ai_analysis": "The 15 km run stayed solidly in the easy‑aerobic zone, with a mean rep pace of 7:17 /km (range 6:56–7:30) and time‑weighted HR of 146 bpm—well within the 6:40–7:15 /km, ~145‑155 bpm window for easy work. The final rep accelerated to 6:56 /km while HR rose to 156 bpm, showing a modest negative‑pace drift that is typical for a finishing kick rather than a fatigue signal. Stamina fell to 66 % and body‑battery dropped –16, matching the low readiness score (36) and sub‑optimal sleep (60), so a recovery‑focused day tomorrow would be prudent.",
+      "ai_analysis": "The main‑set of 15 km held an average rep pace of 7:17 /km (range 6:56‑7:30), which sits just above the easy‑aerobic target window (6:40‑7:15 /km) and therefore reflects a largely easy effort. Heart‑rate climbed from 129 bpm in the first rep to 156 bpm by the final rep, reaching the low end",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
