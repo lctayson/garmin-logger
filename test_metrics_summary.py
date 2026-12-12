@@ -660,3 +660,21 @@ class WeeklyDisplayRegressionTests(unittest.TestCase):
         text = render(payload, None)
         self.assertIn("- **Impact load:** 40.7 km", text)
 
+class MorningCheckRuleTests(unittest.TestCase):
+    def test_red_tier_overrides_amber_and_sleep_alert_is_explicit(self):
+        from render_summary_md import _morning_check_lines
+        payload = _payload()
+        payload["readiness"].update({"resting_hr": 63, "hrv_last_night_avg_ms": 39, "sleep_hours": 5.4})
+        lines = _morning_check_lines(payload)
+        rendered = "\\n".join(lines)
+        self.assertIn("**Daily tier:** RED", rendered)
+        self.assertIn("HR alert 146", rendered)
+        self.assertIn("Never make up a skipped session", rendered)
+
+    def test_green_requires_both_rhr_and_hrv_gates(self):
+        from render_summary_md import _morning_check_lines
+        payload = _payload()
+        payload["readiness"].update({"resting_hr": 60, "hrv_last_night_avg_ms": 41, "sleep_hours": 7})
+        rendered = "\\n".join(_morning_check_lines(payload))
+        self.assertIn("**Daily tier:** GREEN", rendered)
+
