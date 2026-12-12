@@ -19,19 +19,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision – Recovery‑first:** Because you logged only 4.5 h of sleep and HRV is well below your 7‑day average, keep today’s run easy and skip any hard finish. If you feel unusually fatigued, stop after the warm‑up and treat the day as a recovery jog or rest.
+**Decision** – Skip the usual mileage‑heavy long run and do a short, easy recovery effort (≈30 min at easy aerobic pace).  
 
-**Planned workout (Saturday long‑run template):**  
-- **Warm‑up:** 10 min easy jog (≈7:30 / km, HR ≤ 150 bpm).  
-- **Main set:** Easy aerobic distance (≈15–18 km) at 7:10‑7:45 / km, staying in HR zone ≤ 155 bpm (RPE 3‑4).  
-- **Cool‑down:** 10 min very easy jog or walk, same HR zone as warm‑up.
+**What to do** – - Warm‑up: 8‑10 min easy jog + 3‑4 dynamic leg swings.  
+- Main set: 20‑25 min run at ~7:30 – 7:45 /km (HR ≈ 145–150 bpm, RPE 2‑3).  
+- Cool‑down: 5 min very easy jog + light stretching.  
+- No hard strides, hill repeats, or finish‑line effort today.  
 
-**Readiness rationale:**  
-- Sleep = 4.5 h (moderate‑low) and HRV = 39 ms (↓ 11 ms from 7‑day avg) are the main red flags; they outweigh the “good” ACWR (0.8) and normal resting HR (64 bpm).  
-- Recent load is moderate (acute 511 vs chronic 596), so you’re not overloaded, but the acute recovery deficit suggests a conservative effort.
-
-**In‑session guardrails & fallback:**  
-- Keep an eye on HR; if it climbs > 155 bpm early or you hit RPE > 4, drop the
+**Readiness rationale** – Sleep was only 4.5 h (‑30 % vs baseline) and HRV dropped to 39 ms (well below 7‑day avg of 44 ms), driving the low readiness score.  Resting HR is normal (64 bpm) and ACWR is still optimal (0.8), so the body isn’t overloaded, but the acute sleep‑HRV deficit suggests limited regenerative capacity.  The safest move is to prioritize recovery rather than risk
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
