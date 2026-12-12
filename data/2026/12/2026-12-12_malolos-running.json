@@ -657,7 +657,7 @@
         ]
       },
       "lap_count": 16,
-      "ai_analysis": "The 15‑km main set averaged 7:17 /km, which sits just above the easy‑aerobic range (6:40–7:15 /km) but only a few reps drifted to 7:28–7:30 /km, while the bulk stayed within the intended zone. Heart‑rate rose steadily from 129 bpm early to 156 bpm at the finish, matching the expected gradual load of a long run in warm conditions and confirming the lack of any anaerobic stimulus (training‑effect = 0). Stamina dropped to 66 % and body‑battery fell –16, reflecting the moderate aerobic load (load ≈ 143) against a low morning readiness score of 36, so the modest pace drift is consistent with today’s recovery state.",
+      "ai_analysis": "The 15‑rep main set lasted 109 min with an average rep pace of 7:17 /km (range 6:56–7:30), keeping the time‑weighted HR at 146 bpm—right in the easy aerobic zone and consistent with a Saturday long‑run. Stamina dropped from 100 % to 66 % and body‑battery fell 16 points while acute load climbed to",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
