@@ -522,6 +522,104 @@ def _four_week_lines(payload: dict[str, Any]) -> list[str]:
     return lines if len(lines) > (3 if avg_weekly is not None else 2) else []
 
 
+def _morning_check_lines(payload: dict[str, Any]) -> list[str]:
+    """Apply the user's explicit daily tier, trend overrides, sleep rules and weekday actions."""
+    from datetime import date
+
+    readiness = payload.get("readiness") or {}
+    daily = payload.get("trend_recent_daily") or {}
+    columns = daily.get("columns") or []
+    rows = daily.get("data") or []
+    index = {name: columns.index(name) for name in columns}
+    def values(name: str) -> list[float]:
+        idx = index.get(name)
+        if idx is None:
+            return []
+        return [n for row in rows if isinstance(row, list) and len(row) > idx
+                for n in [_num(row[idx])] if n is not None]
+
+    rhr = _num(readiness.get("resting_hr"))
+    hrv = _num(readiness.get("hrv_last_night_avg_ms"))
+    sleep = _num(readiness.get("sleep_hours"))
+    if rhr is None or hrv is None:
+        tier = "UNRANKED"
+        tier_reason = "RHR or last-night HRV unavailable"
+    elif rhr >= 63 or hrv <= 37 or (rhr >= 61 and hrv <= 40):
+        tier, tier_reason = "RED", "no quality; easy only"
+    elif rhr <= 60 and hrv >= 41:
+        tier, tier_reason = "GREEN", "run as planned"
+    elif 61 <= rhr <= 62 or 38 <= hrv <= 40:
+        tier, tier_reason = "AMBER", "quality at slow end; one fewer rep"
+    else:
+        tier, tier_reason = "UNRANKED", "metrics fall between defined bands"
+
+    rhr_values = values("resting_hr")
+    hrv_values = values("hrv_last_night_avg_ms")
+    sleep_values = values("sleep_hours")
+    rhr3 = sum(rhr_values[-3:]) / len(rhr_values[-3:]) if len(rhr_values[-3:]) == 3 else None
+    hrv3 = sum(hrv_values[-3:]) / len(hrv_values[-3:]) if len(hrv_values[-3:]) == 3 else None
+    hrv7 = _num(readiness.get("hrv_7_day_avg_ms"))
+    rhr7 = sum(rhr_values[-7:]) / len(rhr_values[-7:]) if len(rhr_values) >= 7 else None
+    strained = (hrv3 is not None and hrv3 <= 43) or (rhr3 is not None and rhr3 >= 60.5)
+    down_week = hrv7 is not None and rhr7 is not None and hrv7 <= 45 and rhr7 >= 60
+
+    sleep_streak = 0
+    for hours in reversed(sleep_values):
+        if hours < 6:
+            sleep_streak += 1
+        else:
+            break
+    no_quality_sleep = sleep is not None and sleep < 5.5
+    if no_quality_sleep:
+        tier = "RED"
+        tier_reason = "sleep under 5.5h: easy only, no strides/pickups/finish"
+    elif sleep_streak >= 2 and tier == "GREEN":
+        tier = "AMBER"
+        tier_reason = "two consecutive nights under 6h"
+
+    if tier == "GREEN" and strained:
+        tier = "AMBER"
+        tier_reason += "; STRAINED trend drops one tier"
+    elif tier == "AMBER" and strained:
+        tier = "RED"
+        tier_reason += "; STRAINED trend drops one tier"
+    if down_week:
+        tier = "RED"
+        tier_reason = "DOWN-WEEK: cut volume 20–25% for 3 days; next quality becomes easy"
+
+    try:
+        day = date.fromisoformat(str(payload.get("date", ""))).weekday()
+    except ValueError:
+        day = None
+    actions = {
+        0: ("Mon strength", "progress loads only if GREEN and not STRAINED; otherwise hold"),
+        1: ("Tue SUT", "GREEN: as planned | AMBER: 2x10 | RED: easy 6K"),
+        2: ("Wed easy", "GREEN: 6K + up to 5 strides | AMBER: 3 strides | RED: no strides"),
+        3: ("Thu quality", "GREEN: as planned | AMBER: slow end, one fewer rep | RED: easy 6K"),
+        5: ("Sat long", "GREEN: full; finish only if Thu controlled, sleep >=6.5h and legs normal | AMBER: full, no finish | RED: ~10K max"),
+        6: ("Sun easy", "GREEN/AMBER: flat 6–8K | RED: bike 30–40 min RPE 2 or rest"),
+    }
+    lines = ["## Morning Check", f"- **Daily tier:** {tier} — {tier_reason}."]
+    if rhr is not None and hrv is not None:
+        lines.append(f"- **RHR + HRV:** {rhr:g} bpm / {hrv:g} ms")
+    if rhr3 is not None or hrv3 is not None:
+        lines.append(f"- **3-day trend:** RHR {rhr3:.1f} bpm · HRV {hrv3:.1f} ms" if rhr3 is not None and hrv3 is not None else "- **3-day trend:** insufficient data for both metrics")
+    trend_flags = []
+    if strained:
+        trend_flags.append("STRAINED: drop quality one tier, long run −20%, no finish")
+    if down_week:
+        trend_flags.append("DOWN-WEEK: cut volume 20–25% for 3 days; next quality becomes easy")
+    lines.append("- **Trend override:** " + ("; ".join(trend_flags) if trend_flags else "none triggered"))
+    if sleep is not None:
+        lines.append(f"- **Sleep rule:** {sleep:.2f}h" + (" — no quality, no strides/pickups/finish; HR alert 146" if no_quality_sleep else (f" — {sleep_streak} consecutive nights under 6h" if sleep_streak >= 2 else " — no sleep flag")))
+    if day in actions:
+        label, action = actions[day]
+        lines.append(f"- **{label}:** {action}")
+    lines.append("- **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.")
+    lines.append("- **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.")
+    return lines
+
+
 def _readiness_lines(payload: dict[str, Any], summary: dict[str, Any]) -> list[str]:
     readiness = payload.get("readiness") or {}
     sleep_data = payload.get("sleep") or {}
@@ -1219,6 +1317,8 @@ def render(metrics: dict[str, Any], activities: dict[str, Any] | None, data_dir:
 
     date = metrics.get("date", "")
     out: list[str] = [f"# Daily Check — {date}".rstrip(), ""]
+    out.extend(_morning_check_lines(metrics))
+    out.append("")
     out.extend(_readiness_lines(metrics, summary))
     out.append("")
 
