@@ -29,14 +29,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Prioritize recovery today.  Skip the optional hill sprints and keep the run short‑easy; if you feel any lingering fatigue, consider a 20‑minute jog or simply a rest day.
+**Decision** – Prioritize recovery today. Do a short, easy run only (skip the optional hill sprints).  
 
-**Workout (if you go out)**  
-- **Warm‑up:** 5 min easy jog (HR ≤ 150 bpm, RPE 1‑2).  
-- **Main set:** 30 min easy run at recovery pace (≈ 7:10‑7:45 / km, HR ≤ 150 bpm).  No intervals or strides.  
-- **Cool‑down:** 5 min very easy jog + gentle stretch.
+**Execution** – - Warm‑up: 5‑8 min easy jog, keep HR ≤ 150 bpm.  
+- Main set: 20‑30 min at recovery pace (≈ 7:10–7:45 min/km, RPE 3‑4).  
+- No intervals or hill sprints.  
+- Cool‑down: 5 min very easy jog or walk, stretch.  
 
-**Readiness rationale** – Sleep
+**Readiness rationale** – Sleep was only 4.9 h (moderate‑low score) and HRV is low (49 ms, 35 % of baseline), driving the “Poor” readiness score.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
