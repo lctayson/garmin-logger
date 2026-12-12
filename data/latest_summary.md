@@ -18,7 +18,7 @@
   - TE: Aerobic Base · aerobic 3.6 · anaerobic 0
   - MS: 15.02k @ 7:16 146bpm 0.82m 169spm 277ms 8.0cm 243w
   - Readiness 36 → 12 (Focus On Recovery) · Recovery 1d 8h 19m
-  - 🧠 The 15‑km main set averaged 7:17 /km (range 6:56–7:30 /km) with heart rates climbing from the low 130s to 156 bpm, which sits squarely in the easy‑aerobic to low steady zone expected for a Saturday long run in the bridge phase. The gradual HR rise and a stamina dip to 66 % are typical for a 1:49 effort in 28‑33 °C heat and match the low‑readiness (score 36) snapshot without implying causation. Aerobic training effect was 3.6 AEROBIC_BASE and there was no anaerobic contribution, confirming the session stayed within its intended intensity.
+  - 🧠 Given the low morning readiness score of 36 following a mediocre 60 sleep score, this 15 km long run was paced with appropriate discipline. Across the 109-minute continuous block, you averaged 7:17/km with a time-weighted heart rate of 146 bpm, keeping the internal cost firmly in the low aerobic zone. Heart rate remained remarkably stable at 147–148 bpm through kilometer 12, rising only gently to 156 bpm on the final 6:56/km split. It was an unforced, textbook base-building effort that respected your recovery state.
 
 ## Next Session
 - **Planned:** Sun, Dec 13 — 8K EZ + optional hills if recovered
