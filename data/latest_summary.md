@@ -1,5 +1,15 @@
 # Daily Check — 2026-12-12
 
+## Morning Check
+- **Daily tier:** RED — DOWN-WEEK: cut volume 20–25% for 3 days; next quality becomes easy.
+- **RHR + HRV:** 63 bpm / 39 ms
+- **3-day trend:** RHR 61.0 bpm · HRV 41.7 ms
+- **Trend override:** STRAINED: drop quality one tier, long run −20%, no finish; DOWN-WEEK: cut volume 20–25% for 3 days; next quality becomes easy
+- **Sleep rule:** 4.52h — no quality, no strides/pickups/finish; HR alert 146
+- **Sat long:** GREEN: full; finish only if Thu controlled, sleep >=6.5h and legs normal | AMBER: full, no finish | RED: ~10K max
+- **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
+- **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
+
 ## Readiness: 36/100 (Low)
 > Take It Easy
 
@@ -18,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.6 · anaerobic 0
   - MS: 15.02k @ 7:16 146bpm 0.82m 169spm 277ms 8.0cm 243w
   - Readiness 36 → 12 (Focus On Recovery) · Recovery 1d 8h 19m
-  - 🧠 The main‑set of 15 km held an average rep pace of 7:17 /km (range 6:56‑7:30), which sits just above the easy‑aerobic target window (6:40‑7:15 /km) and therefore reflects a largely easy effort. Heart‑rate climbed from 129 bpm in the first rep to 156 bpm by the final rep, reaching the low end
+  - 🧠 The 15‑rep main set held a very tight pace range (6:56–7:30 /km, average 7:17 /km) while average heart rate climbed steadily from 129 bpm in the first rep to 156 bpm in the last, nudging just above the easy‑zone upper HR limit of ~155 bpm. Stamina fell from 100 % to 66 % over the 109 min of work, matching the moderate aerobic load (AEROBIC_BASE 3.6) expected from a long, steady run. With a morning readiness score of 36 (“Low”), the data suggest today’s effort was appropriately easy in pace but may have been taxing on the cardiovascular system, so a recovery‑focused day is warranted.
 
 ## Next Session
 - **Planned:** Sun, Dec 13 — 8K EZ + optional hills if recovered
