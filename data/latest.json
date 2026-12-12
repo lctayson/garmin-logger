@@ -135,7 +135,7 @@
       "rem": 0.33,
       "awake": 0.22
     },
-    "total_steps": 9665
+    "total_steps": 10247
   },
   "training_status": {
     "status": "Strained 4",

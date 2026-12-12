@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 7.03k @ 7:19 143bpm 0.81m 168spm 278ms 8.0cm 241w
   - Readiness 20 → 14 (Focus On Recovery) · Recovery 20h 29m
-  - 🧠 The 7‑rep main set covered the entire 7.03 km at a mean pace of 7:20 /km (range 7:08–7:29) while heart rate progressed from 125 bpm to 150 bpm, staying within the easy aerobic zone for most reps. The training effect reflects a pure aerobic base stimulus (AEROBIC_BASE = 3.0) with no anaerobic load, matching the bridge‑phase sub‑threshold focus. Stamina fell from 99 to 84, a normal depletion for a 51‑minute run, and given the morning readiness score of 20 (poor), the low‑intensity effort was appropriate with no evident issues.
+  - 🧠 The main set was seven ~1‑km reps averaging 7:20 / km, with a 21‑second pace spread (7:08–7:29) and heart rate climbing from 125 bpm to 150 bpm, which kept most of the effort within the Easy aerobic zone (≈6:40–7:15 /
 
 ## Next Session
 - **Planned:** Mon, Dec 14 — Strength A
