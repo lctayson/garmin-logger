@@ -29,14 +29,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Prioritize recovery today. Do a short, easy run only (skip the optional hill sprints).  
+- **Decision**: Given a “Poor” readiness score, low HRV (49 ms vs 7‑day avg 43 ms) and only ≈5 h sleep, treat today as a recovery day – skip the scheduled hill‑sprint block and keep any run very light.  
 
-**Execution** – - Warm‑up: 5‑8 min easy jog, keep HR ≤ 150 bpm.  
-- Main set: 20‑30 min at recovery pace (≈ 7:10–7:45 min/km, RPE 3‑4).  
-- No intervals or hill sprints.  
-- Cool‑down: 5 min very easy jog or walk, stretch.  
+- **Workout (if you choose to run)**: 5 min easy jog warm‑up, then a flat **easy run** of 30 min max at Recovery‑zone pace (≈7:30 – 7:45 /km, HR ≤150 bpm). Finish with a 5‑min easy cool‑down jog. No hard intervals or strides.  
 
-**Readiness rationale** – Sleep was only 4.9 h (moderate‑low score) and HRV is low (49 ms, 35 % of baseline), driving the “Poor” readiness score.
+- **Readiness rationale**: HRV is well below your baseline and the sleep‑score is moderate; although acute load is modest (571) and recovery‑time is good, the dominant limiting factor is sleep‑deprivation, which raises injury risk and blunts cardio‑stress response.  
+
+- **In‑session guardrails**: If after the warm‑up your HR is already >155 bpm, you feel unusually fatigued, or any calf/hamstring tightness appears, stop the run and do a 5‑minute walk‑stretch. On a hot morning (28‑33 °C) prioritize staying cool – drink water, wear a light cap, and let perceived effort dictate pace rather than any
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
