@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 7.03k @ 7:19 143bpm 0.81m 168spm 278ms 8.0cm 241w
   - Readiness 20 → 14 (Focus On Recovery) · Recovery 20h 29m
-  - 🧠 The main set was a single 51‑minute block of seven continuous reps averaging 7:20 /km, with heart rate climbing from 125 bpm in the first rep to 150 bpm by the last, keeping the effort within the easy aerobic zone (≈145‑155 bpm) and delivering no anaerobic stimulus. Stamina dropped from 99 % to 84 %—a larger decline than typical for an easy run—and matches the “Poor” readiness score (20) and a modest sleep score (65). Given the low readiness and the gradual HR rise, the session was suitably low‑intensity, but keeping HR ≤150 bpm on future easy days will help preserve stamina for the upcoming bridge‑phase work.
+  - 🧠 The 7‑rep main set filled the entire 51 min of work, with rep paces between 7:08 and 7:29 /km (average 7:20 /km) and heart rates rising from 125 to 150 bpm, which places the effort solidly in the easy aerobic zone rather than the sub‑threshold target (≈5:20–5:
 
 ## Next Session
 - **Planned:** Mon, Dec 14 — Strength A
