@@ -417,7 +417,7 @@
         ]
       },
       "lap_count": 8,
-      "ai_analysis": "The main set was seven ~1‑km reps averaging 7:20 / km, with a 21‑second pace spread (7:08–7:29) and heart rate climbing from 125 bpm to 150 bpm, which kept most of the effort within the Easy aerobic zone (≈6:40–7:15 /",
+      "ai_analysis": "The main set was a single 51‑minute block of seven continuous reps averaging 7:20 /km, with heart rate climbing from 125 bpm in the first rep to 150 bpm by the last, keeping the effort within the easy aerobic zone (≈145‑155 bpm) and delivering no anaerobic stimulus. Stamina dropped from 99 % to 84 %—a larger decline than typical for an easy run—and matches the “Poor” readiness score (20) and a modest sleep score (65). Given the low readiness and the gradual HR rise, the session was suitably low‑intensity, but keeping HR ≤150 bpm on future easy days will help preserve stamina for the upcoming bridge‑phase work.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
