@@ -39,6 +39,19 @@
         "recovery_time_change": "NO_CHANGE_SLEEP"
       },
       {
+        "timestamp_local": "2026-12-13T15:43:34.0",
+        "context": "UPDATE_REALTIME_VARIABLES",
+        "score": 32,
+        "feedback": "IMPROVED_BY_NAPPING",
+        "recovery_minutes": 629,
+        "acute_load": 668,
+        "recovery_time_change": "NAP",
+        "factor_overrides": {
+          "recovery_time": {"percent": 83, "feedback": "Good"},
+          "acwr": {"percent": 88, "feedback": "Good"}
+        }
+      },
+      {
         "timestamp_local": "2026-12-13T07:19:20.0",
         "context": "AFTER_POST_EXERCISE_RESET",
         "score": 14,
@@ -67,7 +80,7 @@
       }
     ]
   },
-  "health": {"steps": 10247},
+  "health": {"steps": 11227},
   "sleep": {
     "deep_h": 0.95,
     "light_h": 3.63,
@@ -75,7 +88,7 @@
     "awake_h": 0.22,
     "baseline_h": 7.0,
     "need_h": 8.0,
-    "next_need_h": 8.0,
+    "next_need_h": 7.33,
     "feedback": "Highly Increased",
     "training_feedback": "Chronic",
     "sleep_history_adjustment": "Increasing",
@@ -281,7 +294,7 @@
     ["2026-12-10", 53, 53, 56, 5],
     ["2026-12-11", 50, 53, 54, 6],
     ["2026-12-12", 32, 35, 39, 5],
-    ["2026-12-13", 51, 14, 56, 5]
+    ["2026-12-13", 53, 53, 56, 5]
   ]
   },
   "units": {
