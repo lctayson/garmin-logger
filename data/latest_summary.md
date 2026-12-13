@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 7.03k @ 7:19 143bpm 0.81m 168spm 278ms 8.0cm 241w
   - Readiness 20 → 14 (Focus On Recovery) · Recovery 20h 29m
-  - 🧠 The 7‑rep main set held a steady 7:08–7:29 min/km (average 7:20) with time‑weighted HR 143 bpm, squarely in the easy aerobic zone (≈7:10–7:45 min/km, ≤150 bpm) and delivering an aerobic training effect of 3.0 with zero anaerobic contribution. Stamina fell from 99 % to 84 % during the run, reflecting modest fatigue despite the low‑intensity effort, which aligns with the “focus on recovery” rating of your morning readiness score (20 / Poor). No deviation from the prescribed easy‑run target is evident, and there are no red‑flag risk signals in the data.
+  - 🧠 The 7 km run stayed solidly in the easy‑aerobic zone (average rep pace 7:20 /km, time‑weighted HR 143 bpm) and therefore matched the intended easy‑run purpose for a Saturday long run in the bridge phase. The modest upward drift in both pace (7:08 → 7:29) and HR (125 → 150 bpm) was gradual and stayed well below sub‑threshold thresholds, so it reflects normal fatigue rather than a missed intensity. Stamina fell from 99 % to 84 % and your readiness score was “Poor,” making the low‑intensity effort an appropriate choice today. No anaerobic stimulus was recorded, which aligns with the phase’s focus on aerobic base maintenance.
 
 ## Next Session
 - **Planned:** Mon, Dec 14 — Strength A
