@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 7.03k @ 7:19 143bpm 0.81m 168spm 278ms 8.0cm 241w
   - Readiness 20 → 14 (Focus On Recovery) · Recovery 20h 29m
-  - 🧠 The 7‑rep main set stayed firmly in the easy aerobic range, averaging 7:20 /km with HR climbing from 125 bpm in the first rep to 150 bpm by the last—well below the sub‑threshold 5:20–5:35 /km target and consistent with the prescribed easy run. Stamina fell from 99 % to 84 % and the training‑effect score stayed at “AEROBIC_BASE 3.0” with zero anaerobic contribution, confirming the session’s low‑intensity intent. With a morning readiness score of 20 (Poor) and only 12.5 h of recovery logged, the easy‑pace effort was an appropriate recovery‑focused workout for today.
+  - 🧠 Starting from a low morning readiness score of 20 (sleep score 65), you exercised good discipline by keeping the entire 7 km effort in true recovery territory. Across the continuous work block, your pace settled appropriately between 7:08 and 7:29/km while heart rate climbed gradually from 125 bpm up to 150 bpm, staying strictly below your 150 bpm aerobic ceiling. Performance condition degraded from +4 down to -3 as fatigue accumulated, but keeping the average HR at 143 bpm delivered a low-cost base stimulus (76.4 load) without compromising recovery.
 
 ## Next Session
 - **Planned:** Mon, Dec 14 — Strength A
