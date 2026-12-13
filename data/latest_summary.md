@@ -20,12 +20,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s scheduled **Strength A (power/hip‑extension)** session – no red flags in your readiness data.  
-- **Workout execution:** Start with a 5‑minute dynamic warm‑up (leg swings, glute bridges, light band work), then perform the exact Strength A prescription you have programmed (e.g., hip thrusts, single‑leg Romanian dead‑lifts, banded walks). Keep each set at an RPE of 6‑7; finish with 5 minutes of easy mobility/stretch.  
-- **Readiness rationale:** Resting HR 62 bpm is low‑normal, indicating good autonomic recovery; you have no logged load from previous days and no sleep or HRV metrics suggesting strain, so the system is primed for a moderate‑intensity strength day.  
-- **In‑session guardrails:** Watch for a sudden HR rise > 10 bpm above your resting baseline, loss of technique, or joint pain. If any of those appear, cut the load (drop weight or reps) or stop the session and replace it with gentle mobility work.  
+**Decision** – Proceed with today’s scheduled **Strength A (power/hip‑extension)** session; no recovery‑only flag from the data.
 
-Stay focused on form and a controlled
+**Workout execution** – *Warm‑up*: 5‑8 min easy jog or bike + dynamic hip/leg mobility (leg swings, glute bridges). *Main set*: 3–4 sets of 8‑12 reps of hip‑dominant power moves (e.g., kettlebell swings, single‑leg dead‑lifts, step‑ups) at a load that feels “hard but controlled” (RPE ≈ 7). *Core/hip stability*: 2–3 accessory exercises (banded clams, side‑planks) for 30‑45 s each. *Cool‑down*: 5 min light cardio + static stretching of glutes, hamstrings, quads.
+
+**Readiness rationale** – Resting HR = 62 bpm, a touch above the typical 55‑60 bpm baseline but still within normal daily variance; no sleep or HRV metrics suggest acute fatigue. Load from previous days is negligible, so the nervous system is fresh enough for a moderate‑intensity strength day.
+
+**In‑session guardrails** – Watch for any sudden rise in HR (> 150 bpm) or form breakdown during the hip‑dominant lifts; if you feel excessive fatigue
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
