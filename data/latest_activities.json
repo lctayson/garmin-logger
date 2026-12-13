@@ -417,7 +417,7 @@
         ]
       },
       "lap_count": 8,
-      "ai_analysis": "The 7‑rep main set held a steady pace between 7:08 and 7:29 min/km (average 7:20), which sits just outside the prescribed easy‑aerobic window (6:40–7:15) but the heart‑rate progression from 125 bpm up to 150 bpm stayed within or slightly below the easy zone (≈145–155 bpm), delivering a modest aerobic‑base stimulus (AEROBIC_BASE 3.0) with no anaerobic load. Stamina dropped from 99 % to 84 % and body‑battery fell –9, while your morning readiness was already “Poor” (score 20) and fell to 14 after the run, signalling that recovery capacity is limited. Given the low readiness and the modest cardio demand, prioritize rest and easy recovery before the next Tuesday sub‑threshold or Thursday quality session.",
+      "ai_analysis": "The 7‑rep main set stayed firmly in the easy aerobic range, averaging 7:20 /km with HR climbing from 125 bpm in the first rep to 150 bpm by the last—well below the sub‑threshold 5:20–5:35 /km target and consistent with the prescribed easy run. Stamina fell from 99 % to 84 % and the training‑effect score stayed at “AEROBIC_BASE 3.0” with zero anaerobic contribution, confirming the session’s low‑intensity intent. With a morning readiness score of 20 (Poor) and only 12.5 h of recovery logged, the easy‑pace effort was an appropriate recovery‑focused workout for today.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
