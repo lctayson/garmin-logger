@@ -3,6 +3,12 @@
   "_measurement_system": "metric",
   "daily_readiness": {
     "resting_hr_bpm": 62,
+    "hrv_last_night_avg_ms": 41.0,
+    "hrv_7_day_avg_ms": 42.0,
+    "hrv_status": "LOW",
+    "sleep_hours": 7.75,
+    "sleep_hours_including_previous_day_nap": 8.83,
+    "sleep_score": 85,
     "sleep_need": {
       "baseline_hours": 7.0,
       "need_hours": 7.33,
@@ -12,13 +18,29 @@
       "hrv_adjustment": "Increasing",
       "nap_adjustment": "Decreasing"
     },
-    "previous_day_nap": 65.0,
-    "sleep_hours_including_previous_day_nap": null
+    "previous_day_nap": 65.0
   },
   "health_stats": {
     "resting_heart_rate": 62,
-    "hrv": {},
-    "sleep_stages_hours": {},
+    "hrv": {
+      "last_night_avg_ms": 41.0,
+      "seven_day_avg_ms": 42.0,
+      "status": "LOW",
+      "baseline_balanced_range": {
+        "lowUpper": 44.0,
+        "balancedLow": 47.0,
+        "balancedUpper": 58.0,
+        "markerValue": 0.028778076
+      }
+    },
+    "sleep_score": 85,
+    "total_sleep_hours": 7.75,
+    "sleep_stages_hours": {
+      "deep": 1.15,
+      "light": 5.57,
+      "rem": 1.03,
+      "awake": 0.12
+    },
     "total_steps": 13,
     "naps": [
       {
@@ -338,6 +360,10 @@
       "window_end": "2026-12-14",
       "window_days": 1,
       "resting_heart_rate": 62,
+      "hrv_last_night_avg_ms": 41.0,
+      "hrv_seven_day_avg_ms": 42.0,
+      "total_sleep_hours": 7.75,
+      "sleep_score": 85,
       "activity_count": 0,
       "total_endurance_duration_hours": 0.0,
       "total_endurance_distance_km": 0.0,
@@ -742,6 +768,10 @@
       "window_end": "2026-12-14",
       "window_days": 7,
       "resting_heart_rate": 62,
+      "hrv_last_night_avg_ms": 41.0,
+      "hrv_seven_day_avg_ms": 42.0,
+      "total_sleep_hours": 7.75,
+      "sleep_score": 85,
       "activity_count": 5,
       "total_endurance_duration_hours": 5.49,
       "total_endurance_distance_km": 46.61,
@@ -801,9 +831,9 @@
     },
     {
       "date": "2026-12-14",
-      "charged": 52,
+      "charged": 53,
       "drained": 0,
-      "high": 59,
+      "high": 60,
       "low": 7
     }
   ],
