@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 7.03k @ 7:19 143bpm 0.81m 168spm 278ms 8.0cm 241w
   - Readiness 20 → 14 (Focus On Recovery) · Recovery 20h 29m
-  - 🧠 The 7 km run stayed solidly in the easy‑aerobic zone (average rep pace 7:20 /km, time‑weighted HR 143 bpm) and therefore matched the intended easy‑run purpose for a Saturday long run in the bridge phase. The modest upward drift in both pace (7:08 → 7:29) and HR (125 → 150 bpm) was gradual and stayed well below sub‑threshold thresholds, so it reflects normal fatigue rather than a missed intensity. Stamina fell from 99 % to 84 % and your readiness score was “Poor,” making the low‑intensity effort an appropriate choice today. No anaerobic stimulus was recorded, which aligns with the phase’s focus on aerobic base maintenance.
+  - 🧠 The 7‑rep main set held a steady pace between 7:08 and 7:29 min/km (average 7:20), which sits just outside the prescribed easy‑aerobic window (6:40–7:15) but the heart‑rate progression from 125 bpm up to 150 bpm stayed within or slightly below the easy zone (≈145–155 bpm), delivering a modest aerobic‑base stimulus (AEROBIC_BASE 3.0) with no anaerobic load. Stamina dropped from 99 % to 84 % and body‑battery fell –9, while your morning readiness was already “Poor” (score 20) and fell to 14 after the run, signalling that recovery capacity is limited. Given the low readiness and the modest cardio demand, prioritize rest and easy recovery before the next Tuesday sub‑threshold or Thursday quality session.
 
 ## Next Session
 - **Planned:** Mon, Dec 14 — Strength A
