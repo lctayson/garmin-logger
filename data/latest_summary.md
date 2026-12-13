@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 7.03k @ 7:19 143bpm 0.81m 168spm 278ms 8.0cm 241w
   - Readiness 20 → 14 (Focus On Recovery) · Recovery 20h 29m
-  - 🧠 The seven‑rep main set stayed tightly clustered between 7:08 and 7:29 min/km with a time‑weighted HR rising from 125 bpm early to 150 bpm at the end, keeping the entire effort squarely in the easy aerobic zone (≈145‑155 bpm) and delivering the expected “AEROBIC_BASE” training effect with zero anaerobic load. Stamina fell from 99 % to 84 % and body‑battery dropped ‑9, while the overall load (≈76 AU) was modest relative to the poor morning readiness score (20 / Poor). Given the low readiness and the purely aerobic nature of the run, today’s session was appropriately low‑intensity, but the recovery metrics suggest you should prioritize sleep and easy days before re‑introducing sub‑threshold or VO₂ work.
+  - 🧠 The 7 km main set stayed firmly in the easy‑aerobic zone (rep paces 7:08–7:29 /km, HR 125–150 bpm), matching the Wednesday easy‑run prescription and delivering essentially no anaerobic stimulus (training‑effect = AEROBIC_BASE, anaerobic = 0). Stamina fell from 99 % to 84 % over the session, and your morning readiness was “Poor” (score 20), which aligns with the modest HR drift upward and the modest pace slowdown in the latter reps. Given the heat and the low recovery score, treating today as a recovery‑focused effort and prioritizing extra sleep or a nap (as reflected by the mid‑day score rise to 32) is advisable before the next sub‑threshold Tuesday.
 
 ## Next Session
 - **Planned:** Mon, Dec 14 — Strength A
