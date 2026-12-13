@@ -20,13 +20,12 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Monday Strength A (hip‑extension/power) session**. No red flags in the readiness data (resting HR 62 bpm is within your normal baseline and you have no elevated training load).
+- **Decision:** Proceed with today’s scheduled **Strength A (power/hip‑extension)** session – no red flags in your readiness data.  
+- **Workout execution:** Start with a 5‑minute dynamic warm‑up (leg swings, glute bridges, light band work), then perform the exact Strength A prescription you have programmed (e.g., hip thrusts, single‑leg Romanian dead‑lifts, banded walks). Keep each set at an RPE of 6‑7; finish with 5 minutes of easy mobility/stretch.  
+- **Readiness rationale:** Resting HR 62 bpm is low‑normal, indicating good autonomic recovery; you have no logged load from previous days and no sleep or HRV metrics suggesting strain, so the system is primed for a moderate‑intensity strength day.  
+- **In‑session guardrails:** Watch for a sudden HR rise > 10 bpm above your resting baseline, loss of technique, or joint pain. If any of those appear, cut the load (drop weight or reps) or stop the session and replace it with gentle mobility work.  
 
-**Workout execution** – Your plan calls for a brief general warm‑up (5‑10 min easy jog or bike + dynamic hip‑mobility drills), then the Strength A circuit (e.g., glute bridges, single‑leg Romanian dead‑lifts, kettlebell swings, banded hip thrusts). Aim for 2–3 sets of 8‑12 reps at a load that feels “moderately heavy” (RPE 6–7). Finish with a short cooldown: light stretching for the glutes/hamstrings and 2‑3 min of easy walking or cycling.
-
-**Readiness rationale** – Only the resting‑HR metric is available; 62 bpm suggests you’re well‑recovered. Lack of recent load data means there’s no evidence of cumulative fatigue. Because sleep, HRV, and recovery‑time scores are missing, we can’t flag any hidden stressors, but the single metric you have is reassuring.
-
-**In‑session guardrails** – Monitor how your hips and lower back feel during the first set; if you notice excessive joint discomfort, sharp pain, or a sudden spike in perceived effort, drop the weight or skip that exercise. Keep an eye on heart‑rate response: if it climbs >150
+Stay focused on form and a controlled
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 

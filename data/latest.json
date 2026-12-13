@@ -19,6 +19,7 @@
     "resting_heart_rate": 62,
     "hrv": {},
     "sleep_stages_hours": {},
+    "total_steps": 13,
     "naps": [
       {
         "start": "2026-12-13T06:37:12",
@@ -800,9 +801,9 @@
     },
     {
       "date": "2026-12-14",
-      "charged": 22,
+      "charged": 52,
       "drained": 0,
-      "high": 29,
+      "high": 59,
       "low": 7
     }
   ],
