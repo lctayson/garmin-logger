@@ -9,6 +9,43 @@
     "sleep_hours": 7.75,
     "sleep_hours_including_previous_day_nap": 8.83,
     "sleep_score": 85,
+    "training_status": "Strained 4",
+    "acute_load": 554,
+    "chronic_load": 606,
+    "acwr": 0.9,
+    "vo2_max": 45.0,
+    "recovery_time_hours": 0.0,
+    "readiness": {
+      "score": 44,
+      "level": "Low",
+      "feedback_short": "Take It Easy",
+      "factors": {
+        "sleep_score": {
+          "percent": 80,
+          "feedback": "Good"
+        },
+        "sleep_history": {
+          "percent": 45,
+          "feedback": "Moderate"
+        },
+        "recovery_time": {
+          "percent": 100,
+          "feedback": "Very Good"
+        },
+        "acwr": {
+          "percent": 95,
+          "feedback": "Good"
+        },
+        "hrv": {
+          "percent": 28,
+          "feedback": "Poor"
+        },
+        "stress_history": {
+          "percent": 52,
+          "feedback": "Moderate"
+        }
+      }
+    },
     "sleep_need": {
       "baseline_hours": 7.0,
       "need_hours": 7.33,
@@ -16,7 +53,8 @@
       "training_feedback": "Chronic",
       "sleep_history_adjustment": "Increasing",
       "hrv_adjustment": "Increasing",
-      "nap_adjustment": "Decreasing"
+      "nap_adjustment": "Decreasing",
+      "next_need_hours": 7.5
     },
     "previous_day_nap": 65.0
   },
@@ -50,7 +88,45 @@
       }
     ]
   },
-  "training_status": {},
+  "training_status": {
+    "status": "Strained 4",
+    "training_load": {
+      "acute_load": 554,
+      "chronic_load": 606,
+      "chronic_load_range": {
+        "min": 484.8,
+        "max": 909.0
+      },
+      "acwr": 0.9,
+      "acwr_percent": 38,
+      "acwr_status": "Optimal"
+    },
+    "recovery_time_hours": 0.0,
+    "load_focus": "Anaerobic Shortage",
+    "monthly_load_balance": {
+      "aerobic_low": 1138.6,
+      "aerobic_low_target_min": 602,
+      "aerobic_low_target_max": 1146,
+      "aerobic_high": 1219.3,
+      "aerobic_high_target_min": 920,
+      "aerobic_high_target_max": 1464,
+      "anaerobic": 38.1,
+      "anaerobic_target_min": 217,
+      "anaerobic_target_max": 544
+    },
+    "vo2_max": {
+      "value": 45.0,
+      "precise_value": 45.2
+    },
+    "heat_acclimation": {
+      "percentage": 100,
+      "trend": "Acclimatized"
+    },
+    "altitude_acclimation": {
+      "percentage": 0,
+      "trend": null
+    }
+  },
   "race_predictions": {
     "5k": "25:53",
     "10k": "54:39",
@@ -364,6 +440,12 @@
       "hrv_seven_day_avg_ms": 42.0,
       "total_sleep_hours": 7.75,
       "sleep_score": 85,
+      "vo2_max": 45.0,
+      "training_status": "Strained 4",
+      "acute_load": 554,
+      "chronic_load": 606,
+      "acwr": 0.9,
+      "acwr_status": "Optimal",
       "activity_count": 0,
       "total_endurance_duration_hours": 0.0,
       "total_endurance_distance_km": 0.0,
@@ -772,6 +854,12 @@
       "hrv_seven_day_avg_ms": 42.0,
       "total_sleep_hours": 7.75,
       "sleep_score": 85,
+      "vo2_max": 45.0,
+      "training_status": "Strained 4",
+      "acute_load": 554,
+      "chronic_load": 606,
+      "acwr": 0.9,
+      "acwr_status": "Optimal",
       "activity_count": 5,
       "total_endurance_duration_hours": 5.49,
       "total_endurance_distance_km": 46.61,

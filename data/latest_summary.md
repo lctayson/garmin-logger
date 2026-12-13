@@ -10,11 +10,16 @@
 - **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
 - **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
 
-## Readiness: -/100
+## Readiness: 44/100 (Low)
+> Take It Easy
 
+- **VO₂max:** 45.2 ml/kg/min (Garmin precise)
 - ⚠️ **RHR:** 62 bpm (7d avg: 60.6 bpm, trending up)
 - ⚠️ **HRV:** 41ms (7d avg: 42ms) · below 47–58ms
 - **Sleep:** 7h45 / 7h20 need (0h25 over) · score 85 · 7d avg 6h14 · 5/7 nights below need
+- **Recovery remaining:** 0h00
+- ⚠️ **Limiter:** Hrv (28%)
+- **Also soft:** Sleep History, Stress History
 
 ## Today's Session
 - **Planned:** Mon, Dec 14 — Strength A
@@ -24,21 +29,16 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Strength A (power/hip‑extension)** session, but trim the volume/intensity by ~15 % (e.g., one fewer set or a lighter load) to accommodate the modest HRV dip.
+**Decision** – Do the Monday Strength‑A session, but keep it light (≈20 % less volume/intensity).  
 
-**Workout execution**  
-- **Warm‑up**: 5 min easy jog or bike + dynamic moves (leg swings, hip circles, body‑weight glute bridges).  
-- **Main set**: 3 × 8‑12 reps of hip‑extension/hip‑thrust or single‑leg dead‑lift at a weight you can move with good form; rest 60‑90 s between sets.  
-- **Cool‑down**: 5 min light mobility work (foam‑roll glutes/hamstrings, static hip flexor stretch).
+**Workout execution** –  
+- **Warm‑up**: 5 min easy jog or bike + dynamic hip/leg moves (leg swings, glute bridges).  
+- **Main set** (your usual Strength‑A list): perform each exercise for 2 × 8‑10 reps at a weight you can lift comfortably; stop the 3rd set if you feel any sharp fatigue.  
+- **Cool‑down**: 5 min gentle mobility work (hip flexor stretch, foam roll).  
 
-**Readiness rationale**  
-- Resting HR 62 bpm is within your normal range → autonomic balance is okay.  
-- HRV is “LOW” (41 ms vs 7‑day avg 42 ms) but only a slight drop; combined with 7.75 h sleep and a solid sleep score (85) it suggests mild fatigue rather than systemic stress.  
-- No recent running load reported, so the nervous system isn’t taxed heavily. Hence a modestly reduced strength load is prudent, but full session is still appropriate.
+**Readiness rationale** – HRV is low (41 ms, 28 % of baseline) and the overall readiness score is “Low,” signalling limited acute recovery. Sleep quantity (7.75 h) and quality (85 %) are solid, and training load is within the optimal ACWR (0.9), so a modest strength stimulus is acceptable but should not add additional stress.  
 
-**In‑session guardrails**  
-- Keep HR < 130 bpm during the warm‑up; if it spikes early, cut the load further or stop.  
-- Watch for any joint pain or excessive muscle tightness; if you feel it, drop
+**In‑session guardrails** – Keep RPE ≤ 6; watch for a resting HR > 80 bpm or sudden spikes in perceived fatigue. If you notice joint pain, excessive soreness, or a HR that stays elevated after the warm‑up, stop the set and switch to gentle mobility or skip the session entirely.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -53,9 +53,14 @@ _Most recent activity (2026-12-13):_
 
 ## Load & Trends
 
+- **ACWR:** 0.9 (Optimal) — acute 554 / chronic 606 (chronic range 484.8–909)
 - **7-day volume:** 46.61km vs 28-day avg 41.2km (+13%)
 - **Running tolerance:** 73.6% (Medium) — 46.6km of 66.3km weekly cap
 - **Impact load:** 48.8 km
+- **Aerobic Low:** 1138.6 (target 602–1146 — in range)
+- **Aerobic High:** 1219.3 (target 920–1464 — in range)
+- ⚠️ **Anaerobic:** 38.1 (target 217–544 — -179 under)
+- ⚠️ **Load focus:** Anaerobic Shortage
 - ⚠️ **Sleep (7d avg):** 6h14, 5/7 nights below need, trending down
 - ⚠️ **RHR (7d avg):** 60.6, trending up
 - **HRV:** trending flat
