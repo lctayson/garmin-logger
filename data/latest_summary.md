@@ -29,9 +29,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Do the Monday Strength‑A session, but cut the load – keep it light‑to‑moderate (≈50 % of usual weight) and shorten the volume.  
-- **Warm‑up / Main set / Cool‑down:** 5 min dynamic mobility (leg swings, hip circles, glute bridges), then 2 × 8–10 reps of each hip‑extension movement (e.g., glute bridges, kettlebell swings, single‑leg deadlifts) at a weight that lets you maintain perfect form; finish with 3–4 min of gentle static stretching for the glutes, hamstrings and lower back.  
-- **Readiness rationale:** Sleep (7.8 h, score
+- **Decision:** Do the Monday Strength‑A (hip‑extension/power) session, but keep the load ~30 % lighter than usual and stop early if you feel unusually fatigued.  
+- **Warm‑up / Main set / Cool‑down:** Follow your regular hip‑extension warm‑up (dynamic leg swings, glute bridges), then perform the prescribed exercises at the reduced load, and finish with a brief low‑intensity mobility circuit – no new reps or tempo are added.  
+- **Readiness rationale:** Your overall readiness score is low, driven mainly by a low HRV (41 ms, 28 % of baseline) despite a solid 7.75 h sleep night and optimal ACWR (0.9). The HRV dip signals lingering autonomic stress, so trimming intensity is prudent while the load balance remains safe.  
+- **Guardrails:** Watch your heart‑rate and RPE; if HR stays > 150 bpm or RPE > 7 during the warm‑up, cut the set
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
