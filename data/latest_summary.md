@@ -29,10 +29,11 @@
 
 ### 🧠 AI Coaching Guidance
 
-**1️⃣ Decision** – Proceed with today’s planned Strength A session, but **trim the load** (e.g., drop a set or use lighter weights) to respect the low HRV signal.  
-
-**2️⃣ Execution** – - **Warm‑up:** 10‑12 min of dynamic mobility (leg swings, hip‑circles, body‑weight glutes bridges).  
-- **Main‑set:** Follow the Strength A prescription (hip‑extension focus). Keep the rep scheme you normally use, but **reduce each load by ~10‑15 %** or omit the final set if you
+- **Decision:** Proceed with today’s Strength‑A (hip‑extension) session, but cut the volume/intensity ≈ 30 % and treat it as a “recovery‑strength” workout.  
+- **Warm‑up:** 5 min easy jog or bike + dynamic hip‑mobility (leg swings, hip circles, body‑weight glute bridges).  
+- **Main set:** 2 sets of each prescribed exercise (e.g., single‑leg deadlift, hip thrust, banded clamshell) at RPE 6–7 (moderate load, 8‑12 reps); skip any heavy triples or max‑effort lifts.  
+- **Cool‑down:** 3 min light cardio + static hip/hamstring stretch, focusing on breathing to aid HRV recovery.  
+- **Readiness rationale:** Sleep was solid (7.75 h, score 85) and AC
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
