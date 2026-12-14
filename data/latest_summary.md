@@ -29,10 +29,9 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Do the planned Monday Strength‑A session, but cut the load ≈ 30 % (lighter weights, fewer reps) and focus on good form – treat today as a “recovery‑strength” day.  
-- **Execution:** 5 min dynamic mobility (leg swings, hip circles, glute bridges); main circuit ≈ 3 × 8‑10 reps of hip‑thrusts, single‑leg Romanian dead‑lifts, split‑squat jumps at RPE 6‑7, resting 60‑90 s between sets; finish with 5 min of static stretching for hips, quads, and calves.  
-- **Readiness rationale:** HRV is markedly low (41 ms, 28 % of baseline) which flags autonomic strain, but sleep was solid (7.75 h, score 85) and resting HR is normal (62 bpm). Load is slightly below chronic (acute 554 vs chronic 606, ACWR 0.9 → optimal), so overall stress isn’t excessive – just temper the mechanical load.  
-- **Guardrails:** If the warm‑up feels unusually heavy, HR climbs >150 bpm, or you notice joint pain/fatigue, stop the set, drop the weight, or replace the exercise
+- **Decision:** Do the Monday Strength‑A session, but cut the load – keep it light‑to‑moderate (≈50 % of usual weight) and shorten the volume.  
+- **Warm‑up / Main set / Cool‑down:** 5 min dynamic mobility (leg swings, hip circles, glute bridges), then 2 × 8–10 reps of each hip‑extension movement (e.g., glute bridges, kettlebell swings, single‑leg deadlifts) at a weight that lets you maintain perfect form; finish with 3–4 min of gentle static stretching for the glutes, hamstrings and lower back.  
+- **Readiness rationale:** Sleep (7.8 h, score
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
