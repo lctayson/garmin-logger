@@ -29,13 +29,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with the scheduled Monday Strength‑A session, but **scale back volume/intensity** (e.g., drop one set or use lighter loads).  
+**Decision** – Given today’s low readiness (HRV 41 ms, “Poor” HRV factor) and a “Take It Easy” feedback, keep the Monday Strength A session but **trim volume/intensity** (e.g., 1‑2 fewer sets, lighter load) rather than skip it entirely.
 
-**Workout execution** – Warm‑up: 5 min of dynamic hip‑mobility + light glute activation (band walks, body‑weight glute bridges). Main set: follow the listed Strength‑A exercises but limit to 2 × 10‑12 reps per movement at ~60‑65 % 1RM (focus on clean technique, no heavy eccentrics). Recovery: 60‑90 s between sets, stay relaxed. Cool‑down: 4‑5 min of gentle stretching for hips, hamstrings, and calves.  
+**Execution** – - Warm‑up: 5‑10 min of easy dynamic moves (leg swings, glute bridges, banded walks).  
+- Main‑set (Strength A – hip‑extension focus): 2–3 × 8‑10 reps of hip thrusts, single‑leg dead‑lifts, or reverse lunges; aim for RPE 6–7, stop a rep early if form degrades.  
+- Rest between sets: 90‑120 s, keep breathing steady.  
+- Cool‑down: 5 min of low‑intensity mobility (hip flexor stretch, hamstring/quad foam‑roll).
 
-**Readiness rationale** – Sleep was solid (7.75 h, score 85) and ACWR is optimal (0.9), so overall training load isn’t excessive. However, HRV is markedly low (41 ms, 28 % of baseline) and the readiness score is “Low,” signalling lingering autonomic stress. The combination suggests a conservative approach: keep the stimulus but reduce its magnitude.  
-
-**In‑session guardrails** – Watch your heart rate and RPE; if HR climbs > 150 bpm at low effort or RPE feels >
+**Readiness rationale** – Sleep duration (7.75 h) and sleep score (85) are solid, and ACWR (0.9) is in the optimal range, so overall load isn’t excessive. The main red flag is the low HRV
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
