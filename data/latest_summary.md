@@ -29,16 +29,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Do the Monday Strength‑A session, but keep it light (≈20 % less volume/intensity).  
+**1️⃣ Decision** – Proceed with today’s planned Strength A session, but **trim the load** (e.g., drop a set or use lighter weights) to respect the low HRV signal.  
 
-**Workout execution** –  
-- **Warm‑up**: 5 min easy jog or bike + dynamic hip/leg moves (leg swings, glute bridges).  
-- **Main set** (your usual Strength‑A list): perform each exercise for 2 × 8‑10 reps at a weight you can lift comfortably; stop the 3rd set if you feel any sharp fatigue.  
-- **Cool‑down**: 5 min gentle mobility work (hip flexor stretch, foam roll).  
-
-**Readiness rationale** – HRV is low (41 ms, 28 % of baseline) and the overall readiness score is “Low,” signalling limited acute recovery. Sleep quantity (7.75 h) and quality (85 %) are solid, and training load is within the optimal ACWR (0.9), so a modest strength stimulus is acceptable but should not add additional stress.  
-
-**In‑session guardrails** – Keep RPE ≤ 6; watch for a resting HR > 80 bpm or sudden spikes in perceived fatigue. If you notice joint pain, excessive soreness, or a HR that stays elevated after the warm‑up, stop the set and switch to gentle mobility or skip the session entirely.
+**2️⃣ Execution** – - **Warm‑up:** 10‑12 min of dynamic mobility (leg swings, hip‑circles, body‑weight glutes bridges).  
+- **Main‑set:** Follow the Strength A prescription (hip‑extension focus). Keep the rep scheme you normally use, but **reduce each load by ~10‑15 %** or omit the final set if you
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
