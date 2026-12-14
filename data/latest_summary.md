@@ -29,10 +29,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision**: Proceed as planned with **Strength A (power/hip extension)**, but keep the session strictly technical and avoid taking sets to muscular failure.
-- **Workout Execution**: Complete the scheduled Strength A routine focusing on hip extension and power; no running is scheduled for today. 
-- **Readiness Rationale**: While acute sleep was solid (7.75h, score 85) and workload balance is well-managed (ACWR 0.9, acute load 554), autonomic recovery is suppressed with a low HRV (41 ms vs. 42 ms 7-day average, rated "Poor") and trailing sleep history dragging the overall readiness down to 44. 
-- **In-Session Guardrails**: Prioritize movement quality, explosive intent, and full inter-set recovery rather than grinding heavy loads; if neuromuscular fatigue or sluggishness persists after warm-up sets, reduce working weight by 10–15% and cut the final set of each exercise to preserve Tuesday's sub-threshold session.
+**Decision** – Proceed with today’s Strength A session, but cut volume ≈ 30 % (e.g., 2 × 8 reps instead of 3 × 8) and keep the load moderate.  
+
+**Workout execution** – Warm‑up: 5 min easy jog or bike + dynamic hip‑mobility (leg swings, hip circles). Main set: Power/hip‑extension circuit (e.g., single‑leg RDL, hip thrusts, glute bridges) at 65‑70 % 1RM, 2 × 8 reps per exercise, 90‑sec rest between sets. Cool‑down: 5 min light mobility/foam‑rolling, focusing on hips and hamstrings.  
+
+**Readiness rationale** – Sleep was solid (7.75 h, score 85) and resting HR is low (62 bpm), indicating good baseline recovery. However HRV is markedly below your 7‑day average (41 ms vs 42 ms, 28 % of baseline) and the overall readiness score is “Low”. Load is moderate (acute 554, chronic 606, ACWR 0.9 → optimal), so the stress load isn’t the issue; the primary flag is the autonomic dip. Reducing intensity respects the HRV dip while still maintaining the weekly strength stimulus.  
+
+**In‑session guardrails** – Watch your heart‑rate and perceived effort: if HR spikes > 150 bpm early or you feel unusually fatigued, stop the set and either finish with light body‑weight work or skip the session entirely. Keep an eye on hip or low‑back discomfort; any sharp pain → abort. If the warm‑up feels too taxing (e
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
