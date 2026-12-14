@@ -29,14 +29,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Given today’s low readiness (HRV 41 ms, “Poor” HRV factor) and a “Take It Easy” feedback, keep the Monday Strength A session but **trim volume/intensity** (e.g., 1‑2 fewer sets, lighter load) rather than skip it entirely.
-
-**Execution** – - Warm‑up: 5‑10 min of easy dynamic moves (leg swings, glute bridges, banded walks).  
-- Main‑set (Strength A – hip‑extension focus): 2–3 × 8‑10 reps of hip thrusts, single‑leg dead‑lifts, or reverse lunges; aim for RPE 6–7, stop a rep early if form degrades.  
-- Rest between sets: 90‑120 s, keep breathing steady.  
-- Cool‑down: 5 min of low‑intensity mobility (hip flexor stretch, hamstring/quad foam‑roll).
-
-**Readiness rationale** – Sleep duration (7.75 h) and sleep score (85) are solid, and ACWR (0.9) is in the optimal range, so overall load isn’t excessive. The main red flag is the low HRV
+- **Decision**: Proceed as planned with **Strength A (power/hip extension)**, but keep the session strictly technical and avoid taking sets to muscular failure.
+- **Workout Execution**: Complete the scheduled Strength A routine focusing on hip extension and power; no running is scheduled for today. 
+- **Readiness Rationale**: While acute sleep was solid (7.75h, score 85) and workload balance is well-managed (ACWR 0.9, acute load 554), autonomic recovery is suppressed with a low HRV (41 ms vs. 42 ms 7-day average, rated "Poor") and trailing sleep history dragging the overall readiness down to 44. 
+- **In-Session Guardrails**: Prioritize movement quality, explosive intent, and full inter-set recovery rather than grinding heavy loads; if neuromuscular fatigue or sluggishness persists after warm-up sets, reduce working weight by 10–15% and cut the final set of each exercise to preserve Tuesday's sub-threshold session.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
