@@ -29,17 +29,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with Monday’s Strength A session, but trim the load (e.g., 2 sets × 8‑10 reps at moderate weight) and focus on clean technique; skip any extra “hard” accessories.
+**Decision** – Proceed with Monday’s Strength A session, but **trim the load** (lighter weight, fewer reps) to respect the low HRV signal.
 
-**Workout execution** – - Warm‑up: 5 min easy jog or bike + dynamic hip‑mobility (leg swings, glute bridges).  
-- Main set: Hip‑extension/power circuit as prescribed – keep the effort in the “moderate” RPE ≈ 5‑6; stop the set if form breaks down.  
-- Cool‑down: 5 min light movement + static stretch for glutes/hamstrings.
+**Execution** – - **Warm‑up**: 5 min easy bike or jog + dynamic hip‑mobility (leg swings, glute bridges).  
+- **Main set**: 3 × 8‑10 hip‑extension / single‑leg glute‑bridge or kettlebell swing, RPE ≈ 6–7 (moderate, controlled tempo).  
+- **Recovery**: 2‑3 min easy walk or light stretch between sets.  
+- **Cool‑down**: 5 min gentle stretching/foam‑roll of hips, hamstrings, lower back.
 
-**Readiness rationale** – Sleep was solid (7.75 h, score 85) and ACWR is optimal (0.9), so overall load tolerance is okay. The low HRV (41 ms, 28 % of baseline) flags residual fatigue, so reducing volume mitigates risk without throwing away the stimulus.
-
-**In‑session guardrails** – - Watch your heart‑rate; if it spikes > 150 bpm during the warm‑up or stays elevated after a set, cut the weight or stop.  
-- Use RPE as the primary cue; if you feel “hard” (> 7) on a moderate‑load set, drop the load.  
-- Stop immediately if you notice joint pain, unusual tight
+**Readiness rationale** – Sleep was solid (7.75 h, score 85) and training load is in the optimal ACWR range (0.9), so overall fatigue isn’t excessive. The **HRV
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
