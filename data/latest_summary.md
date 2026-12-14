@@ -29,14 +29,10 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with Monday’s Strength A session, but **trim the load** (lighter weight, fewer reps) to respect the low HRV signal.
-
-**Execution** – - **Warm‑up**: 5 min easy bike or jog + dynamic hip‑mobility (leg swings, glute bridges).  
-- **Main set**: 3 × 8‑10 hip‑extension / single‑leg glute‑bridge or kettlebell swing, RPE ≈ 6–7 (moderate, controlled tempo).  
-- **Recovery**: 2‑3 min easy walk or light stretch between sets.  
-- **Cool‑down**: 5 min gentle stretching/foam‑roll of hips, hamstrings, lower back.
-
-**Readiness rationale** – Sleep was solid (7.75 h, score 85) and training load is in the optimal ACWR range (0.9), so overall fatigue isn’t excessive. The **HRV
+* **Decision:** Proceed with scheduled **Strength A (power/hip extension)**, but keep movement quality high and avoid grinding through excessive fatigue.
+* **Workout Execution:** Complete the planned Strength A session focusing on hip extension and power; no running is scheduled today. Keep rest intervals generous between sets to preserve movement intent.
+* **Readiness Rationale:** While last night's sleep was solid (7.75 hours, sleep score 85) and ACWR is well-balanced at 0.9 (acute load 554 vs. chronic 606), autonomic recovery is suppressed with a "LOW" HRV status (41 ms overnight vs. 42 ms 7-day average, 28% HRV factor) and resting HR elevated at 62 bpm. 
+* **In-Session Guardrails:** If warm-up sets feel sluggish or coordination on explosive/power movements is compromised, drop the loading by 10–15% or trim the final set of each exercise. Protect Tuesday's scheduled sub-threshold (SUT) workout—do not accumulate deep muscular fatigue today.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
