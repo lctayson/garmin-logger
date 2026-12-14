@@ -29,11 +29,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s Strength‑A (hip‑extension) session, but cut the volume/intensity ≈ 30 % and treat it as a “recovery‑strength” workout.  
-- **Warm‑up:** 5 min easy jog or bike + dynamic hip‑mobility (leg swings, hip circles, body‑weight glute bridges).  
-- **Main set:** 2 sets of each prescribed exercise (e.g., single‑leg deadlift, hip thrust, banded clamshell) at RPE 6–7 (moderate load, 8‑12 reps); skip any heavy triples or max‑effort lifts.  
-- **Cool‑down:** 3 min light cardio + static hip/hamstring stretch, focusing on breathing to aid HRV recovery.  
-- **Readiness rationale:** Sleep was solid (7.75 h, score 85) and AC
+**Decision** – Proceed with the scheduled Monday Strength‑A session, but **scale back volume/intensity** (e.g., drop one set or use lighter loads).  
+
+**Workout execution** – Warm‑up: 5 min of dynamic hip‑mobility + light glute activation (band walks, body‑weight glute bridges). Main set: follow the listed Strength‑A exercises but limit to 2 × 10‑12 reps per movement at ~60‑65 % 1RM (focus on clean technique, no heavy eccentrics). Recovery: 60‑90 s between sets, stay relaxed. Cool‑down: 4‑5 min of gentle stretching for hips, hamstrings, and calves.  
+
+**Readiness rationale** – Sleep was solid (7.75 h, score 85) and ACWR is optimal (0.9), so overall training load isn’t excessive. However, HRV is markedly low (41 ms, 28 % of baseline) and the readiness score is “Low,” signalling lingering autonomic stress. The combination suggests a conservative approach: keep the stimulus but reduce its magnitude.  
+
+**In‑session guardrails** – Watch your heart rate and RPE; if HR climbs > 150 bpm at low effort or RPE feels >
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
