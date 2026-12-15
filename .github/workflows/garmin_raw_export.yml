@@ -61,6 +61,8 @@ jobs:
       - name: Export raw Garmin activity responses
         env:
           GARMIN_TOKENSTORE: ~/.garminconnect
+          GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
+          GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
         shell: bash
         run: |
           set -euo pipefail
