@@ -630,7 +630,7 @@
         ]
       },
       "lap_count": 15,
-      "ai_analysis": "The four 5‑minute reps averaged 5:30 /km, landing at the slow end of the prescribed threshold window (5:15–5:30 /km) and actually tightened to 5:28 /km by the last interval, reflected by the –4.5 % pace‑efficiency drift. Heart‑rate rose from 150 bpm in the first rep to 159 bpm in the fourth, staying within the expected sub‑threshold/threshold HR band and confirming the intended intensity despite the athlete’s low morning readiness (score 21, poor sleep). Stamina fell from 99 % to 75 % over the 20‑minute work block, indicating a solid but manageable load for a Tuesday threshold session in the bridge phase.",
+      "ai_analysis": "The four 5‑minute reps averaged 5:30 /km (5:28‑5:32) with HR climbing from 150 bpm to 159 bpm, keeping the work within the prescribed sub‑threshold zone (5:20‑5:35 /km,",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]

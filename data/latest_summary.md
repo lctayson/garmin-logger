@@ -29,7 +29,7 @@
   - Intervals: 4 work reps · pace drift -4.5% · HR +9bpm
   - MS: 3.63k @ 5:31 154bpm 1.02m 178spm 247ms 8.4cm 316w
   - Readiness 21 → 9 (Focus On Recovery) · Recovery 1d 0h 14m
-  - 🧠 The four 5‑minute reps averaged 5:30 /km, landing at the slow end of the prescribed threshold window (5:15–5:30 /km) and actually tightened to 5:28 /km by the last interval, reflected by the –4.5 % pace‑efficiency drift. Heart‑rate rose from 150 bpm in the first rep to 159 bpm in the fourth, staying within the expected sub‑threshold/threshold HR band and confirming the intended intensity despite the athlete’s low morning readiness (score 21, poor sleep). Stamina fell from 99 % to 75 % over the 20‑minute work block, indicating a solid but manageable load for a Tuesday threshold session in the bridge phase.
+  - 🧠 The four 5‑minute reps averaged 5:30 /km (5:28‑5:32) with HR climbing from 150 bpm to 159 bpm, keeping the work within the prescribed sub‑threshold zone (5:20‑5:35 /km,
 
 ## Next Session
 - **Planned:** Wed, Dec 16 — 7k EZ @ 6:45–7:20 ≤150bpm w/ 5×20s strides; 75s WALK
