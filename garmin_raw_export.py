@@ -14,6 +14,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from garminconnect import Garmin
+from garmin_auth import login_with_token_fallback
 
 from config import get_timezone, resolve_timezone
 
@@ -191,8 +192,7 @@ def main():
     target_date = date.fromisoformat(args.date) if args.date else date.today()
 
     tokenstore = os.environ.get("GARMIN_TOKENSTORE", "~/.garminconnect")
-    api = Garmin()
-    api.login(tokenstore=os.path.expanduser(tokenstore))
+    api = login_with_token_fallback(tokenstore)
 
     print(f"Using timezone: {timezone_name}")
     paths = export_date(api, target_date, Path(args.output_root))
