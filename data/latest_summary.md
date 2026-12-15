@@ -29,7 +29,7 @@
   - Intervals: 4 work reps · pace drift -4.5% · HR +9bpm
   - MS: 3.63k @ 5:31 154bpm 1.02m 178spm 247ms 8.4cm 316w
   - Readiness 21 → 9 (Focus On Recovery) · Recovery 1d 0h 14m
-  - 🧠 The four 5‑minute reps averaged 5:30 /km (5:28‑5:32) with HR climbing from 150 bpm to 159 bpm, keeping the work within the prescribed sub‑threshold zone (5:20‑5:35 /km,
+  - 🧠 The
 
 ## Next Session
 - **Planned:** Wed, Dec 16 — 7k EZ @ 6:45–7:20 ≤150bpm w/ 5×20s strides; 75s WALK
