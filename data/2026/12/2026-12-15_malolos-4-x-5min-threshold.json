@@ -630,7 +630,7 @@
         ]
       },
       "lap_count": 15,
-      "ai_analysis": "The",
+      "ai_analysis": "The four 5‑minute threshold reps averaged 5:30 /km (5:28‑5:32) and finished with a 159 bpm HR, which sits at the low end of the prescribed threshold zone (≈5:20‑5:35 /km, 158‑169 bpm), so the work was on target and even showed a –4.5 % pace drift (getting faster) across the set. The 9 bpm rise in HR from the first to the last rep and the 75 % stamina floor indicate a solid, progressive stimulus without excessive fatigue. However, your morning readiness score of 21 (Poor) and sleep score of 48 suggest limited recovery capacity; consider prioritising extra rest or a lighter session tomorrow to avoid cumulative load.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]

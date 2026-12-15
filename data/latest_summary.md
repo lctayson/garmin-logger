@@ -29,7 +29,7 @@
   - Intervals: 4 work reps · pace drift -4.5% · HR +9bpm
   - MS: 3.63k @ 5:31 154bpm 1.02m 178spm 247ms 8.4cm 316w
   - Readiness 21 → 9 (Focus On Recovery) · Recovery 1d 0h 14m
-  - 🧠 The
+  - 🧠 The four 5‑minute threshold reps averaged 5:30 /km (5:28‑5:32) and finished with a 159 bpm HR, which sits at the low end of the prescribed threshold zone (≈5:20‑5:35 /km, 158‑169 bpm), so the work was on target and even showed a –4.5 % pace drift (getting faster) across the set. The 9 bpm rise in HR from the first to the last rep and the 75 % stamina floor indicate a solid, progressive stimulus without excessive fatigue. However, your morning readiness score of 21 (Poor) and sleep score of 48 suggest limited recovery capacity; consider prioritising extra rest or a lighter session tomorrow to avoid cumulative load.
 
 ## Next Session
 - **Planned:** Wed, Dec 16 — 7k EZ @ 6:45–7:20 ≤150bpm w/ 5×20s strides; 75s WALK
