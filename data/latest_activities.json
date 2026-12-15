@@ -630,7 +630,7 @@
         ]
       },
       "lap_count": 15,
-      "ai_analysis": "The four 5‑minute threshold reps averaged 5:30 /km (5:28‑5:32) and finished with a 159 bpm HR, which sits at the low end of the prescribed threshold zone (≈5:20‑5:35 /km, 158‑169 bpm), so the work was on target and even showed a –4.5 % pace drift (getting faster) across the set. The 9 bpm rise in HR from the first to the last rep and the 75 % stamina floor indicate a solid, progressive stimulus without excessive fatigue. However, your morning readiness score of 21 (Poor) and sleep score of 48 suggest limited recovery capacity; consider prioritising extra rest or a lighter session tomorrow to avoid cumulative load.",
+      "ai_analysis": "The four 5‑minute threshold reps averaged 5:30 /km (range 5:32‑5:28) and showed a -4.5 % pace drift, meaning each rep got a bit faster, while heart‑rate rose from 150 bpm to 159 bpm across the set, approaching the upper edge of the prescribed threshold HR zone (160‑169 bpm). Stamina dropped from 99 % to 75 % and the overall lactate‑threshold training effect (aerobic 3.5, anaerobic 0.3) is modest, reflecting the modest intensity and the athlete’s “Poor” morning readiness (score 21, low sleep). Given the sub‑optimal readiness, the early reps were a few seconds slower than the lower bound of the target (5:20‑5:35 /km), but the later reps met the intended pacing and HR progression, so the workout was essentially on‑track despite the sleep‑related recovery deficit.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
