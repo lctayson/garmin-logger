@@ -46,12 +46,12 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "- **Decision:** Proceed, but treat today as a “take‑it‑easy” day – run at easy‑recovery effort and skip any hard strides or hill work if you feel any extra fatigue.  \n- **Warm‑up / Main set / Cool‑down:** 10 min easy jog + dynamic drills, then 30‑45 min easy run at ~7:10‑7:45 min/km (HR ≤150 bpm, RPE 2‑3). If you feel fully recovered, add 4‑6 × 20 s strides at ~5:30‑5:40 min/km with full 1‑min jog recovery; finish with 5‑10 min easy jog and light stretching.  \n- **Readiness rationale:** Sleep was only 6.6 h (moderate) and HRV is low (41 ms, 34 % of baseline), driving the overall “Low” readiness score, but resting HR (58 bpm) and ACWR (0.8 optimal) are fine, so the risk is mainly acute fatigue,",
+    "ai_analysis": "**Decision** – With a low readiness score (41) driven by low HRV and minimal overnight recovery, treat today as a recovery‑focused day. Either skip the planned Wednesday run or scale it down to a very easy jog with optional strides.\n\n**If you run** – Warm‑up: 5‑8 min easy jog (HR ≤ 150 bpm, RPE 3).  \nMain set: 20‑30 min steady easy run, staying in the “Recovery/Easy aerobic” zone (≈ 7:10‑7:45 / km, HR ≤ 155 bpm).  \nStrides: 4‑6×100 m strides at ~85 % max effort, 30 s easy jog recovery between each.  \nCool‑down: 5 min easy jog + gentle stretching.\n\n**Readiness rationale** – Your resting HR (58 bpm) is fine, sleep score is good, and ACWR is optimal, but HRV is markedly low (41 ms vs 7‑day avg 43",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "health": {
-    "steps": 27
+    "steps": 34
   },
   "sleep": {
     "deep_h": 0.9,
@@ -905,7 +905,7 @@
       [
         "2026-12-16",
         56,
-        0,
+        1,
         65,
         9
       ]
