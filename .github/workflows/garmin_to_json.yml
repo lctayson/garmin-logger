@@ -66,6 +66,8 @@ jobs:
       - name: Run garmin_to_json.py
         env:
           GARMIN_TOKENSTORE: ~/.garminconnect
+          GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
+          GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
         run: |
           python run_garmin_to_json.py --date "$EXPORT_DATE"
 
