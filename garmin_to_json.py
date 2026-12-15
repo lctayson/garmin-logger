@@ -4,6 +4,7 @@ import argparse
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from garminconnect import Garmin
+from garmin_auth import login_with_token_fallback
 from garmin_helpers import (
     get_training_status_details,
     get_race_predictions_details,
@@ -404,8 +405,7 @@ def main():
     data_dir = "data"
     tokenstore = os.getenv("GARMIN_TOKENSTORE", "~/.garminconnect")
     target_date = datetime.strptime(args.date, "%Y-%m-%d").date() if args.date else datetime.now(LOCAL_TZ).date()
-    api = Garmin()
-    api.login(tokenstore=os.path.expanduser(tokenstore))
+    api = login_with_token_fallback(tokenstore)
     health_stats = get_health_stats(api, target_date.isoformat(), target_date)
     training_status = get_training_status_details(api, target_date.isoformat())
     race_predictions = get_race_predictions_details(api)
