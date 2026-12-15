@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.4 · anaerobic 0.8
   - MS: 5.06k @ 7:49 137bpm 0.77m 165spm 284ms 7.9cm 229w
   - Readiness 41 → 31 (Take It Easy) · Recovery 14h 21m
-  - 🧠 Starting from a low morning readiness of 41, you kept this Wednesday session strictly in check with work reps averaging 7:49/km and heart rate capped at 146 bpm (max 152 bpm), safely below the easy aerobic ceiling. While the Performance Condition remained depressed throughout (-3 to -4), you allowed the pace to settle naturally, dropping from an initial 8:19/km down to 7:09/km on the final rep without any destabilizing cardiac drift. With an anaerobic training effect of only 0.8, the strides component offered minimal high-end neuromuscular punch, but keeping the overall load modest (61.6) was the appropriate call to preserve quality for Thursday.
+  - 🧠 The main set was a 39‑minute continuous block that gradually accelerated from an 8:19 /km pace to 7:09 /km, with HR rising from 123 bpm to 146 bpm and the average rep pace ending at 7:49 /km—exactly the easy‑to‑steady range you target for sub‑threshold work. The aerobic training effect of 2.4 and the “NO_ANAEROBIC_BENEFIT” label confirm the session stayed aerobic, which matches the low‑readiness (score 41, “Take It Easy”) context and the modest stamina drop from 100 % to 88 % (min 83 %). No compliance issue can be flagged because the prescription for this day was an easy run with strides/hills, and the data show you executed that as planned.
 
 ## Next Session
 - **Planned:** Thu, Dec 17 — 10k as 2×4K @ 5:38–5:42; 3min walk-jog ≤169bpm
