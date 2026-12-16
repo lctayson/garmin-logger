@@ -30,10 +30,10 @@ HM specific
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Modify today’s Thursday quality session (reduce volume/intensity) rather than skip it.  
+**Decision** – Given the low readiness score (43), low HRV (48 ms, 35 % of baseline) and only 6.5 h of sleep, treat today as a **recovery‑focused quality day**. Keep the Thursday VO₂‑max interval workout but **cut the volume in half** (e.g., 3 × the prescribed repeats) and stay in the “hard‑but‑controlled” effort zone.
 
-**Workout execution (as‑prescribed, trimmed)**  
-- **Warm‑up:** 12 min easy jog in Zone 2 (≈6:40
+**Workout execution (as‑planned, scaled)**  
+- **Warm‑up:** 10‑15 min easy jog in zone 6 (≈6:40–7:15 km) + 2‑3 ×
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
