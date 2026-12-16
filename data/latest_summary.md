@@ -30,10 +30,7 @@ HM specific
 
 ### 🧠 AI Coaching Guidance
 
-* **Decision:** Proceed with today’s scheduled Thursday VO2 quality session, but treat it with flexible pacing and a short leash. 
-* **Workout execution:** Specific dated intervals are not detailed in the schedule context, but per the bridge phase Thursday quality structure, execute a 10–15 min easy warm-up (6:40–7:15/km), your scheduled short VO2 intervals (~4:50–5:15/km target effort, allowing HR to rise toward 170–178 bpm late in reps) with full recovery jogs, and a 10 min easy cool-down.
-* **Readiness rationale:** Readiness is flagged low (43) driven by an impaired HRV status (35% factor, 7-day avg 43 ms) and modest sleep (6.48 hours, score 67), but systemic fatigue is low: recovery time is fully cleared (0 hours remaining) and acute load is conservative (ACWR 0.79, acute load 462 vs chronic 588). This looks more like acute autonomic stress or sleep deficit rather than structural overtraining, making the session viable if managed by effort.
-* **In-session guardrails:** Account for early-morning Malolos heat (28–33°C); focus strictly on RPE and target HR (~170–178 bpm late) rather than forcing split paces. If the warm-up feels unusually heavy, HR spikes uncontrollably before target paces are met, or you cannot hit zone without excessive strain, pull the plug on intervals and convert the day to a 30–40 minute easy aerobic run (<=155 bpm).
+- **Decision:** Proceed with today’s Thursday quality session, but **scale back** – drop one interval (or shorten each
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 

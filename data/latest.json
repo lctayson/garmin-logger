@@ -78,7 +78,8 @@
       "light": 4.77,
       "rem": 0.35,
       "awake": 0.37
-    }
+    },
+    "total_steps": 17
   },
   "training_status": {
     "status": "Strained 4",
