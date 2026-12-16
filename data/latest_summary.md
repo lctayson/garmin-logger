@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.4 · anaerobic 0.8
   - MS: 5.06k @ 7:49 137bpm 0.77m 165spm 284ms 7.9cm 229w
   - Readiness 41 → 31 (Take It Easy) · Recovery 14h 21m
-  - 🧠 The 39 min main set stayed firmly in the easy‑aerobic zone (average rep pace ≈ 7:49 /km, HR ≈ 123–146 bpm), with a modest upward drift in heart rate and a slight pace improvement in the final rep (7:09 /km). The aerobic training effect (2.4 AEROBIC_BASE) and negligible anaerobic contribution confirm the session behaved as a recovery/easy day, matching Wednesday’s prescribed easy run + strides‑/hill work. With a low readiness score (41) and a modest load (≈62 AU), the low‑intensity effort was appropriate and did not add undue stress. No red flags appear for the current bridge phase.
+  - 🧠 The six‑rep main set lasted 39:32 and averaged 7:49 /km (range 8:19–7:09 /km) with heart rates climbing from 123 bpm to 146 bpm, keeping the entire effort within the recovery/easy aerobic zone rather than providing any VO2‑max stimulus (anaerobic training effect 0.8, “NO ANAEROBIC BENEFIT”). Given the Wednesday prescription of an easy run plus optional strides/hills, the pace and HR profile are on target, and the modest drop in stamina to 88 % (minimum 83 %) reflects normal fatigue rather than excessive load. Despite a low morning readiness score (41, “Low”) the session stayed well within the prescribed easy intensity, so no additional recovery action is required beyond the “Take It Easy” guidance.
 
 ## Next Session
 - **Planned:** Thu, Dec 17 — 10k as 2×4K @ 5:38–5:42; 3min walk-jog ≤169bpm
