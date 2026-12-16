@@ -46,12 +46,12 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "- **Decision:** Proceed with today’s Thursday quality session, but **scale back** – drop one interval (or shorten each",
+    "ai_analysis": "**Decision** – Readiness is “Low” (score 43) driven by short sleep (≈6½ h) and depressed HRV (48",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "health": {
-    "steps": 17
+    "steps": 53
   },
   "sleep": {
     "deep_h": 1.37,
@@ -905,7 +905,7 @@
       [
         "2026-12-17",
         54,
-        0,
+        2,
         71,
         17
       ]

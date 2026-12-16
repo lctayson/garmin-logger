@@ -30,7 +30,7 @@ HM specific
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s Thursday quality session, but **scale back** – drop one interval (or shorten each
+**Decision** – Readiness is “Low” (score 43) driven by short sleep (≈6½ h) and depressed HRV (48
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
