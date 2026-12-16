@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.4 · anaerobic 0.8
   - MS: 5.06k @ 7:49 137bpm 0.77m 165spm 284ms 7.9cm 229w
   - Readiness 41 → 31 (Take It Easy) · Recovery 14h 21m
-  - 🧠 The six‑rep main set lasted 39 min 32 s, with paces slipping from 8:19/km to 7:09/km (average 7:49/km), which sits comfortably in the easy‑aerobic range rather than the sub‑threshold target (≈5:20‑5:35/km). Heart‑rate rose from 123 bpm to 146 bpm across the reps, staying within the easy zone (~145‑155 bpm) and never nearing LTHR. Given the low morning readiness score (41 – Low) and the modest aerobic training effect (AEROBIC_BASE 2.4, no anaerobic benefit), the session’s intensity was appropriate and there are no compliance concerns.
+  - 🧠 The main set was six reps totaling 39:32, with pace dropping from 8:19 to 7:09 km⁻¹ and heart rate rising from 123 to 146 bpm, showing a clear negative‑split pattern that fits a Wednesday easy run with hill work. The average rep pace of 7:49 km⁻¹ is slower than the easy‑aerobic zone (6:40‑7:15 km⁻¹), which is expected given the added hill effort rather
 
 ## Next Session
 - **Planned:** Thu, Dec 17 — 10k as 2×4K @ 5:38–5:42; 3min walk-jog ≤169bpm
