@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.4 · anaerobic 0.8
   - MS: 5.06k @ 7:49 137bpm 0.77m 165spm 284ms 7.9cm 229w
   - Readiness 41 → 31 (Take It Easy) · Recovery 14h 21m
-  - 🧠 The six‑rep main set (39 min 32 s) stayed in the easy‑aerobic zone, with paces drifting from 8:19 /km down to 7:09 /km and average HR climbing from 123 bpm to 146 bpm, matching the intended low‑intensity Wednesday run plus strides/hills. The training‑effect output (AEROBIC_BASE 2.4, ANAEROBIC 0.8) confirms only aerobic maintenance and no meaningful anaerobic stimulus, which is appropriate for this session. With a morning readiness score of 41 (Low) and a post‑run drop to 31, the easy effort was a sensible choice and does not indicate excess fatigue.
+  - 🧠 The six work‑reps (39 min 32 s total) drifted from an 8:19 /km start to a 7:09 /km finish, with average rep pace 7:49 /km and a steady HR rise from 123 bpm to 146 bpm, indicating a gradual pick‑up rather than a drop in effort. Because the session was an easy run + strides/hills, those paces sit well within the “easy aerobic” zone (≈6:40–7:15 /km) and the modest anaerobic training effect (0.8, “NO_ANAEROBIC_BENEFIT”) is expected. Given a low morning readiness score (41, “Take It Easy”) and a short recovery window, the easy intensity was appropriate and no red flags appear.
 
 ## Next Session
 - **Planned:** Thu, Dec 17 — 10k as 2×4K @ 5:38–5:42; 3min walk-jog ≤169bpm
