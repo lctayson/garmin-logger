@@ -30,7 +30,10 @@ HM specific
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Readiness is “Low” (score 43) driven by short sleep (≈6½ h) and depressed HRV (48
+**Decision** – Modify today’s Thursday quality session (reduce volume/intensity) rather than skip it.  
+
+**Workout execution (as‑prescribed, trimmed)**  
+- **Warm‑up:** 12 min easy jog in Zone 2 (≈6:40
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 

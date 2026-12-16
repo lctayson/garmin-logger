@@ -46,7 +46,7 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "**Decision** – Readiness is “Low” (score 43) driven by short sleep (≈6½ h) and depressed HRV (48",
+    "ai_analysis": "**Decision** – Modify today’s Thursday quality session (reduce volume/intensity) rather than skip it.  \n\n**Workout execution (as‑prescribed, trimmed)**  \n- **Warm‑up:** 12 min easy jog in Zone 2 (≈6:40",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
