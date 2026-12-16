@@ -21,39 +21,31 @@
 - ⚠️ **Limiter:** Hrv (35%)
 - **Also soft:** Sleep Score, Stress History, Sleep History
 
-## Today's Session
-- **Planned:** Thu, Dec 17 — 10k as 2×4K @ 5:38–5:42; 3min walk-jog ≤169bpm
-HM specific
+## Today's Workout
+
+- **Malolos - W13: 2x4K HM-pace** — 11.05km · 1:09:21 · 6:16/km · HR 154/171 max
+  - Impact load: 14.3 km
+  - TE: Threshold (High Aerobic) · aerobic 4.5 · anaerobic 0.4
+  - MS: 6.00k @ 5:39 165bpm 0.99m 179spm 249ms 8.2cm 306w
+  - Readiness 43 → 1 (Focus On Recovery) · Recovery 2d 0h
+  - 🧠 The two 4‑km reps were run at 5:38–5:40 km⁻¹ (average 5:39), placing them just outside the prescribed sub‑threshold range (5:20–5:35) but well within the sub‑threshold HR zone (162–167 bpm, time‑weighted 165 bpm). Stamina fell from 100 % to 55 % during the session, reflecting the expected fatigue from two near‑threshold efforts and aligning with the low morning readiness score (43 / Low). Overall, the work block met the intended sub‑threshold intensity, though the modest pace drift suggests a slight ease that may be prudent given today’s limited recovery capacity.
+
+## Next Session
+- **Planned:** Fri, Dec 18 — REST + Core
 - **Recommendation:** Proceed as planned
-- **Reason:** ongoing sleep debt (7-day average 6.0h), 6/7 nights below need.
+- **Reason:** running tolerance is high (87.2%); ongoing sleep debt (7-day average 6.0h), 6/7 nights below need.
 - **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
-
-### 🧠 AI Coaching Guidance
-
-**Decision** – Given the low readiness score (43), low HRV (48 ms, 35 % of baseline) and only 6.5 h of sleep, treat today as a **recovery‑focused quality day**. Keep the Thursday VO₂‑max interval workout but **cut the volume in half** (e.g., 3 × the prescribed repeats) and stay in the “hard‑but‑controlled” effort zone.
-
-**Workout execution (as‑planned, scaled)**  
-- **Warm‑up:** 10‑15 min easy jog in zone 6 (≈6:40–7:15 km) + 2‑3 ×
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
-## Latest Activity
-
-_Most recent activity (2026-12-16):_
-- **Malolos - Run + Strides/Hills** — 6.05km · 48:01 · 7:56/km · HR 137/152 max
-  - Impact load: 6.5 km
-  - TE: Aerobic Base · aerobic 2.4 · anaerobic 0.8
-  - MS: 5.06k @ 7:49 137bpm 0.77m 165spm 284ms 7.9cm 229w
-  - 🧠 The main set was six reps totaling 39:32, with pace dropping from 8:19 to 7:09 km⁻¹ and heart rate rising from 123 to 146 bpm, showing a clear negative‑split pattern that fits a Wednesday easy run with hill work. The average rep pace of 7:49 km⁻¹ is slower than the easy‑aerobic zone (6:40‑7:15 km⁻¹), which is expected given the added hill effort rather
-
 ## Load & Trends
 
-- ⚠️ **ACWR:** 0.7 (Low) — acute 462 / chronic 588 (chronic range 470.4–882)
-- **7-day volume:** 35.13km vs 28-day avg 38.9km (-10%)
-- **Running tolerance:** 65.6% (Medium) — 35.1km of 66.3km weekly cap
-- **Impact load:** 43.5 km
+- **ACWR:** 1.1 (Optimal) — acute 764 / chronic 642 (chronic range 513.6–963)
+- **7-day volume:** 46.18km vs 28-day avg 41.7km (+11%)
+- ⚠️ **Running tolerance:** 87.2% (High) — 46.2km of 66.3km weekly cap
+- **Impact load:** 57.8 km
 - **Aerobic Low:** 1118.2 (target 604–1148 — in range)
-- **Aerobic High:** 1047.3 (target 918–1462 — in range)
+- **Aerobic High:** 1279.1 (target 918–1462 — in range)
 - ⚠️ **Anaerobic:** 0 (target 217–544 — -217 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
 - ⚠️ **Sleep (7d avg):** 5h59, 6/7 nights below need, trending up
@@ -64,7 +56,7 @@ _Most recent activity (2026-12-16):_
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| T | Rest | — | — |
+| T | W13: 2x4K HM-pace | 11.1k · 1:09:21 | 237 |
 | W | Run + Strides/Hills | 6k · 48:01 | 62 |
 | T | 4x5min Thr | 7k · 47:25 | 130 |
 | M | Rest | — | — |
@@ -74,14 +66,14 @@ _Most recent activity (2026-12-16):_
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 4 | 35.13 km | 4:16:07 | 410.4 |
+| 5 | 46.18 km | 5:25:28 | 647.6 |
 
 ## Recent 4 Weeks
-_Average weekly running: 38.9 km_
+_Average weekly running: 41.7 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Dec 11–17 | 35.13 km | — | 410.4 |
+| Dec 11–17 | 46.18 km | — | 647.6 |
 | Dec 4–10 | 45.61 km | 49 min | 677 |
 | Nov 27–Dec 3 | 34.68 km | 26 min | 679 |
 | Nov 20–26 | 40.19 km | 46 min | 476.8 |
