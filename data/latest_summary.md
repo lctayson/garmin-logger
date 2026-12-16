@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.4 · anaerobic 0.8
   - MS: 5.06k @ 7:49 137bpm 0.77m 165spm 284ms 7.9cm 229w
   - Readiness 41 → 31 (Take It Easy) · Recovery 14h 21m
-  - 🧠 The six‑rep main set lasted 39:32 with paces slipping from an initial 8:19 /km down to a fast 7:09 /km, averaging 7:49 /km, while average heart rate rose steadily from 123 bpm to 146 bpm across the reps. The session delivered a modest aerobic stimulus (Aerobic 2.4) with virtually no anaerobic benefit and stamina fell from 100 % to 88 % (minimum 83 %). Given your low morning readiness score (41) and the post‑run drop to 31, the observed load (≈62) and limited recovery time (≈0.5 h) suggest the workout was appropriately taxing for the day’s condition.
+  - 🧠 The six‑rep main set lasted 39 min 32 s at an average pace of 7:49 /km, with the fastest rep (7:09) still well within the easy‑aerobic range (6:40‑7:15) and heart rates rising from 123 bpm to 146 bpm—far below your LTHR of 171 bpm—so the session behaved as a typical Wednesday easy run plus brief faster effort. The aerobic training effect of 2.4 and the “NO ANAEROBIC BENEFIT” label match the low‑intensity prescription, and the modest stamina dip (100 → 88 %, min 83 %) is expected for a sub‑threshold effort of this length. Given the morning readiness score of 41 (Low) and the post‑exercise drop to 31, the workout stayed comfortably easy and did not add undue stress. No compliance concerns appear; the session aligns with the current bridge‑phase plan.
 
 ## Next Session
 - **Planned:** Thu, Dec 17 — 10k as 2×4K @ 5:38–5:42; 3min walk-jog ≤169bpm
