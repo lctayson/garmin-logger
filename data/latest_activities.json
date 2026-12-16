@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The six‑rep main set stayed in an easy‑aerobic range, averaging 7:49 /km (HR 123‑146 bpm) and finishing with a faster 7:09 /km segment, which matches the intended “run + strides/hills” format rather than a sub‑threshold or VO2max effort. The modest upward drift in HR alongside the pace improvement suggests the short hill/stride bursts provided a gentle stimulus without overreaching, consistent with the “NO_ANAEROBIC_BENEFIT” label. With a morning readiness score of 41 (Low) and only 0.5 h of recovery remaining, the post‑run drop to 31 reflects the session consuming most of your available recovery, so taking it easy tomorrow aligns with the current low‑readiness state. No compliance issues appear; the workout was executed as prescribed.",
+      "ai_analysis": "The 6‑rep main set totaled 39:32 and showed a clear progressive pace drop from 8:19 to 7:09 min/km, with average rep HR climbing from 123 bpm to 146 bpm, which aligns with an easy‑aerobic effort that gradually nudged into the upper easy zone (HR stayed well below LTHR 171). The aerobic training effect of 2.4 and the “NO ANAEROBIC BENEFIT” label confirm the session delivered the intended low‑intensity stimulus without any VO₂‑max or threshold load. Stamina fell from 100 % to 88 % (min 83 %) and the post‑run readiness snapshot fell to 31, but given the low morning score (41) and the modest load (≈62 AU), this dip is consistent with a low‑readiness day rather than an overreaching signal. No risk factors (e.g., missing VO₂ stimulus or excessive HR spikes) appeared; the workout was executed as expected for a recovery‑oriented run with strides/hills at the end.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
