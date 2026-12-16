@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The 6‑rep main set (39:32 total) progressed from an 8:19 /km pace at 123 bpm to a 7:09 /km pace at 146 bpm, staying firmly within the easy‑aerobic zone (≈6:40‑7:45 /km, ≤155 bpm) and delivering the expected aerobic‑base stimulus (aerobic TE 2.4, anaerobic TE 0.8). Heart‑rate and pace drifted positively—each later rep was faster and slightly higher in HR—indicating a gradual increase in effort rather than a flat, sub‑threshold stimulus. With a morning readiness score of 41 (Low) and stamina falling from 100 % to 88 % (min 83 %), the light, progressive work was appropriate for today’s “run + strides/hills” in the bridge phase. No anaerobic or threshold load was present, which matches the session’s easy‑run intent.",
+      "ai_analysis": "The six‑rep main set (39 min 32 s) progressed from an 8:19 /km pace with 123 bpm HR to a 7:09 /km pace with 146 bpm HR, staying well below sub‑threshold (≈5:30 /km, 158‑168 bpm) and never reaching VO2‑max intensity. The aerobic training effect (2.4 AEROBIC_BASE) and the “NO ANAEROBIC BENEFIT” label confirm the session behaved as a steady‑state effort, which is appropriate for a bridge‑phase easy run with strides/hills. With a morning readiness score of 41 (Low) you did not add excessive load (overall load = 61.6, moderate) but the upward drift in pace and HR suggests you were pushing toward the upper easy/steady zone; keep the effort comfortably in the easy aerobic range when readiness is low.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
