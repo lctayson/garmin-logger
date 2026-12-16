@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The 6‑rep main set totaled 39:32 and showed a clear progressive pace drop from 8:19 to 7:09 min/km, with average rep HR climbing from 123 bpm to 146 bpm, which aligns with an easy‑aerobic effort that gradually nudged into the upper easy zone (HR stayed well below LTHR 171). The aerobic training effect of 2.4 and the “NO ANAEROBIC BENEFIT” label confirm the session delivered the intended low‑intensity stimulus without any VO₂‑max or threshold load. Stamina fell from 100 % to 88 % (min 83 %) and the post‑run readiness snapshot fell to 31, but given the low morning score (41) and the modest load (≈62 AU), this dip is consistent with a low‑readiness day rather than an overreaching signal. No risk factors (e.g., missing VO₂ stimulus or excessive HR spikes) appeared; the workout was executed as expected for a recovery‑oriented run with strides/hills at the end.",
+      "ai_analysis": "The 6‑rep main set (39:32 total) progressed from an 8:19 /km pace at 123 bpm to a 7:09 /km pace at 146 bpm, staying firmly within the easy‑aerobic zone (≈6:40‑7:45 /km, ≤155 bpm) and delivering the expected aerobic‑base stimulus (aerobic TE 2.4, anaerobic TE 0.8). Heart‑rate and pace drifted positively—each later rep was faster and slightly higher in HR—indicating a gradual increase in effort rather than a flat, sub‑threshold stimulus. With a morning readiness score of 41 (Low) and stamina falling from 100 % to 88 % (min 83 %), the light, progressive work was appropriate for today’s “run + strides/hills” in the bridge phase. No anaerobic or threshold load was present, which matches the session’s easy‑run intent.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
