@@ -28,7 +28,7 @@
   - TE: Threshold (High Aerobic) · aerobic 4.5 · anaerobic 0.4
   - MS: 8.00k @ 5:41 162bpm 0.99m 178spm 250ms 8.2cm 306w
   - Readiness 43 → 1 (Focus On Recovery) · Recovery 2d 0h
-  - 🧠 The four 4‑km reps came in at 5:38 – 5:46 /km (average 5:40 /km), which matches the prescribed half‑marathon‑pace target for this “2×4K HM‑pace” workout. Across the reps the pace drifted upward by roughly 3 % and average heart‑rate hovered around 162 bpm, with a peak of 167 bpm in the second interval
+  - 🧠 The four 4‑km reps averaged 5:40 /km (range 5:38–5:46), keeping you within the sub‑threshold/early‑threshold window that matches the HM‑pace target for a sub‑1:58 goal, and the time‑weighted HR of 162 bpm sits comfortably in the 158‑168 bpm sub‑threshold zone. Rep 2 spiked to 167 bpm while rep 3 dropped to 150 bpm, suggesting a brief pacing dip rather than a systematic drift; overall the interval drift is minimal and the lactate‑threshold training effect (aerobic 4.5, anaerobic ≈0) reflects the intended stimulus. Even though your morning readiness score was low (43 / Low), the session still delivered the expected threshold load without obvious over‑reaching signs.
 
 ## Next Session
 - **Planned:** Fri, Dec 18 — REST + Core
