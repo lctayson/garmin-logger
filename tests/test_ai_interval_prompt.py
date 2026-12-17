@@ -74,3 +74,16 @@ def test_readiness_coaching_prompt_requires_executable_plan_specific_guidance():
     assert "HRV vs baseline/balanced band" in prompt
     assert "concrete fallback" in prompt
     assert "do not invent missing prescriptions" in prompt
+
+def test_main_set_summary_combines_mixed_distance_work_groups():
+    activity = _activity()
+    activity["splits"]["data"] = [
+        ["ACTIVE", "5:30", "5:30", 155, 3],
+        ["ACTIVE", "16:30", "5:30", 160, 5],
+        ["ACTIVE", "5:35", "5:35", 162, 7],
+        ["ACTIVE", "16:20", "5:26", 166, 9],
+    ]
+    result = _main_set_summary(activity)
+    assert result["work_reps"] == 4
+    assert result["total_work_duration"] == "43:55"
+    assert result["rep_avg_hr"] == [155, 160, 162, 166]
