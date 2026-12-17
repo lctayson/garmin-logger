@@ -28,7 +28,7 @@
   - TE: Threshold (High Aerobic) · aerobic 4.5 · anaerobic 0.4
   - MS: 8.00k @ 5:41 162bpm 0.99m 178spm 250ms 8.2cm 306w
   - Readiness 43 → 1 (Focus On Recovery) · Recovery 2d 0h
-  - 🧠 The four 4‑km reps averaged 5:40 /km (range 5:38–5:46) with HRs of 162, 167, 150, 160 bpm, so the work stayed in the upper sub‑threshold/threshold zone but showed an 8‑second pace drift and a notable HR dip in the third rep, suggesting a brief lapse in effort consistency. The lactate‑threshold training effect is high (4.5 aerobic, 0.4 anaerobic) and the stamina metric fell to a low of 55 % during the set, indicating a solid threshold stimulus despite the low‑readiness score of 43. Because the session was prescribed as “2 × 4 km HM‑pace,” the achieved paces are essentially on target for a half‑marathon effort in the current bridge phase, delivering the intended threshold work without the expected anaerobic load.
+  - 🧠 The four 4‑km reps averaged 5:40 /km, a few seconds slower than the prescribed sub‑threshold range (≈5:20‑5:35 /km), so the intensity was a touch below target despite HR staying roughly within the sub‑threshold zone (162 bpm avg, 158‑168 bpm target). The third rep’s HR dropped to 150 bpm while its pace slowed to 5:46 /km, suggesting a brief dip in effort or heat‑related cardiac cost between intervals. Training‑effect data shows a strong lactate‑threshold stimulus but negligible anaerobic load, consistent with the session’s design. With a morning readiness score of 43 (Low) and a “Take It Easy” feedback, the modest under‑pacing aligns with the recommendation to conserve load today.
 
 ## Next Session
 - **Planned:** Fri, Dec 18 — REST + Core
