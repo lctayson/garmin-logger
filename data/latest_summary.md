@@ -28,7 +28,7 @@
   - TE: Threshold (High Aerobic) · aerobic 4.5 · anaerobic 0.4
   - MS: 6.00k @ 5:39 165bpm 0.99m 179spm 249ms 8.2cm 306w
   - Readiness 43 → 1 (Focus On Recovery) · Recovery 2d 0h
-  - 🧠 The two 4‑km reps were run at 5:38 /km and 5:40 /km with HR climbing from 162 to 167 bpm, so the effort stayed in the sub‑threshold range rather than the intended half‑marathon pace (~5:35 /km) and produced no measurable anaerobic benefit. A steep stamina drop to 55 % and a time‑weighted HR of 165 bpm together suggest the low morning readiness (score 43, “Low”) limited the intensity, reflected in the slight pace drift and rising heart rate on the second rep. Given the bridge phase’s need for genuine VO2‑max stimulus, this session should be complemented with a higher‑intensity interval workout later in the week.
+  - 🧠 The two 4‑km reps came in at 5:38 /km and 5:40 /km with average HRs of 162 bpm and 167 bpm, landing solidly inside the sub‑threshold HR window (≈158‑168 bpm) but a few seconds slower than the ideal 5:20‑5:35 /km pace for your current half‑marathon target. The training‑effect profile confirms a strong lactate‑threshold stimulus (aerobic 4.5, anaerobic ≈0.4) and no meaningful VO₂max load, which aligns with the Tuesday sub‑threshold purpose but keeps the known risk of insufficient anaerobic development in check. Given the low morning readiness score (43, “Low”) and the stamina drop from 100 % to 55 % during the set, the effort was high relative to your recovery state, so a lighter session may be warranted
 
 ## Next Session
 - **Planned:** Fri, Dec 18 — REST + Core
