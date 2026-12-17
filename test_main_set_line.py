@@ -124,3 +124,18 @@ def test_main_set_labels_stride_length_separately_from_vertical_oscillation():
     assert "SL 0.85m" in line
     assert "VO 8.2cm" in line
 
+
+def test_mixed_distance_main_set_combines_reps_across_step_groups():
+    act = activity([
+        row("ACTIVE", "5:30", 155, 1.00, step_index=3),
+        row("RECOVERY", "1:00", 140, 0.15, step_index=4),
+        row("ACTIVE", "16:30", 160, 3.00, step_index=5),
+        row("RECOVERY", "2:00", 145, 0.30, step_index=6),
+        row("ACTIVE", "5:35", 162, 1.00, step_index=7),
+        row("RECOVERY", "1:00", 146, 0.15, step_index=8),
+        row("ACTIVE", "16:20", 166, 3.00, step_index=9),
+    ])
+    line = _main_set_line(act)
+    assert line is not None
+    assert line.startswith("  - MS: 8.00k @")
+    assert "160bpm" in line
