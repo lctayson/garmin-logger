@@ -182,7 +182,24 @@ def _main_set_line(act: dict[str, Any]) -> str | None:
             total += secs or 0
         return total
 
-    main_rows = groups[max(groups, key=lambda k: group_duration(groups[k]))]
+    # Garmin can assign separate step indexes to mixed-distance work reps
+    # (e.g. 2 x (1k + 3k)). Include the longest work group and any other
+    # substantial group; reject short stride clusters by duration and volume.
+    primary_key = max(groups, key=lambda k: group_duration(groups[k]))
+    primary_rows = groups[primary_key]
+    primary_duration = group_duration(primary_rows)
+    main_rows = list(primary_rows)
+    for key, group_rows in groups.items():
+        if key == primary_key:
+            continue
+        durations = [
+            _parse_time_seconds(row[col["time"]]) if col["time"] < len(row) else None
+            for row in group_rows
+        ]
+        valid_durations = [seconds for seconds in durations if seconds is not None]
+        group_total = group_duration(group_rows)
+        if valid_durations and min(valid_durations) >= 60 and group_total >= primary_duration * 0.25:
+            main_rows.extend(group_rows)
 
     total_time = 0.0
     total_distance = 0.0
