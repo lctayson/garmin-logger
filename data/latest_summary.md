@@ -26,9 +26,9 @@
 - **Malolos - W13: 2x4K HM-pace** — 11.05km · 1:09:21 · 6:16/km · HR 154/171 max
   - Impact load: 14.3 km
   - TE: Threshold (High Aerobic) · aerobic 4.5 · anaerobic 0.4
-  - MS: 6.00k @ 5:39 165bpm 0.99m 179spm 249ms 8.2cm 306w
+  - MS: 8.00k @ 5:41 162bpm 0.99m 178spm 250ms 8.2cm 306w
   - Readiness 43 → 1 (Focus On Recovery) · Recovery 2d 0h
-  - 🧠 The two 4‑km reps were run at an average pace of 5:39 /km (5:38 and 5:40), a few seconds slower than the intended half‑marathon sub‑threshold range of ≈5:20‑5:35 /km, and the time‑weighted HR of 165 bpm stayed within the sub‑threshold zone (≈158‑168 bpm). The modest pace drift (+~2 %) and the lack of anaerobic contribution (training‑effect anaerobic ≈0.4) are consistent with a pure threshold stimulus, but the slight slowdown suggests you may need a sharper pacing cue to hit true HM‑pace. Your low morning readiness score (43 / Low) did not appear to impair execution, as the work block was still completed with appropriate intensity. For the next “2 × 4 km HM‑pace” session, aim to tighten each rep by 3‑5 seconds to align with the targeted sub‑threshold speed.
+  - 🧠 The main set comprised four ~4 km repetitions at
 
 ## Next Session
 - **Planned:** Fri, Dec 18 — REST + Core
