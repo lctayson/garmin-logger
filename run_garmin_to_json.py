@@ -146,7 +146,17 @@ def _add_interval_drift(activity):
     # the group with the greatest total duration favors the main quality
     # reps over a shorter warm-up-stride cluster when both are present.
     candidate = max(groups, key=lambda g: sum(_split_duration_seconds(s) or 0 for s in g))
-    work = [s for s in candidate if s.get("avg_pace") is not None and s.get("avg_hr") is not None]
+    candidate_duration = sum(_split_duration_seconds(s) or 0 for s in candidate)
+    work = list(candidate)
+    for group in groups:
+        if group is candidate:
+            continue
+        durations = [_split_duration_seconds(s) for s in group]
+        valid_durations = [seconds for seconds in durations if seconds is not None]
+        group_duration = sum(valid_durations)
+        if valid_durations and min(valid_durations) >= 60 and group_duration >= candidate_duration * 0.25:
+            work.extend(group)
+    work = [s for s in work if s.get("avg_pace") is not None and s.get("avg_hr") is not None]
 
     if len(work) < 2:
         return activity
