@@ -109,7 +109,7 @@
       "rem": 0.35,
       "awake": 0.37
     },
-    "total_steps": 13203
+    "total_steps": 13322
   },
   "training_status": {
     "status": "Strained 4",
@@ -943,7 +943,7 @@
     {
       "date": "2026-12-17",
       "charged": 54,
-      "drained": 21,
+      "drained": 22,
       "high": 71,
       "low": 17
     }
