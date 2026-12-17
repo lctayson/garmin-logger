@@ -298,7 +298,16 @@ def _main_set_summary(activity):
     if not groups:
         return None
 
-    work_rows = max(groups.values(), key=lambda group: sum(duration(row) for row in group))
+    primary = max(groups.values(), key=lambda group: sum(duration(row) for row in group))
+    primary_duration = sum(duration(row) for row in primary)
+    work_rows = list(primary)
+    for group in groups.values():
+        if group is primary:
+            continue
+        group_durations = [duration(row) for row in group]
+        group_total = sum(group_durations)
+        if group_durations and min(group_durations) >= 60 and group_total >= primary_duration * 0.25:
+            work_rows.extend(group)
     reps = []
     for row in work_rows:
         pace = cell(row, "avg_pace")
