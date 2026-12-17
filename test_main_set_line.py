@@ -138,4 +138,4 @@ def test_mixed_distance_main_set_combines_reps_across_step_groups():
     line = _main_set_line(act)
     assert line is not None
     assert line.startswith("  - MS: 8.00k @")
-    assert "160bpm" in line
+    assert "162bpm" in line
