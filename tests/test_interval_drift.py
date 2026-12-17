@@ -127,3 +127,20 @@ def test_workout_step_index_prefers_larger_total_duration_group():
     drift = activity["interval_drift"]
     assert drift["work_reps"] == 2
     assert drift["hr_delta_bpm"] == 7.0  # 162 - 155, the threshold reps
+def test_interval_drift_combines_mixed_distance_work_groups():
+    activity = {
+        "type": "running",
+        "activity_splits": [
+            split("ACTIVE", 330, "5:30", 155, 300, step_index=3),
+            split("RECOVERY", 60, "10:00", 140, 180, step_index=4),
+            split("ACTIVE", 990, "5:30", 160, 305, step_index=5),
+            split("RECOVERY", 120, "10:00", 145, 180, step_index=6),
+            split("ACTIVE", 335, "5:35", 162, 310, step_index=7),
+            split("RECOVERY", 60, "10:00", 146, 180, step_index=8),
+            split("ACTIVE", 980, "5:26", 166, 315, step_index=9),
+        ],
+    }
+    _add_interval_drift(activity)
+    drift = activity["interval_drift"]
+    assert drift["work_reps"] == 4
+    assert drift["hr_delta_bpm"] == 11.0
