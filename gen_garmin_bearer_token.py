@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Get a Bearer token for Postman by logging into Garmin Connect.
-Saved to -> C:\Users\Onin\.garminconnect
+Saved to -> C Users Onin .garminconnectlc
 
 Tries the saved session first (silent). If there's none yet, or it's
 expired, prompts for email/password (and an MFA code if your account
@@ -35,7 +35,7 @@ except (GarminConnectAuthenticationError, GarminConnectConnectionError):
 
     while True:
         email = os.getenv("GARMIN_EMAIL") or input("Garmin email: ").strip()
-        password = os.getenv("GARMIN_PASSWORD") or getpass("Garmin password: ")
+        password = os.getenv("GARMIN_PASSWORD") or input("Garmin password: ")
 
         try:
             api = Garmin(
