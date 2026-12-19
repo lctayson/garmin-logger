@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.4 · anaerobic 0
   - MS: 15.03k @ 7:28 145bpm 0.80m 167spm 280ms 8.0cm 236w
   - Readiness 18 → 1 (Focus On Recovery) · Recovery 1d 4h 5m
-  - 🧠 The 15‑rep main set averaged 7 min 29 s/km (range 7 : 20‑7 : 43) with a time‑weighted HR of 145 bpm, staying well within your easy‑aerobic zone (≈6 : 40‑7 : 15/km, 145‑155 bpm) rather than the sub‑threshold target (5 : 20‑5 : 35/km, 158‑168 bpm). Your HR progression across reps (129 → 151 bpm) shows a modest upward drift, but the final pace of 7 : 20 still reflects an easy effort, matching the prescribed Saturday long‑run style. Morning readiness was “Poor” (score 18) with low sleep (57) and limited recovery hours (0.7 h), which likely contributed to the overall low intensity and the modest HR elevation. No anaerobic stimulus was present, as expected for a bridge‑phase easy run.
+  - 🧠 The 15‑minute work block stayed firmly in the easy‑aerobic zone, averaging 7:29 /km (range 7:20–7:43) with heart rates climbing from 129 bpm to 151 bpm—well below your LTHR of 171 bpm and matching the intended Saturday long‑run intensity. Your training‑effect scores (aerobic 3.4, anaerobic 0) and the modest load of 122 also confirm the session was an appropriate volume‑only effort. However, the morning readiness score of 18 (poor) combined with only 0.7 h of recovery and a sleep score of 57 suggest you entered the run with limited recovery reserves, which likely contributed to the gradual HR rise. Consider prioritizing extra sleep or a recovery day before the next long run to avoid compounding fatigue.
 
 ## Next Session
 - **Planned:** Mon, Dec 21 — Strength A - Lite
