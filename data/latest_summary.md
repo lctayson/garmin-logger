@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0
   - MS: 6.02k @ 7:32 135bpm 0.79m 169spm 277ms 7.8cm 236w
   - Readiness 1 → 1 (Focus On Recovery) · Recovery 18h 58m
-  - 🧠 The six‑rep main set held a steady slowdown from 8:11 /km to 7:19 /km, ending at an average pace of 7:33 /km with a time‑weighted HR of 135 bpm—squarely in the recovery zone and well below the easy aerobic HR range (≈145–155 bpm). Stamina dropped from 99 % to 87 % and the training‑effect score stayed at “AEROBIC_BASE” (2.6) with zero anaerobic contribution, matching the prescribed low‑load effort for a bridge‑phase easy run. With a readiness score of 1 (poor) driven by very low sleep (34) and a modest load of 57.8, the session was appropriately easy and did not add undue stress. No execution issues appear; the run simply reflected the athlete’s limited recovery capacity today.
+  - 🧠 The 6‑rep main set stayed solidly in the easy‑aerobic zone (pacing from 8:11 → 7:19 min/km and HR climbing from 122 → 142 bpm), matching the Wednesday easy‑run prescription and producing the expected AEROBIC_BASE training effect of 2.6. The gradual pace improvement alongside a modest HR rise reflects a normal positive drift for an easy effort rather than a missed intensity target. Stamina dipped from 99 % to 87 % and the readiness score was “Poor” (sleep score 34), but the workout itself was executed as intended given the current fatigue level.
 
 ## Next Session
 - **Planned:** Sun, Dec 20 — 8k EZ @ 6:50–7:20 ≤150bpm w/ 6-8x10s hills
