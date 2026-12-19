@@ -657,7 +657,7 @@
         ]
       },
       "lap_count": 16,
-      "ai_analysis": "The 15‑minute work block stayed firmly in the easy‑aerobic zone, averaging 7:29 /km (range 7:20–7:43) with heart rates climbing from 129 bpm to 151 bpm—well below your LTHR of 171 bpm and matching the intended Saturday long‑run intensity. Your training‑effect scores (aerobic 3.4, anaerobic 0) and the modest load of 122 also confirm the session was an appropriate volume‑only effort. However, the morning readiness score of 18 (poor) combined with only 0.7 h of recovery and a sleep score of 57 suggest you entered the run with limited recovery reserves, which likely contributed to the gradual HR rise. Consider prioritizing extra sleep or a recovery day before the next long run to avoid compounding fatigue.",
+      "ai_analysis": "The 15 km main set was run at an average pace of 7 : 29 /km (range 7 : 20‑7 : 43), keeping the time‑weighted HR at 145 bpm and rep HRs between 129 and 151 bpm—well within the recovery/easy aerobic zone and consistent with a Saturday long‑run rather than a sub‑threshold Tuesday session. Stamina fell from 100 % to 70 % and the body‑battery impact was –15, reflecting the expected load (121.8 AU) of a moderate‑distance run without any anaerobic contribution. Given the “Poor” morning readiness score (18) and limited sleep, the easy intensity was appropriate, but you may want to prioritize additional recovery or shorten the next long run if low readiness persists.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
