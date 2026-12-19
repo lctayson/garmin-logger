@@ -387,7 +387,7 @@
         ]
       },
       "lap_count": 7,
-      "ai_analysis": "The six‑rep main set showed a clear positive pace drift, moving from 8:11 /km in rep 1 to 7:19 /km in rep 6 while the average HR climbed from 122 bpm to 142 bpm, indicating a gradual increase in effort rather than a steady sub‑threshold load. With an average rep pace of 7:33 /km and HR hovering in the low‑mid 130 bpm range, the session fell squarely in the easy aerobic zone (≈6:40‑7:15 /km, ~145‑155 bpm) and delivered only an aerobic‑base training effect (2.6) and no anaerobic stimulus. Stamina dropped from 99 % to 87 % and the morning readiness was “Poor” (score 1) with a sleep score of 34, suggesting the low recovery may have limited the quality of even this easy work. For the bridge phase, prioritize recovery tonight and keep tomorrow’s run at easy aerobic intensity to rebuild stamina before the next sub‑threshold or VO2 session.",
+      "ai_analysis": "The six‑rep main set held a steady slowdown from 8:11 /km to 7:19 /km, ending at an average pace of 7:33 /km with a time‑weighted HR of 135 bpm—squarely in the recovery zone and well below the easy aerobic HR range (≈145–155 bpm). Stamina dropped from 99 % to 87 % and the training‑effect score stayed at “AEROBIC_BASE” (2.6) with zero anaerobic contribution, matching the prescribed low‑load effort for a bridge‑phase easy run. With a readiness score of 1 (poor) driven by very low sleep (34) and a modest load of 57.8, the session was appropriately easy and did not add undue stress. No execution issues appear; the run simply reflected the athlete’s limited recovery capacity today.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
