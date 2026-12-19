@@ -109,7 +109,14 @@
       "rem": 0.17,
       "awake": 0.6
     },
-    "total_steps": 9513
+    "total_steps": 9897,
+    "naps": [
+      {
+        "start": "2026-12-19T07:17:34",
+        "end": "2026-12-19T08:02:34",
+        "duration_min": 45.0
+      }
+    ]
   },
   "training_status": {
     "status": "Strained 4",
@@ -943,7 +950,7 @@
     {
       "date": "2026-12-19",
       "charged": 8,
-      "drained": 7,
+      "drained": 8,
       "high": 13,
       "low": 5
     }

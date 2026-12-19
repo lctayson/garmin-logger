@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0
   - MS: 6.02k @ 7:32 135bpm 0.79m 169spm 277ms 7.8cm 236w
   - Readiness 1 → 1 (Focus On Recovery) · Recovery 18h 58m
-  - 🧠 The six‑rep main set stayed firmly in the easy aerobic zone, moving from 8:11 /km to 7:19 /km while average heart rate climbed only from 122 bpm to 142 bpm—well below sub‑threshold intensity and consistent with a Wednesday easy‑run prescription, so compliance can’t be judged against a higher‑zone target. Stamina dipped from 99 % to 87 % and the training effect logged only aerobic benefit (AEROBIC_BASE 2.6, no anaerobic contribution), reflecting the modest load (57.8) and the athlete’s poor readiness score (1, “Focus On Recovery”) driven by very low sleep (34) and elevated acute load. Given the low readiness, the session’s modest intensity was appropriate, but the drop in stamina suggests additional recovery may be needed before the next quality day.
+  - 🧠 The six‑rep main set stayed firmly in the easy aerobic range (rep paces from 8:11 → 7:19 min/km and HR from 122 → 142 bpm), delivering a modest aerobic‑base stimulus (AEROBIC_BASE 2.6) with no anaerobic benefit. Pace drifted slightly faster across the reps while HR rose modestly, a normal progression for a continuous easy run rather than a sign of overload. Given a sleep score of 34 and a “Poor” readiness score (1), the session’s low load (load 57.8) aligns with the need to prioritize recovery today.
 
 ## Next Session
 - **Planned:** Sun, Dec 20 — 8k EZ @ 6:50–7:20 ≤150bpm w/ 6-8x10s hills
