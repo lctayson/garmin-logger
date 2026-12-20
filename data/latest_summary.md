@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.4 · anaerobic 0
   - MS: 15.03k @ 7:28 145bpm 0.80m 167spm 280ms 8.0cm 236w
   - Readiness 18 → 1 (Focus On Recovery) · Recovery 1d 4h 5m
-  - 🧠 The 15‑rep main set held a tight pace window (7:20 – 7:43 min/km) with an average of 7:29 min/km and a gradual HR climb from the low‑130s to ~151 bpm, staying well below your LTHR and the sub‑threshold zone. This low‑intensity profile produced a modest aerobic load (AEROBIC_BASE 3.4) and essentially no anaerobic benefit, which is appropriate for a recovery‑focused run given your “Poor” readiness score (18) and limited sleep/recovery. No execution issue is evident; the session delivered the intended easy‑run stimulus.
+  - 🧠 The 15‑rep main set held a very steady pace (7:20 – 7:43 /km, average 7:29 /km) with heart rate climbing from 129 bpm early to 151 bpm late, keeping the effort in the easy‑aerobic to recovery range rather than the sub‑threshold zone prescribed for Tuesdays. Stamina fell from 100 % to 70 % and the body‑battery impact was –15, which aligns with the “Focus On Recovery” readiness score of 18 and suggests the run served primarily a recovery purpose. No anaerobic load was recorded (training‑effect anaerobic = 0.0), so the session met today’s low‑readiness constraints but did not provide the intended threshold stimulus.
 
 ## Next Session
 - **Planned:** Mon, Dec 21 — Strength A - Lite
