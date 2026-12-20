@@ -1,14 +1,63 @@
 {
   "date": "2026-12-21",
   "readiness": {
+    "vo2_max": 45.0,
+    "vo2_max_precise": 45.3,
+    "score": 26,
+    "level": "Low",
+    "feedback": "Take It Easy",
     "resting_hr": 61,
-    "ai_analysis": "* **Decision:** Proceed as planned with your scheduled Monday session: Strength A (power/hip extension), with no running prescribed.\n* **Workout execution:** Focus on clean movement mechanics and deliberate intent on hip extension and power lifts; keep total volume controlled so your legs are primed, not fatigued, for Tuesday's sub-threshold session.\n* **Readiness rationale:** Only resting HR (61 bpm) is available today, with HRV, sleep, and acute load unlogged. While resting HR is a single data point without broader context, a non-running strength day carries minimal cardiac stress and fits the routine schedule safely.\n* **In-session guardrails:** If you feel lingering neurological or muscular fatigue during your warm-up sets, cap the loads, omit drop sets/grinding reps, and prioritize mobility over heavy resistance to ensure Tuesday's quality intervals are fully protected.",
-    "ai_analysis_provider": "gemini:gemini-3.8-flash",
+    "hrv_last_night_avg_ms": 36.0,
+    "hrv_7_day_avg_ms": 40.0,
+    "hrv_status": "LOW",
+    "sleep_hours": 8.57,
+    "sleep_hours_including_previous_day_nap": 9.34,
+    "sleep_score": 78,
+    "recovery_hours": 8.8,
+    "hrv_baseline": {
+      "lowUpper": 43.0,
+      "balancedLow": 46.0,
+      "balancedUpper": 57.0,
+      "markerValue": 0.0
+    },
+    "factor_details": {
+      "sleep_score": {
+        "percent": 67,
+        "feedback": "Moderate"
+      },
+      "sleep_history": {
+        "percent": 34,
+        "feedback": "Poor"
+      },
+      "recovery_time": {
+        "percent": 86,
+        "feedback": "Good"
+      },
+      "acwr": {
+        "percent": 97,
+        "feedback": "Good"
+      },
+      "hrv": {
+        "percent": 18,
+        "feedback": "Poor"
+      },
+      "stress_history": {
+        "percent": 39,
+        "feedback": "Poor"
+      }
+    },
+    "ai_analysis": "**Decision** – Proceed with today’s Strength A session, but keep the load light (≈60 % of your usual working weight) and focus on clean technique; treat it as an active‑recovery strength day.  \n\n**Workout execution** – • Warm‑up: 5‑10 min of easy dynamic moves (leg swings, body‑weight lunges, glute bridges).  \n• Main set: follow the prescribed hip‑extension circuit (e.g., hip thrusts, single‑leg dead‑lifts, glute bridges) but limit each exercise to 2‑3 controlled reps per set at low‑moderate effort; skip heavy triples or maximal effort.  \n• Recovery: 1‑2 min easy mobility between sets; stay below 140 bpm.  \n• Cool‑down: 5 min gentle stretching of hips, hamstrings, and lower back.  \n\n**Readiness rationale** – Your HRV is markedly down (36 ms vs 7‑day avg 40 ms, “LOW”), sleep‑history score is poor, and overall readiness is flagged “Low”.  However, the acute‑load/ACWR is within the optimal range (",
+    "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "sleep": {
+    "deep_h": 1.07,
+    "light_h": 6.05,
+    "rem_h": 1.45,
+    "awake_h": 0.25,
     "baseline_h": 7.0,
     "need_h": 7.83,
+    "next_need_h": 7.67,
     "feedback": "Highly Increased",
     "training_feedback": "Chronic",
     "sleep_history_adjustment": "Increasing",
@@ -16,11 +65,43 @@
     "nap_adjustment": "Decreasing",
     "previous_day_nap": 46.0
   },
+  "load": {
+    "acute_load": 522,
+    "chronic_load": 606,
+    "acwr": 0.8,
+    "acwr_percent": 33,
+    "acwr_status": "Optimal",
+    "chronic_load_range": {
+      "min": 484.8,
+      "max": 909.0
+    },
+    "training_status": "Strained 4"
+  },
+  "vo2_max": 45.0,
+  "vo2_max_precise": 45.3,
   "race_predictions": {
     "5k": "25:53",
     "10k": "54:36",
     "half_marathon": "2:04:43",
     "marathon": "4:40:31"
+  },
+  "load_balance": {
+    "aerobic_low": 1092.6,
+    "aerobic_low_target": [
+      602,
+      1146
+    ],
+    "aerobic_high": 1279.1,
+    "aerobic_high_target": [
+      920,
+      1464
+    ],
+    "anaerobic": 0.0,
+    "anaerobic_target": [
+      217,
+      544
+    ],
+    "load_focus": "Anaerobic Shortage"
   },
   "running_tolerance": {
     "acute_impact_load": 47.9,
@@ -135,6 +216,14 @@
         }
       ]
     }
+  },
+  "heat_acclimation": {
+    "percentage": 100,
+    "trend": "Acclimatized"
+  },
+  "altitude_acclimation": {
+    "percentage": 0,
+    "trend": null
   },
   "trend_recent_daily": {
     "columns": [
@@ -309,16 +398,16 @@
       [
         "2026-12-21",
         61,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        36.0,
+        40.0,
+        8.57,
+        78,
+        45.0,
+        "Strained 4",
+        522,
+        606,
+        0.8,
+        "Optimal",
         0,
         0.0,
         0.0,
@@ -729,16 +818,16 @@
         "2026-12-15",
         "2026-12-21",
         61,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        36.0,
+        40.0,
+        8.57,
+        78,
+        45.0,
+        "Strained 4",
+        522,
+        606,
+        0.8,
+        "Optimal",
         5,
         5.37,
         45.18,
@@ -807,9 +896,9 @@
       ],
       [
         "2026-12-21",
-        3,
+        34,
         0,
-        8,
+        39,
         5
       ]
     ]
