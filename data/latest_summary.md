@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.4 · anaerobic 0
   - MS: 15.03k @ 7:28 145bpm 0.80m 167spm 280ms 8.0cm 236w
   - Readiness 18 → 1 (Focus On Recovery) · Recovery 1d 4h 5m
-  - 🧠 The 15‑km main set averaged 7:29 min/km, roughly 10–15 s slower than the easy‑aerobic zone (6:40‑7:15 min/km) prescribed for Saturday long runs, while the time‑weighted HR of 145 bpm sat at the low end of that zone and rose only modestly to 151 bpm by the final rep. The pace range (7:20‑7:43) shows minimal drift, confirming a consistent, sub‑threshold effort without any anaerobic stimulus. Stamina dropped to
+  - 🧠 The 15‑rep main set averaged 7:29 /km (range 7:20–7:43) with a time‑weighted HR of 145 bpm, which sits at the low end of the easy‑aerobic HR zone and is slower than the prescribed 6:40–7:15 /km for a Saturday long run in the bridge phase. The gradual decline in stamina from 100 % to 70 % aligns with the modest aerobic load (AEROBIC_BASE 3.4) but suggests the session functioned more as a recovery effort than the intended easy‑aerobic endurance stimulus. Given the “Poor” readiness score (18) driven by low sleep (57) and minimal recovery hours (0.7 h), the athlete should treat today as a recovery day and avoid adding further load.
 
 ## Next Session
 - **Planned:** Mon, Dec 21 — Strength A - Lite
