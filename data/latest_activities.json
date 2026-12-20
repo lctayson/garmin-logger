@@ -657,7 +657,7 @@
         ]
       },
       "lap_count": 16,
-      "ai_analysis": "The 15 km main‑set stayed in the recovery/easy range (7:20–7:43 min/km, avg 7:29) with HR climbing from the low‑130s to 151 bpm, so the intensity never entered the intended sub‑threshold zone for a Tuesday quality session. Despite a “poor” readiness score (sleep 57, recovery 0.7 h) the workout’s aerobic load was modest (AEROBIC 3.4, no anaerobic benefit) and the stamina metric fell to 70 %, indicating the session was appropriately low‑stress but that cumulative fatigue is already evident. The upward HR drift suggests the low readiness is manifesting as reduced cardiac efficiency, so tomorrow’s easy run should stay comfortably slower (≥7:45 min/km) to aid recovery.",
+      "ai_analysis": "The 15 km main set held a steady 7:29 /km (range 7:20–7:43) with heart rate climbing from ~129 bpm early to ~151 bpm by the last rep, staying well below your threshold HR zone and matching an easy‑aerobic long‑run effort. Compared with the bridge‑phase easy‑run prescription (≈6:40–7:15 /km, ≤155 bpm), the pace was a few seconds slower and HR a touch higher, suggesting a modestly higher perceived effort likely driven by today’s warm‑weather conditions. With a morning readiness score of 18 (poor), low sleep, and stamina dropping from 100 % to 70 % during the run, prioritize recovery and light activity tomorrow.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
