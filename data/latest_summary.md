@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.4 · anaerobic 0
   - MS: 15.03k @ 7:28 145bpm 0.80m 167spm 280ms 8.0cm 236w
   - Readiness 18 → 1 (Focus On Recovery) · Recovery 1d 4h 5m
-  - 🧠 The 15 km Saturday run was logged as 15 continuous reps averaging 7:29 /km (range 7:20–7:43) with rep‑average HR climbing from 129 bpm early to 151 bpm late, staying well below your LTHR and therefore delivering the intended easy‑aerobic stimulus for a long run. The modest pace drift (fastest 7:20 vs slowest 7:43) together with the steady HR rise aligns with the stamina metric dropping to 70 % by the finish, indicating a normal level of cumulative fatigue for this volume. Considering your morning readiness score of 18 (Poor), low sleep score (57) and only 0.7 h of recovery, the higher late‑run HR is expected
+  - 🧠 The 15‑rep main set averaged 7:29 / km (range 7:20–7:43) with a time‑weighted HR of 145 bpm, which sits in the easy/recovery zone rather
 
 ## Next Session
 - **Planned:** Mon, Dec 21 — Strength A - Lite
