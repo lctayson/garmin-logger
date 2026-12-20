@@ -84,7 +84,7 @@
       "sleep_history_adjustment": "Increasing",
       "hrv_adjustment": "Increasing",
       "nap_adjustment": "Decreasing",
-      "next_need_hours": 8.0
+      "next_need_hours": 7.83
     },
     "previous_day_nap": 45.0
   },
@@ -109,12 +109,17 @@
       "rem": 0.0,
       "awake": 0.2
     },
-    "total_steps": 21117,
+    "total_steps": 21646,
     "naps": [
       {
         "start": "2026-12-19T07:17:34",
         "end": "2026-12-19T08:02:34",
         "duration_min": 45.0
+      },
+      {
+        "start": "2026-12-20T05:54:00",
+        "end": "2026-12-20T06:40:00",
+        "duration_min": 46.0
       }
     ]
   },
@@ -950,7 +955,7 @@
     {
       "date": "2026-12-20",
       "charged": 41,
-      "drained": 21,
+      "drained": 41,
       "high": 46,
       "low": 5
     }

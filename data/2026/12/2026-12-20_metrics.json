@@ -53,7 +53,7 @@
       }
     ]
   },
-  "health": {"steps": 21117},
+  "health": {"steps": 21646},
   "sleep": {
     "deep_h": 0.93,
     "light_h": 4.3,
@@ -61,7 +61,7 @@
     "awake_h": 0.2,
     "baseline_h": 7.0,
     "need_h": 8.0,
-    "next_need_h": 8.0,
+    "next_need_h": 7.83,
     "feedback": "Highly Increased",
     "training_feedback": "Chronic",
     "sleep_history_adjustment": "Increasing",
@@ -255,7 +255,7 @@
     ["2026-12-17", 54, 66, 71, 5],
     ["2026-12-18", 42, 42, 45, 5],
     ["2026-12-19", 8, 8, 13, 5],
-    ["2026-12-20", 41, 21, 46, 5]
+    ["2026-12-20", 41, 41, 46, 5]
   ]
   },
   "units": {
