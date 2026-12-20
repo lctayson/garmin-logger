@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.4 · anaerobic 0
   - MS: 15.03k @ 7:28 145bpm 0.80m 167spm 280ms 8.0cm 236w
   - Readiness 18 → 1 (Focus On Recovery) · Recovery 1d 4h 5m
-  - 🧠 The 15‑rep main set stayed tightly clustered (7:20–7:43 /km, avg 7:29 /km) with a modest upward HR trend from 129 bpm to 151 bpm, staying well below LTHR and delivering only aerobic‑base benefit (no anaerobic load). Compared to the bridge‑phase easy‑long‑run prescription (typically 6:40–7:15 /km, ~145‑155 bpm), the pace was slightly slower, suggesting a conservative effort likely influenced by the “Poor” readiness score (18) and low sleep/recovery metrics. The minimal pace drift and steady HR indicate the session was executed as an easy endurance run rather than a sub‑threshold or VO2 stimulus. Consider prioritizing extra recovery before the next quality Tuesday session to ensure the upcoming sub‑threshold work can hit the intended 5:20–5:35 /km intensity.
+  - 🧠 The 15‑rep main set averaged 7:29 /km (
 
 ## Next Session
 - **Planned:** Mon, Dec 21 — Strength A - Lite
