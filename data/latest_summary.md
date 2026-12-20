@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.4 · anaerobic 0
   - MS: 15.03k @ 7:28 145bpm 0.80m 167spm 280ms 8.0cm 236w
   - Readiness 18 → 1 (Focus On Recovery) · Recovery 1d 4h 5m
-  - 🧠 The 15‑rep main set averaged a 7:29 /km pace with a time‑weighted HR of 145 bpm, sitting squarely in your easy‑aerobic zone (≈7:40–7:15 /km, 145–155 bpm), and the modest 7‑second spread between the fastest (7:20) and slowest (7:43) reps shows good pacing consistency. Stamina fell from 100 % to 70 % over the 112‑minute effort, which is typical for a sub‑2‑hour run at this intensity. Your morning readiness score was 18 (Poor) with low sleep and recovery, yet the workout stayed well within the prescribed easy range, so the poor readiness did not translate into an overload or missed intensity.
+  - 🧠 The 15 km main‑set stayed in the recovery/easy range (7:20–7:43 min/km, avg 7:29) with HR climbing from the low‑130s to 151 bpm, so the intensity never entered the intended sub‑threshold zone for a Tuesday quality session. Despite a “poor” readiness score (sleep 57, recovery 0.7 h) the workout’s aerobic load was modest (AEROBIC 3.4, no anaerobic benefit) and the stamina metric fell to 70 %, indicating the session was appropriately low‑stress but that cumulative fatigue is already evident. The upward HR drift suggests the low readiness is manifesting as reduced cardiac efficiency, so tomorrow’s easy run should stay comfortably slower (≥7:45 min/km) to aid recovery.
 
 ## Next Session
 - **Planned:** Mon, Dec 21 — Strength A - Lite
