@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.4 · anaerobic 0
   - MS: 15.03k @ 7:28 145bpm 0.80m 167spm 280ms 8.0cm 236w
   - Readiness 18 → 1 (Focus On Recovery) · Recovery 1d 4h 5m
-  - 🧠 The 15‑rep main set averaged 7:29 / km (range 7:20–7:43) with a time‑weighted HR of 145 bpm, which sits in the easy/recovery zone rather
+  - 🧠 The 15‑rep main set averaged 7:29 /km with a time‑weighted HR of 145 bpm, staying solidly in the easy aerobic/recovery range and producing a clear aerobic‑base effect (AEROBIC_BASE 3.4). Pace drift was minimal (7:20–7:43) and HR rose only modestly across reps, confirming a steady, non‑anaerobic effort. Stamina dropped from 100 % to 70 % and body‑battery fell –15, which is typical for a 15‑km run in the early‑morning heat. With a morning readiness score of 18 (poor) and low sleep score, the modest load (121.8) was appropriate, but you should prioritize
 
 ## Next Session
 - **Planned:** Mon, Dec 21 — Strength A - Lite
