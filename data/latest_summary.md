@@ -29,7 +29,7 @@
   - Intervals: 2 work reps · pace drift -2.0% · HR +6bpm
   - MS: 2.93k @ 5:28 155bpm 1.02m 179spm 245ms 8.3cm 317w
   - Readiness 60 → 43 (Take It Easy) · Recovery 22h 18m
-  - 🧠 The two 8‑minute sub‑threshold reps hit the prescribed zone nicely (5:30 → 5:24 /km, well within the 5:20‑5:35 target) and the HR rose from 152 bpm to 158 bpm, matching the expected sub‑threshold range of ~158‑168 bpm; the –2 % pace drift reflects a modest speed gain rather than a lapse. Stamina dipped to a low of 78 % during the set and the body‑battery impact was –11, which is consistent with a solid but taxing quality session given the moderate morning readiness score of 60. Overall load (113) and the post‑run readiness drop to 43 simply confirm the workout’s physiological cost without indicating a problem.
+  - 🧠 The two 8‑minute sub‑threshold reps hit the prescribed pace window (5:30 → 5:24 km, avg 5:27 km) and stayed within the sub‑threshold HR band (152 → 158 bpm, time‑weighted 155 bpm), so the interval stimulus was on target. A –2 % pace drift shows the second rep was a bit quicker while HR rose modestly (+6 bpm), confirming a typical late‑rep effort increase rather than a loss of quality. Stamina fell from 100 % to 78 % and the post‑run readiness dropped to 43, which aligns with the 113 AE load and sub‑threshold training effect (TEMPO 3.3, negligible anaerobic contribution). Overall execution was solid and consistent with the bridge‑phase Tuesday sub‑threshold goal.
 
 ## Next Session
 - **Planned:** Wed, Dec 23 — 6k EZ @ 6:55–7:25 ≤150bpm w/ strides
