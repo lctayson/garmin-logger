@@ -29,7 +29,7 @@
   - Intervals: 2 work reps · pace drift -2.0% · HR +6bpm
   - MS: 2.93k @ 5:28 155bpm 1.02m 179spm 245ms 8.3cm 317w
   - Readiness 60 → 43 (Take It Easy) · Recovery 22h 18m
-  - 🧠 The two 8‑minute sub‑threshold reps came in at 5:30 and 5:24 /km (average 5:27 /km), which sits squarely inside the prescribed 5:20–5:35 /km range for this Tuesday SUT workout. Heart‑rate rose from 152 bpm in the first rep to 158 bpm in the second (time‑weighted avg 155 bpm), so the first interval was a few beats below the target 158‑168 bpm zone while the second hit the low end, matching the –2 % pace
+  - 🧠 The two 8‑minute sub‑threshold reps hit the prescribed zone nicely (5:30 → 5:24 /km, well within the 5:20‑5:35 target) and the HR rose from 152 bpm to 158 bpm, matching the expected sub‑threshold range of ~158‑168 bpm; the –2 % pace drift reflects a modest speed gain rather than a lapse. Stamina dipped to a low of 78 % during the set and the body‑battery impact was –11, which is consistent with a solid but taxing quality session given the moderate morning readiness score of 60. Overall load (113) and the post‑run readiness drop to 43 simply confirm the workout’s physiological cost without indicating a problem.
 
 ## Next Session
 - **Planned:** Wed, Dec 23 — 6k EZ @ 6:55–7:25 ≤150bpm w/ strides
