@@ -717,8 +717,8 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The six‑rep main set lasted 37:39 and moved from 7:46 /km down to 7:04 /km, with the average rep pace of 7:26 /km staying just outside the prescribed easy‑aerobic range (6:40–7:15 /km) but consistent with a mixed easy run plus hill/stride effort. Heart‑rate rose steadily from 125 bpm to 152 bpm, ending in the upper easy/steady zone (≈150 bpm) and matching the aerobic‑base training effect reported (AEROBIC_BASE 2.8, no anaerobic benefit). Body‑battery dropped 11 points and stamina fell to 85 % by the end, which is typical for a Wednesday session and aligns with the moderate readiness score of 60. No deviation from the day’s intended workload is evident.",
-      "ai_analysis_provider": "groq:openai/gpt-oss-120b"
+      "ai_analysis": "This was a disciplined, low-stress Wednesday session, with the continuous running progressing smoothly from 7:46/km down to 7:04/km while keeping heart rate well within recovery and easy aerobic bounds (averaging 141 bpm across the work splits, peaking at 156 bpm). Despite starting with a moderate morning readiness of 60, the internal cost stayed minimal and cleanly delivered an Aerobic Base stimulus (TE 2.8 / 0.9). It leaves your legs properly primed without carrying excess fatigue into Thursday's quality session.",
+      "ai_analysis_provider": "gemini:gemini-3.8-flash"
     }
   ]
 }
