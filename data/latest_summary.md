@@ -1,33 +1,38 @@
 # Daily Check — 2026-12-23
 
 ## Morning Check
-- **Daily tier:** UNRANKED — RHR or last-night HRV unavailable.
-- **3-day trend:** RHR 59.0 bpm · HRV 48.0 ms
+- **Daily tier:** GREEN — run as planned.
+- **RHR + HRV:** 57 bpm / 52 ms
+- **3-day trend:** RHR 58.7 bpm · HRV 47.3 ms
 - **Trend override:** none triggered
+- **Sleep rule:** 6.88h — no sleep flag
 - **Wed easy:** GREEN: 6K + up to 5 strides | AMBER: 3 strides | RED: no strides
 - **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
 - **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
 
-## Readiness: -/100
+## Readiness: 60/100 (Moderate)
+> Listen To Your Body
 
-- **RHR:** 58 bpm (7d avg: 59.4 bpm, trending down)
+- **VO₂max:** 45.5 ml/kg/min (Garmin precise)
+- **RHR:** 57 bpm (7d avg: 59.3 bpm, trending down)
+- **HRV:** 52ms (7d avg: 42ms) · within 45–57ms
+- ⚠️ **Sleep:** 6h53 / 7h00 need (0h07 short) · score 81 · 7d avg 6h29 · 4/7 nights below need
+- **Recovery remaining:** 0h12
+- ⚠️ **Limiter:** Hrv (37%)
+- **Also soft:** Stress History
 
 ## Today's Session
 - **Planned:** Wed, Dec 23 — 6k EZ @ 6:55–7:25 ≤150bpm w/ strides
 - **Recommendation:** Proceed as planned
-- **Reason:** low 7-day sleep average (6.4h).
+- **Reason:** low 7-day sleep average (6.5h).
 - **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Wednesday session (easy run + strides).  
+**Decision** – Proceed with today’s scheduled **Wednesday easy run + strides**, but keep the effort comfortably easy; be ready to cut back or stop if you feel unusually fatigued or your heart rate spikes.
 
-**Workout execution** – 1) **Warm‑up:** 10 min easy jog (≈7:30 km⁻¹, HR ≤ 150 bpm).  
-2) **Main set:** 40‑45 min steady aerobic run at 6:40‑7:15 km⁻¹ (HR ≈ 145‑155 bpm).  
-3) **Strides:** 5‑6 × 100 m accelerations, 20‑30 s jog recovery between each.  
-4) **Cool‑down:** 5 min very easy jog + light stretching.  
-
-**Readiness rationale** – Resting HR = 58 bpm, well below your LTHR baseline, signalling good autonom
+**Workout execution**  
+- **Warm‑up:** 10 min easy jog (Zone 6, ~6:40‑7:15 km, HR ≤ 155
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -43,11 +48,16 @@ _Most recent activity (2026-12-22):_
 
 ## Load & Trends
 
+- ⚠️ **ACWR:** 0.7 (Low) — acute 460 / chronic 590 (chronic range 472–885)
 - **7-day volume:** 38.13km vs 28-day avg 39.9km (-4%)
 - **Running tolerance:** 62.2% (Medium) — 38.1km of 67km weekly cap
 - **Impact load:** 41.7 km
-- **Sleep (7d avg):** 6h25, 3/7 nights below need, trending up
-- **RHR (7d avg):** 59.4, trending down
+- **Aerobic Low:** 1033.5 (target 604–1148 — in range)
+- **Aerobic High:** 1277.2 (target 918–1462 — in range)
+- ⚠️ **Anaerobic:** 0 (target 217–544 — -217 under)
+- ⚠️ **Load focus:** Anaerobic Shortage
+- ⚠️ **Sleep (7d avg):** 6h29, 4/7 nights below need, trending up
+- **RHR (7d avg):** 59.3, trending down
 - **HRV:** trending up
 
 ## This Week (Dec 17–23)

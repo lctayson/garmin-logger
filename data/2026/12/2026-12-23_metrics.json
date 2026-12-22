@@ -1,14 +1,66 @@
 {
   "date": "2026-12-23",
   "readiness": {
-    "resting_hr": 58,
-    "ai_analysis": "**Decision** – Proceed with today’s scheduled Wednesday session (easy run + strides).  \n\n**Workout execution** – 1) **Warm‑up:** 10 min easy jog (≈7:30 km⁻¹, HR ≤ 150 bpm).  \n2) **Main set:** 40‑45 min steady aerobic run at 6:40‑7:15 km⁻¹ (HR ≈ 145‑155 bpm).  \n3) **Strides:** 5‑6 × 100 m accelerations, 20‑30 s jog recovery between each.  \n4) **Cool‑down:** 5 min very easy jog + light stretching.  \n\n**Readiness rationale** – Resting HR = 58 bpm, well below your LTHR baseline, signalling good autonom",
+    "vo2_max": 45.0,
+    "vo2_max_precise": 45.5,
+    "score": 60,
+    "level": "Moderate",
+    "feedback": "Listen To Your Body",
+    "resting_hr": 57,
+    "hrv_last_night_avg_ms": 52.0,
+    "hrv_7_day_avg_ms": 42.0,
+    "hrv_status": "LOW",
+    "sleep_hours": 6.88,
+    "sleep_hours_including_previous_day_nap": 6.88,
+    "sleep_score": 81,
+    "recovery_hours": 0.2,
+    "hrv_baseline": {
+      "lowUpper": 43.0,
+      "balancedLow": 45.0,
+      "balancedUpper": 57.0,
+      "markerValue": 0.10707092
+    },
+    "factor_details": {
+      "sleep_score": {
+        "percent": 72,
+        "feedback": "Good"
+      },
+      "sleep_history": {
+        "percent": 80,
+        "feedback": "Good"
+      },
+      "recovery_time": {
+        "percent": 99,
+        "feedback": "Good"
+      },
+      "acwr": {
+        "percent": 100,
+        "feedback": "Very Good"
+      },
+      "hrv": {
+        "percent": 37,
+        "feedback": "Poor"
+      },
+      "stress_history": {
+        "percent": 60,
+        "feedback": "Moderate"
+      }
+    },
+    "ai_analysis": "**Decision** – Proceed with today’s scheduled **Wednesday easy run + strides**, but keep the effort comfortably easy; be ready to cut back or stop if you feel unusually fatigued or your heart rate spikes.\n\n**Workout execution**  \n- **Warm‑up:** 10 min easy jog (Zone 6, ~6:40‑7:15 km, HR ≤ 155",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
+  "health": {
+    "steps": 61
+  },
   "sleep": {
+    "deep_h": 1.22,
+    "light_h": 4.45,
+    "rem_h": 1.22,
+    "awake_h": 0.32,
     "baseline_h": 7.0,
     "need_h": 7.0,
+    "next_need_h": 7.0,
     "feedback": "No Change Balanced",
     "training_feedback": "Chronic",
     "sleep_history_adjustment": "Decreasing",
@@ -16,11 +68,43 @@
     "nap_adjustment": "No Change",
     "previous_day_nap": null
   },
+  "load": {
+    "acute_load": 460,
+    "chronic_load": 590,
+    "acwr": 0.7,
+    "acwr_percent": 29,
+    "acwr_status": "Low",
+    "chronic_load_range": {
+      "min": 472.0,
+      "max": 885.0
+    },
+    "training_status": "Strained 4"
+  },
+  "vo2_max": 45.0,
+  "vo2_max_precise": 45.5,
   "race_predictions": {
     "5k": "25:53",
     "10k": "54:31",
     "half_marathon": "2:04:26",
     "marathon": "4:39:41"
+  },
+  "load_balance": {
+    "aerobic_low": 1033.5,
+    "aerobic_low_target": [
+      604,
+      1148
+    ],
+    "aerobic_high": 1277.2,
+    "aerobic_high_target": [
+      918,
+      1462
+    ],
+    "anaerobic": 0.0,
+    "anaerobic_target": [
+      217,
+      544
+    ],
+    "load_focus": "Anaerobic Shortage"
   },
   "running_tolerance": {
     "acute_impact_load": 41.7,
@@ -135,6 +219,14 @@
         }
       ]
     }
+  },
+  "heat_acclimation": {
+    "percentage": 100,
+    "trend": "Acclimatized"
+  },
+  "altitude_acclimation": {
+    "percentage": 0,
+    "trend": null
   },
   "trend_recent_daily": {
     "columns": [
@@ -301,17 +393,17 @@
       ],
       [
         "2026-12-23",
-        58,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        57,
+        52.0,
+        42.0,
+        6.88,
+        81,
+        45.0,
+        "Strained 4",
+        460,
+        590,
+        0.7,
+        "Low",
         0,
         0.0,
         0.0,
@@ -721,17 +813,17 @@
         "2026-12-23",
         "2026-12-17",
         "2026-12-23",
-        58,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        57,
+        52.0,
+        42.0,
+        6.88,
+        81,
+        45.0,
+        "Strained 4",
+        460,
+        590,
+        0.7,
+        "Low",
         4,
         4.46,
         38.13,
@@ -800,9 +892,9 @@
       ],
       [
         "2026-12-23",
-        30,
-        0,
-        62,
+        53,
+        1,
+        85,
         32
       ]
     ]
