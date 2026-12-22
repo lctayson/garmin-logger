@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.8 · anaerobic 0.9
   - MS: 5.06k @ 7:26 141bpm 0.82m 165spm 282ms 8.1cm 239w
   - Readiness 60 → 47 (Take It Easy) · Recovery 18h 18m
-  - 🧠 The six‑rep main set stayed in the recovery‑to‑easy aerobic range (7:46 → 7:04 min/km) with heart rates climbing from 125 bpm to 152 bpm, matching the Wednesday easy‑run + strides/hills prescription and delivering a modest aerobic load (Aerobic TE ≈ 2.8). Stamina fell from 100 % to a low of 77 % during the block, which is expected given the progressive pace increase and the early‑morning heat. The post‑run readiness drop to 47 reflects the low recovery hours (≈0.2 h) rather than any training‑related issue, and there’s no sign of missing a VO2 or anaerobic stimulus for today’s session.
+  - 🧠 The six‑rep main set lasted 37:39 and moved from 7:46 /km down to 7:04 /km, with the average rep pace of 7:26 /km staying just outside the prescribed easy‑aerobic range (6:40–7:15 /km) but consistent with a mixed easy run plus hill/stride effort. Heart‑rate rose steadily from 125 bpm to 152 bpm, ending in the upper easy/steady zone (≈150 bpm) and matching the aerobic‑base training effect reported (AEROBIC_BASE 2.8, no anaerobic benefit). Body‑battery dropped 11 points and stamina fell to 85 % by the end, which is typical for a Wednesday session and aligns with the moderate readiness score of 60. No deviation from the day’s intended workload is evident.
 
 ## Next Session
 - **Planned:** Thu, Dec 24 — 6K: 4x3 min at 5:06-5:10 (floor 5:05), 2:00 walk-jog. First 60s no faster than 5:08 & rep 4 no faster than rep 1 OR 

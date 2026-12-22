@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The six‑rep main set stayed in the recovery‑to‑easy aerobic range (7:46 → 7:04 min/km) with heart rates climbing from 125 bpm to 152 bpm, matching the Wednesday easy‑run + strides/hills prescription and delivering a modest aerobic load (Aerobic TE ≈ 2.8). Stamina fell from 100 % to a low of 77 % during the block, which is expected given the progressive pace increase and the early‑morning heat. The post‑run readiness drop to 47 reflects the low recovery hours (≈0.2 h) rather than any training‑related issue, and there’s no sign of missing a VO2 or anaerobic stimulus for today’s session.",
+      "ai_analysis": "The six‑rep main set lasted 37:39 and moved from 7:46 /km down to 7:04 /km, with the average rep pace of 7:26 /km staying just outside the prescribed easy‑aerobic range (6:40–7:15 /km) but consistent with a mixed easy run plus hill/stride effort. Heart‑rate rose steadily from 125 bpm to 152 bpm, ending in the upper easy/steady zone (≈150 bpm) and matching the aerobic‑base training effect reported (AEROBIC_BASE 2.8, no anaerobic benefit). Body‑battery dropped 11 points and stamina fell to 85 % by the end, which is typical for a Wednesday session and aligns with the moderate readiness score of 60. No deviation from the day’s intended workload is evident.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
