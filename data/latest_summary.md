@@ -29,10 +29,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Wednesday easy run + strides**, but keep the effort comfortably easy; be ready to cut back or stop if you feel unusually fatigued or your heart rate spikes.
+**Decision** – Proceed with today’s scheduled Wednesday easy run (plus the listed strides), but keep the effort comfortably easy; be ready to drop the strides if you feel any unusual fatigue or a rapid HR rise.
 
-**Workout execution**  
-- **Warm‑up:** 10 min easy jog (Zone 6, ~6:40‑7:15 km, HR ≤ 155
+**Workout execution (as per plan)**  
+- **Warm‑up:** 10 min easy jog (zone 6, ~6:40‑7:15 km) + 2‑3 dynamic leg drills.  
+- **Main set:** 45‑60 min steady easy run staying in the easy‑aerobic HR range (≈145‑155 bpm).  
+- **Strides (if listed for this week):** 6 × 100 m strides, 20 s easy jog back, focusing on form, only if you feel recovered.  
+- **Cool‑down:** 5‑10 min light jog/walk
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 

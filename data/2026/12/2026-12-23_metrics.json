@@ -46,12 +46,12 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "**Decision** – Proceed with today’s scheduled **Wednesday easy run + strides**, but keep the effort comfortably easy; be ready to cut back or stop if you feel unusually fatigued or your heart rate spikes.\n\n**Workout execution**  \n- **Warm‑up:** 10 min easy jog (Zone 6, ~6:40‑7:15 km, HR ≤ 155",
+    "ai_analysis": "**Decision** – Proceed with today’s scheduled Wednesday easy run (plus the listed strides), but keep the effort comfortably easy; be ready to drop the strides if you feel any unusual fatigue or a rapid HR rise.\n\n**Workout execution (as per plan)**  \n- **Warm‑up:** 10 min easy jog (zone 6, ~6:40‑7:15 km) + 2‑3 dynamic leg drills.  \n- **Main set:** 45‑60 min steady easy run staying in the easy‑aerobic HR range (≈145‑155 bpm).  \n- **Strides (if listed for this week):** 6 × 100 m strides, 20 s easy jog back, focusing on form, only if you feel recovered.  \n- **Cool‑down:** 5‑10 min light jog/walk",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "health": {
-    "steps": 61
+    "steps": 135
   },
   "sleep": {
     "deep_h": 1.22,
@@ -893,7 +893,7 @@
       [
         "2026-12-23",
         53,
-        1,
+        6,
         85,
         32
       ]
