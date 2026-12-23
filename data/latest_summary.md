@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.8 · anaerobic 0.9
   - MS: 5.06k @ 7:26 141bpm 0.82m 165spm 282ms 8.1cm 239w
   - Readiness 60 → 47 (Take It Easy) · Recovery 18h 18m
-  - 🧠 The six‑rep main set stayed firmly in the easy aerobic zone, moving from 7:46 /km (HR 125) to 7:04 /km (HR 152) with an average rep pace of 7:26 /km, which matches the expected warm‑up progression rather than a missed target. The aerobic training effect of 2.8 AU confirms that the session contributed to maintaining your base, while the negligible anaerobic score aligns with the workout’s easy‑run purpose. A moderate morning readiness (score 60) and the post‑run dip to 47 are consistent with the limited recovery time (0.2 h) and do not indicate any acute issue.
+  - 🧠 The six‑rep main set stayed in the easy aerobic zone, running 7:46 → 7:04 min/km (average 7:26) while heart rate rose steadily from 125 to 152 bpm, exactly the pattern expected for a Wednesday easy run with hills/strides. The training‑effect numbers (aerobic 2.8, anaerobic ≈ 0.9) confirm the session delivered only base‑building stimulus, which matches the prescribed work for this day. Your morning readiness of 60 dropped to 47 after the run as acute load climbed to 563 and recovery minutes remained low (≈12 min), so a low‑intensity effort tomorrow would help restore balance.
 
 ## Next Session
 - **Planned:** Thu, Dec 24 — 6K: 4x3 min at 5:06-5:10 (floor 5:05), 2:00 walk-jog. First 60s no faster than 5:08 & rep 4 no faster than rep 1 OR 
