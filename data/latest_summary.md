@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.8 · anaerobic 0.9
   - MS: 5.06k @ 7:26 141bpm 0.82m 165spm 282ms 8.1cm 239w
   - Readiness 60 → 47 (Take It Easy) · Recovery 18h 18m
-  - 🧠 This was a disciplined, low-stress Wednesday session, with the continuous running progressing smoothly from 7:46/km down to 7:04/km while keeping heart rate well within recovery and easy aerobic bounds (averaging 141 bpm across the work splits, peaking at 156 bpm). Despite starting with a moderate morning readiness of 60, the internal cost stayed minimal and cleanly delivered an Aerobic Base stimulus (TE 2.8 / 0.9). It leaves your legs properly primed without carrying excess fatigue into Thursday's quality session.
+  - 🧠 The six‑rep main set lasted 37 min 39 s, with a clear negative‑split progression from 7:46 /km to 7:04 /km (average 7:26 /km) and a steady HR climb from 125 bpm to 152 bpm, matching an easy‑aerobic effort rather than the sub‑threshold zone you target on Tuesdays. Stamina fell from 100 % to 85 % (minimum 77 %) and the post‑run readiness dropped from 60 to 47, reflecting the modest aerobic load (AEROBIC_BASE 2.8) and a body‑battery impact of –11, which is typical for a Wednesday easy‑run + strides session. No red flags appear for VO2max stimulus or pacing discipline, so the workout aligns with the current bridge‑phase schedule.
 
 ## Next Session
 - **Planned:** Thu, Dec 24 — 6K: 4x3 min at 5:06-5:10 (floor 5:05), 2:00 walk-jog. First 60s no faster than 5:08 & rep 4 no faster than rep 1 OR 
