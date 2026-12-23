@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.8 · anaerobic 0.9
   - MS: 5.06k @ 7:26 141bpm 0.82m 165spm 282ms 8.1cm 239w
   - Readiness 60 → 47 (Take It Easy) · Recovery 18h 18m
-  - 🧠 The main‑set stayed firmly in the easy aerobic range (rep paces 7:46 → 7:04 min/km, HR 125 → 152 bpm), matching the Wednesday easy‑run + strides/hills prescription; the gradual pace drop and HR rise show a smooth progression rather than a missed intensity. Training‑effect numbers (aerobic 2.8, anaerobic ≈ 0.9 “no anaerobic benefit”) confirm the session delivered the intended base stimulus without unintended VO₂‑max load. Morning readiness was moderate (score 60) and fell to 47 post‑run, but the “recovery time” override at 71 % still rates the recovery impact as acceptable, so no immediate concern is warranted.
+  - 🧠 The six‑rep main set showed a clear negative‑split trend, dropping from 7:46 /km on the first rep to 7:04 /km on the last while average HR climbed from 125 bpm to 152 bpm, staying within the easy‑to‑steady zone prescribed for a mixed run/strides session. Stamina fell from 100 % to 85 % (min 77 %) and the aerobic training effect was modest (2.8), which aligns with the intended low‑to‑moderate load rather than a sub‑threshold or VO2 stimulus. Morning readiness was “Moderate” (score 60), and the post‑run drop to 47 reflects the acute cost of the session rather than a readiness issue. No specific pace or HR target was defined for this workout, so compliance can’t be judged beyond the observed progression.
 
 ## Next Session
 - **Planned:** Thu, Dec 24 — 6K: 4x3 min at 5:06-5:10 (floor 5:05), 2:00 walk-jog. First 60s no faster than 5:08 & rep 4 no faster than rep 1 OR 
