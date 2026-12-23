@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The six‑rep main set (37:39 total) averaged 7:26",
+      "ai_analysis": "The main‑set stayed firmly in the easy aerobic range (rep paces 7:46 → 7:04 min/km, HR 125 → 152 bpm), matching the Wednesday easy‑run + strides/hills prescription; the gradual pace drop and HR rise show a smooth progression rather than a missed intensity. Training‑effect numbers (aerobic 2.8, anaerobic ≈ 0.9 “no anaerobic benefit”) confirm the session delivered the intended base stimulus without unintended VO₂‑max load. Morning readiness was moderate (score 60) and fell to 47 post‑run, but the “recovery time” override at 71 % still rates the recovery impact as acceptable, so no immediate concern is warranted.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
