@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.8 · anaerobic 0.9
   - MS: 5.06k @ 7:26 141bpm 0.82m 165spm 282ms 8.1cm 239w
   - Readiness 60 → 47 (Take It Easy) · Recovery 18h 18m
-  - 🧠 The six 5‑minute reps stayed in the easy‑aerobic zone (7:46 → 7:04 min/km, HR 125 → 152 bpm), well below the sub‑threshold target of ~5:20–5:35 min/km for Tuesday SUT work, so the session ran as a relaxed run + strides rather than a threshold stimulus. Stamina fell from 100 % to 85 % (minimum 77 %) and the post‑exercise readiness dropped to 47, reflecting the moderate acute load (81.5) without any anaerobic benefit. With a moderate morning readiness (score 60), the effort was appropriate for an easy day but did not contribute to the sub‑threshold volume needed in this bridge phase.
+  - 🧠 The six‑rep main set drifted from a 7:46 /km start to a 7:04 /km finish, with heart‑rate climbing from 125 bpm to 152 bpm—both staying within the easy aerobic zone (≈6:40‑7:15 /km, ≤155 bpm) prescribed for a Wednesday “run + strides” day. The training‑effect score (AEROBIC_BASE 2.8, anaerobic ≈0.9) confirms the session delivered only aerobic maintenance, as intended, and the modest load (≈82) and stamina dip to 85 % are unsurprising given a moderate readiness score (60) and only ~0.2 h of recovery time logged. No red‑flag HR spikes or missing anaerobic stimulus appear, so the workout was appropriately executed for this phase.
 
 ## Next Session
 - **Planned:** Thu, Dec 24 — 6K: 4x3 min at 5:06-5:10 (floor 5:05), 2:00 walk-jog. First 60s no faster than 5:08 & rep 4 no faster than rep 1 OR 
