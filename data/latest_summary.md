@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.8 · anaerobic 0.9
   - MS: 5.06k @ 7:26 141bpm 0.82m 165spm 282ms 8.1cm 239w
   - Readiness 60 → 47 (Take It Easy) · Recovery 18h 18m
-  - 🧠 The 6 × ≈ 6‑minute reps stayed between 7:46 / km and 7:04 / km, averaging 7:26 / km, which sits just outside the prescribed easy‑aerobic range (6:40‑7:15 / km) and well below sub‑threshold pace (≈5:20‑5:35 / km). Heart‑rate rose gradually from 125 bpm to 152 bpm, staying under LTHR and matching the easy‑to‑steady zone rather than providing a VO2‑max stimulus, reflected in the “no anaerobic benefit” training effect. Readiness was moderate (score 60) with a decent sleep score, so the modest intensity aligns with the day’s recovery capacity. Overall the session maintained aerobic base without delivering the higher‑intensity load needed for Tuesday sub‑threshold work.
+  - 🧠 The main‑set averaged 7:26 /km (range 7:46‑7:04) with a steady HR rise from 125 to 152 bpm, keeping the work within the easy‑aerobic zone (≈6:40‑7:15 /km, 145‑155 bpm) despite the heat, so the session delivered the intended aerobic‑base stimulus (aerobic TE 2.
 
 ## Next Session
 - **Planned:** Thu, Dec 24 — 6K: 4x3 min at 5:06-5:10 (floor 5:05), 2:00 walk-jog. First 60s no faster than 5:08 & rep 4 no faster than rep 1 OR 
