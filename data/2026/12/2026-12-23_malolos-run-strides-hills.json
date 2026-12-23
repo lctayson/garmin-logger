@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The six‑rep main set stayed in the easy aerobic zone, running 7:46 → 7:04 min/km (average 7:26) while heart rate rose steadily from 125 to 152 bpm, exactly the pattern expected for a Wednesday easy run with hills/strides. The training‑effect numbers (aerobic 2.8, anaerobic ≈ 0.9) confirm the session delivered only base‑building stimulus, which matches the prescribed work for this day. Your morning readiness of 60 dropped to 47 after the run as acute load climbed to 563 and recovery minutes remained low (≈12 min), so a low‑intensity effort tomorrow would help restore balance.",
+      "ai_analysis": "The six work reps total 37:39 and show a clear negative‑pace drift, moving from 7:46 /km to 7:04 /km while average HR climbs from 125 bpm to 152 bpm, indicating the session was executed as a progressive easy‑run/stride block rather than a hard threshold or VO2 effort. The final rep pace (7:04 /km) sits just above the prescribed easy aerobic zone (6:40‑7:15 /km) and the HR stays below the sub‑threshold range, matching the Wednesday “easy + strides/hills” intent and explaining the negligible anaerobic training effect (≈0.9 AE). Morning readiness was moderate (score 60) with almost no recovery time left, and the post‑run snapshot dropped to 47, which aligns with the modest aerobic load (A",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
