@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 2.8 · anaerobic 0.9
   - MS: 5.06k @ 7:26 141bpm 0.82m 165spm 282ms 8.1cm 239w
   - Readiness 60 → 47 (Take It Easy) · Recovery 18h 18m
-  - 🧠 The six‑rep main set drifted from a 7:46 /km start to a 7:04 /km finish, with heart‑rate climbing from 125 bpm to 152 bpm—both staying within the easy aerobic zone (≈6:40‑7:15 /km, ≤155 bpm) prescribed for a Wednesday “run + strides” day. The training‑effect score (AEROBIC_BASE 2.8, anaerobic ≈0.9) confirms the session delivered only aerobic maintenance, as intended, and the modest load (≈82) and stamina dip to 85 % are unsurprising given a moderate readiness score (60) and only ~0.2 h of recovery time logged. No red‑flag HR spikes or missing anaerobic stimulus appear, so the workout was appropriately executed for this phase.
+  - 🧠 The 6 × ≈ 6‑minute reps stayed between 7:46 / km and 7:04 / km, averaging 7:26 / km, which sits just outside the prescribed easy‑aerobic range (6:40‑7:15 / km) and well below sub‑threshold pace (≈5:20‑5:35 / km). Heart‑rate rose gradually from 125 bpm to 152 bpm, staying under LTHR and matching the easy‑to‑steady zone rather than providing a VO2‑max stimulus, reflected in the “no anaerobic benefit” training effect. Readiness was moderate (score 60) with a decent sleep score, so the modest intensity aligns with the day’s recovery capacity. Overall the session maintained aerobic base without delivering the higher‑intensity load needed for Tuesday sub‑threshold work.
 
 ## Next Session
 - **Planned:** Thu, Dec 24 — 6K: 4x3 min at 5:06-5:10 (floor 5:05), 2:00 walk-jog. First 60s no faster than 5:08 & rep 4 no faster than rep 1 OR 
