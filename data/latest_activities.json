@@ -12,7 +12,7 @@
   },
   "activities": [
     {
-      "name": "Malolos - Run + Strides/Hills",
+      "name": "BHM W14: Run + Strides",
       "activity_id": 25478331823,
       "type": "running",
       "distance": 6.07,
@@ -717,7 +717,7 @@
         ]
       },
       "lap_count": 18,
-      "ai_analysis": "The six‑rep main set showed a clear negative‑split trend, dropping from 7:46 /km on the first rep to 7:04 /km on the last while average HR climbed from 125 bpm to 152 bpm, staying within the easy‑to‑steady zone prescribed for a mixed run/strides session. Stamina fell from 100 % to 85 % (min 77 %) and the aerobic training effect was modest (2.8), which aligns with the intended low‑to‑moderate load rather than a sub‑threshold or VO2 stimulus. Morning readiness was “Moderate” (score 60), and the post‑run drop to 47 reflects the acute cost of the session rather than a readiness issue. No specific pace or HR target was defined for this workout, so compliance can’t be judged beyond the observed progression.",
+      "ai_analysis": "The six 5‑minute reps stayed in the easy‑aerobic zone (7:46 → 7:04 min/km, HR 125 → 152 bpm), well below the sub‑threshold target of ~5:20–5:35 min/km for Tuesday SUT work, so the session ran as a relaxed run + strides rather than a threshold stimulus. Stamina fell from 100 % to 85 % (minimum 77 %) and the post‑exercise readiness dropped to 47, reflecting the moderate acute load (81.5) without any anaerobic benefit. With a moderate morning readiness (score 60), the effort was appropriate for an easy day but did not contribute to the sub‑threshold volume needed in this bridge phase.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]

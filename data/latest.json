@@ -56,6 +56,24 @@
           "recovery_time_change": "NO_CHANGE_SLEEP"
         },
         {
+          "timestamp_local": "2026-12-23T11:28:20.0",
+          "context": "UPDATE_REALTIME_VARIABLES",
+          "score": 50,
+          "feedback": "LISTEN_TO_YOUR_BODY",
+          "recovery_minutes": 835,
+          "acute_load": 563,
+          "factor_overrides": {
+            "recovery_time": {
+              "percent": 78,
+              "feedback": "Good"
+            },
+            "acwr": {
+              "percent": 94,
+              "feedback": "Good"
+            }
+          }
+        },
+        {
           "timestamp_local": "2026-12-23T07:04:37.0",
           "context": "AFTER_POST_EXERCISE_RESET",
           "score": 47,
@@ -84,7 +102,7 @@
       "sleep_history_adjustment": "Decreasing",
       "hrv_adjustment": "Increasing",
       "nap_adjustment": "No Change",
-      "next_need_hours": 7.0
+      "next_need_hours": 6.5
     },
     "previous_day_nap": null
   },
@@ -109,7 +127,14 @@
       "rem": 1.22,
       "awake": 0.32
     },
-    "total_steps": 10107
+    "total_steps": 11751,
+    "naps": [
+      {
+        "start": "2026-12-23T06:52:33",
+        "end": "2026-12-23T07:41:33",
+        "duration_min": 49.0
+      }
+    ]
   },
   "training_status": {
     "status": "Strained 4",
@@ -930,15 +955,15 @@
     },
     {
       "date": "2026-12-23",
-      "charged": 53,
-      "drained": 21,
+      "charged": 56,
+      "drained": 72,
       "high": 85,
-      "low": 32
+      "low": 16
     }
   ],
   "activities": [
     {
-      "name": "Malolos - Run + Strides/Hills",
+      "name": "BHM W14: Run + Strides",
       "activity_id": 25478331823,
       "type": "running",
       "distance": 6.07,

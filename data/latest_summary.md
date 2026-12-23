@@ -23,12 +23,12 @@
 
 ## Today's Workout
 
-- **Malolos - Run + Strides/Hills** — 6.07km · 46:06 · 7:36/km · HR 140/156 max
+- **BHM W14: Run + Strides** — 6.07km · 46:06 · 7:36/km · HR 140/156 max
   - Impact load: 6.6 km
   - TE: Aerobic Base · aerobic 2.8 · anaerobic 0.9
   - MS: 5.06k @ 7:26 141bpm 0.82m 165spm 282ms 8.1cm 239w
   - Readiness 60 → 47 (Take It Easy) · Recovery 18h 18m
-  - 🧠 The six‑rep main set showed a clear negative‑split trend, dropping from 7:46 /km on the first rep to 7:04 /km on the last while average HR climbed from 125 bpm to 152 bpm, staying within the easy‑to‑steady zone prescribed for a mixed run/strides session. Stamina fell from 100 % to 85 % (min 77 %) and the aerobic training effect was modest (2.8), which aligns with the intended low‑to‑moderate load rather than a sub‑threshold or VO2 stimulus. Morning readiness was “Moderate” (score 60), and the post‑run drop to 47 reflects the acute cost of the session rather than a readiness issue. No specific pace or HR target was defined for this workout, so compliance can’t be judged beyond the observed progression.
+  - 🧠 The six 5‑minute reps stayed in the easy‑aerobic zone (7:46 → 7:04 min/km, HR 125 → 152 bpm), well below the sub‑threshold target of ~5:20–5:35 min/km for Tuesday SUT work, so the session ran as a relaxed run + strides rather than a threshold stimulus. Stamina fell from 100 % to 85 % (minimum 77 %) and the post‑exercise readiness dropped to 47, reflecting the moderate acute load (81.5) without any anaerobic benefit. With a moderate morning readiness (score 60), the effort was appropriate for an easy day but did not contribute to the sub‑threshold volume needed in this bridge phase.
 
 ## Next Session
 - **Planned:** Thu, Dec 24 — 6K: 4x3 min at 5:06-5:10 (floor 5:05), 2:00 walk-jog. First 60s no faster than 5:08 & rep 4 no faster than rep 1 OR 
@@ -58,7 +58,7 @@ Anaerobic capacity or 5k TT
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| W | Run + Strides/Hills | 6.1k · 46:06 | 82 |
+| W | BHM W14: Run + Strides | 6.1k · 46:06 | 82 |
 | T | 2x8min Sub-T | 6k · 40:20 | 113 |
 | M | Rest | — | — |
 | S | Malolos Run | 15k · 1:52:19 | 122 |
