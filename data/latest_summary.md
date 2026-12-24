@@ -1,33 +1,39 @@
 # Daily Check — 2026-12-25
 
 ## Morning Check
-- **Daily tier:** UNRANKED — RHR or last-night HRV unavailable.
-- **3-day trend:** RHR 60.0 bpm · HRV 50.7 ms
+- **Daily tier:** GREEN — run as planned.
+- **RHR + HRV:** 59 bpm / 43 ms
+- **3-day trend:** RHR 58.7 bpm · HRV 47.0 ms
 - **Trend override:** none triggered
+- **Sleep rule:** 7.88h — no sleep flag
 - **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
 - **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
 
-## Readiness: -/100
+## Readiness: 57/100 (Moderate)
+> Listen To Your Body
 
-- **RHR:** 63 bpm (7d avg: 59.7 bpm, trending flat)
+- **VO₂max:** 45.5 ml/kg/min (Garmin precise)
+- **RHR:** 59 bpm (7d avg: 59.1 bpm, trending down)
+- ⚠️ **HRV:** 43ms (7d avg: 43ms) · below 45–57ms
+- **Sleep:** 7h53 / 6h40 need (1h13 over) · score 81 · 7d avg 6h34 · 3/7 nights below need
+- **Recovery remaining:** 0h00
+- ⚠️ **Limiter:** Hrv (42%)
+- **Also soft:** Stress History, Sleep History
 
 ## Today's Session
 - **Planned:** Fri, Dec 25 — REST + Core
 - **Recommendation:** Proceed as planned
-- **Reason:** low 7-day sleep average (6.4h).
+- **Reason:** last-night HRV is below the balanced band.
 - **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Friday core/hip‑stability strength session (no running).  
-
-**Workout execution** – 1️⃣ Warm‑up: 5 min easy joint‑mobility circuit (hip circles, leg swings, inchworms).  
-2️⃣ Main set: 3 × 10 reps each of glute bridge, single‑leg deadlift, side‑plank (30 s), banded clamshell, bird‑dog – focus on controlled tempo and quality of movement, not max load.  
-3️⃣ Cool‑down: 3‑4 min light static stretching for hips, hamstrings, and lower back.  
-
-**Readiness rationale** – Resting HR 63 bpm is within your normal range; there’s no load or HRV data suggesting excess fatigue, and Friday is a low‑impact strength day, so the body should be ready for the session.  
-
-**In‑session guardrails** – If your heart rate spikes > 150 bpm during the warm‑up, you feel unusually sluggish, or any joint/pain arises, cut the load in half (e.g., 2 sets only) or switch to a mobility‑only routine. Keep hydration handy for the early‑morning heat, and prioritize good form over weight.
+- **Decision** – Proceed with today’s scheduled **core/hip‑stability strength session**, but keep the volume/intensity modest (e.g., 2‑3 circuit rounds) in case the low HRV reflects lingering nervous‑system fatigue.  
+- **Workout execution** –  
+  1. **Warm‑up (≈10 min):** light jog or brisk walk (3 min), followed by dynamic leg swings, walking lunges, and hip‑circles (7 min).  
+  2. **Main set:** 2‑3 rounds of the prescribed core/hip circuit (glute bridges, clamshells, single‑leg RDLs, side planks, bird‑dogs). Aim for 12‑15 reps per exercise, RPE ≈ 5‑6; keep rest between exercises ≤ 30 s.  
+  3. **Cool‑down:** 5 min of static hip‑flexor, hamstring, and glute stretches, plus 2‑3 min of easy diaphragmatic breathing.  
+- **Readiness rationale** – Sleep
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -43,11 +49,16 @@ _Most recent activity (2026-12-24):_
 
 ## Load & Trends
 
+- **ACWR:** 0.8 (Optimal) — acute 504 / chronic 599 (chronic range 479.2–898.5)
 - **7-day volume:** 39.18km vs 28-day avg 41.4km (-5%)
 - **Running tolerance:** 63.9% (Medium) — 39.2km of 67km weekly cap
 - **Impact load:** 42.8 km
-- **Sleep (7d avg):** 6h22, 3/7 nights below need, trending up
-- **RHR (7d avg):** 59.7, trending flat
+- **Aerobic Low:** 1019.1 (target 607–1151 — in range)
+- **Aerobic High:** 1390.3 (target 916–1460 — in range)
+- ⚠️ **Anaerobic:** 13.2 (target 217–544 — -204 under)
+- ⚠️ **Load focus:** Anaerobic Shortage
+- **Sleep (7d avg):** 6h34, 3/7 nights below need, trending up
+- **RHR (7d avg):** 59.1, trending down
 - **HRV:** trending up
 
 ## This Week (Dec 19–25)
