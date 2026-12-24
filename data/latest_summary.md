@@ -29,7 +29,7 @@
   - Intervals: 4 work reps · pace drift -2.1% · HR +7bpm
   - MS: 2.38k @ 5:03 158bpm 1.07m 182spm 238ms 8.3cm 334w
   - Readiness 54 → 38 (Take It Easy) · Recovery 22h 18m
-  - 🧠 The four 3‑minute repeats averaged 5:04 /km, which sits comfortably inside the prescribed VO2‑max pace window (≈4:50–5:15 /km), and the 7 bpm rise in rep HR (154 → 161 bpm) shows a modest upward drift despite the early‑morning heat. However, the time‑weighted HR of 158 bpm remains well below the typical VO2‑max HR range (≈170–178 bpm), suggesting the cardiovascular stimulus was lighter than intended for a true VO2‑max interval. The −2.1 % pace‑efficiency drift indicates the reps got slightly faster, yet stamina fell from 99 % to a low of 71 % and the post‑run readiness dropped to 38, flagging noticeable fatigue that may merit a recovery‑oriented day before the next Thursday quality session.
+  - 🧠 The four 3‑minute VO₂ intervals hit the intended intensity: the average rep pace of 5:04 /km sits squarely in the 4:50–5:15 /km VO₂‑max window, and the -2.1 % pace‑efficiency drift reflects a modest speed gain from the first to the last rep (5:07 → 5:00). Heart‑rate stayed 154–161 bpm, a few beats below the typical 170–178 bpm VO₂ zone, likely dampened by the early‑morning heat and a moderate morning readiness score of 54. The drop in stamina (99 → 76 %) and the –8 body‑battery impact, together with a load of 126.3, suggest notable cumulative fatigue; prioritize recovery (e.g., easy run or extra sleep) before the next quality session.
 
 ## Next Session
 - **Planned:** Fri, Dec 25 — REST + Core
