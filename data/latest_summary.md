@@ -29,7 +29,7 @@
   - Intervals: 4 work reps · pace drift -2.1% · HR +7bpm
   - MS: 2.38k @ 5:03 158bpm 1.07m 182spm 238ms 8.3cm 334w
   - Readiness 54 → 38 (Take It Easy) · Recovery 22h 18m
-  - 🧠 The four 3‑minute intervals were paced at an average 5:04 /km, which sits comfortably inside your prescribed VO₂max range (4:50–5:15 /km), but the corresponding heart‑rates (154 → 161 bpm) remained well below the typical VO₂max zone (~170–178 bpm), suggesting the stimulus was more pace‑driven than cardiovascular. The –2.1 % pace‑efficiency drift and the 7 bpm HR rise across reps show a modest improvement in speed while the body’s stamina score fell from 99 to 76 (min 71), indicating noticeable fatigue from the session. Given a moderate morning readiness (score 54) and a post‑run drop to 38, you’ve earned a recovery‑focused day to rebuild before the next quality workout.
+  - 🧠 The four 3‑minute VO₂‑max reps were run at 5:07 – 5:00 /km (average 5:04 /km), which sits squarely in the prescribed VO₂‑max pace band (≈4:50‑5:15 /km). Heart‑rate rose from 154 bpm in the first rep to 161 bpm in the last, but the time‑weighted average HR of 158 bpm remains well below the typical VO₂‑max HR range (≈170‑178 bpm), suggesting the cardiovascular stimulus was lighter than the pace alone would imply. The –2.1 % pace drift shows a modest speeding‑up across reps, while stamina dropped from 99 % to 76 % and post‑run readiness fell to 38, indicating noticeable fatigue despite the moderate morning readiness score (54). For the bridge phase, the pacing is on target, but you may want to ensure HR climbs into the VO₂‑max zone to guarantee the intended aerobic stimulus.
 
 ## Next Session
 - **Planned:** Fri, Dec 25 — REST + Core
