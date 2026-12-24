@@ -52,7 +52,7 @@ jobs:
       - name: Install Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install 'garminconnect>=0.3.21' requests gspread oauth2client google-genai openai
+          pip install 'garminconnect>=0.3.21' requests gspread oauth2client google-genai openai pynacl
 
       - name: Prepare Garmin token store
         env:
@@ -70,6 +70,14 @@ jobs:
           GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
         run: |
           python run_garmin_to_json.py --date "$EXPORT_DATE"
+
+      - name: Persist refreshed Garmin tokens to repository secret
+        env:
+          GARMIN_TOKENSTORE: ~/.garminconnect
+          GARMIN_SECRET_UPDATE_TOKEN: ${{ secrets.GARMIN_SECRET_UPDATE_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python update_garmin_tokens_secret.py
 
       - name: Add Garmin Sleep Need
         env:
