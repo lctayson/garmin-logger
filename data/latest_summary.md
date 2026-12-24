@@ -19,10 +19,15 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s scheduled core/hip‑stability strength session; no need to downgrade or replace it.  
-- **Workout execution:** Start with 5‑10 min of easy dynamic warm‑up (leg swings, hip circles, light jog). Follow your usual core/hip routine (e.g., planks, side‑planks, glute bridges, clamshells, single‑leg dead‑lifts) at the prescribed sets/reps, then finish with a brief stretch of the hips, hamstrings and lower back.  
-- **Readiness rationale:** Resting HR 63 bpm is within your normal range and shows no sign of elevated stress; with no other adverse metrics (sleep, HRV, load spikes) the overall readiness picture is neutral‑positive, so the planned strength work is appropriate.  
-- **In‑session guardrails:** Watch for any sudden hip or low‑back discomfort, unusually high perceived effort, or a rapid HR rise during the warm‑up; if any appear, cut the load in half or skip the more demanding exercises and focus on mobility/activation only. Keep hydration up for the morning heat and prioritize good form over heavy loading.
+**Decision** – Proceed with today’s scheduled Friday core/hip‑stability strength session (no running).  
+
+**Workout execution** – 1️⃣ Warm‑up: 5 min easy joint‑mobility circuit (hip circles, leg swings, inchworms).  
+2️⃣ Main set: 3 × 10 reps each of glute bridge, single‑leg deadlift, side‑plank (30 s), banded clamshell, bird‑dog – focus on controlled tempo and quality of movement, not max load.  
+3️⃣ Cool‑down: 3‑4 min light static stretching for hips, hamstrings, and lower back.  
+
+**Readiness rationale** – Resting HR 63 bpm is within your normal range; there’s no load or HRV data suggesting excess fatigue, and Friday is a low‑impact strength day, so the body should be ready for the session.  
+
+**In‑session guardrails** – If your heart rate spikes > 150 bpm during the warm‑up, you feel unusually sluggish, or any joint/pain arises, cut the load in half (e.g., 2 sets only) or switch to a mobility‑only routine. Keep hydration handy for the early‑morning heat, and prioritize good form over weight.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
