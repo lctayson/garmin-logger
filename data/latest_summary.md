@@ -28,21 +28,23 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision – proceed as planned**  
-Your readiness is “moderate” (score 57) but resting HR is low (59 bpm) and sleep quality is good. Load is in the optimal ACWR zone (0.8). Nothing indicates a need to skip today’s core/hip‑stability strength session; just keep the intensity moderate.
+**Decision:** Proceed with today’s scheduled **Friday strength/hip‑stability session**, but keep the load light‑moderate; if you feel unusually fatigued, cut the volume in half or skip the second circuit.  
 
-**Workout execution**  
-- **Warm‑up (5‑10 min):** light cardio (e.g., jog or bike) + dynamic hip‑mobility drills (leg swings, hip circles, world’s greatest stretch).  
-- **Main set (≈30 min):** 3 × circuit, 60 s per exercise, 30 s rest between stations:  
-  1. Single‑leg Romanian dead‑lift (10 each leg)  
-  2. Pallof press (12 each side)  
-  3. Glute bridge march (15 each leg)  
-  4. Plank with shoulder tap (30 s)  
-  5. Side‑lying clam shells (15 each side)  
-  Rest 2 min between circuits; focus on controlled form, RPE ≈ 6‑7.  
-- **Cool‑down (5 min):** static hip‑flexor, hamstring, and lumbar stretches; deep‑breathing.
+**Workout execution:**  
+- **Warm‑up:** 5 min dynamic mobility (leg swings, hip circles, inchworms) → 2 × 30 s body‑weight glute bridges, 10 s rest.  
+- **Main set:** 3 rounds of – 12 × single‑leg dead‑lift (light kettlebell), 12 × banded lateral walks, 8 × single‑leg RDL, 10 × bird‑dog; **rest 90 s** between rounds.  
+- **Cool‑down:** 4 min easy stretch focusing on hamstrings, glutes, hip flexors; deep‑breathing to bring HR down.  
 
-**
+**Readiness rationale:**  
+- Sleep ≈ 8 h and sleep‑score 81 → recovery‑time is “very good.”  
+- Resting HR is low (59 bpm), a sign of good baseline fitness.  
+- HRV is low (43 ms, 42 % of baseline, marked **UNBALANCED**); this suggests the autonomic system is still a bit suppressed.  
+- Acute‑load (504) vs chronic (599) yields ACWR 0.8 (optimal), so overall training stress is within tolerance.  
+- The moderate readiness score (57) is driven mainly by HRV; it does not mandate a full rest day but advises a **conservative effort** on strength work.  
+
+**In‑session guardrails:**  
+- Watch for form breakdown or excessive heart‑rate spikes (> 150 bpm) during the main set; if they appear, drop the weight or finish the round with body‑weight only.  
+- If
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
