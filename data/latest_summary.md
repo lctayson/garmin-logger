@@ -28,17 +28,16 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision – Proceed, but tone it down**  
-Your overall readiness is moderate (score 57) with a good resting HR (59 bpm) and solid sleep, but HRV is low (42 % of baseline) indicating lingering fatigue. A strength/hip‑stability day is low‑impact enough to run, but reduce volume or load by ~20 % and stop if form deteriorates.
+**Decision:** Proceed with today’s scheduled **core/hip‑stability strength session**, but trim the load (e.g., drop one set or use lighter resistance) to respect the moderate HRV reading.
 
-**Workout execution (Friday Strength)**  
-- **Warm‑up:** 8‑10 min easy jog or bike + dynamic hip/leg drills (leg swings, hip circles, glute bridges).  
-- **Main set:** 3 rounds of the prescribed core/hip circuit (e.g., 12 × single‑leg dead‑lifts, 15 × clam shells, 30‑sec side‑plank each side, 20 × banded monster walks). Keep the load light‑to‑moderate; aim for 2‑3 RPE rather than maximal effort.  
-- **Recovery:** 60‑90 s of light walking or easy cycling between rounds; sip water, keep breathing steady.  
-- **Cool‑down:** 5 min gentle mobility (hip flexor stretch, hamstring roll‑out, foam‑roll quads) and diaphragmatic breathing.
+**Workout execution:**  
+- **Warm‑up:** 5 min easy jog or brisk walk + dynamic hip‑mobility drills (leg swings, hip circles).  
+- **Main set:** 3 × 8‑12 reps of each core/hip exercise (e.g., single‑leg glute bridge, side‑plank, bird‑dog, clamshells) at a weight that lets you keep flawless form; omit any heavy kettlebell or bar work you’d normally add on a “hard” day.  
+- **Cool‑down:** 5 min gentle stretching focusing on hips, glutes, and lower back.
 
-**Readiness rationale**  
-- **Sleep:** 7.9 h, sleep‑
+**Readiness rationale:** Sleep was solid (≈8 h, score 81) and resting HR is low (59 bpm), indicating good overall recovery. However, HRV is down to 43 ms (42 % of baseline) and flagged “UNBALANCED,” suggesting the autonomic system is still a bit taxed. Load metrics are favorable (ACWR 0.8, acute load < chronic), so a light‑to‑moderate strength day is appropriate—no need to skip entirely, just avoid taxing the nervous system further.
+
+**In‑session guardrails:** If your heart rate spikes >100 bpm during the warm‑
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
