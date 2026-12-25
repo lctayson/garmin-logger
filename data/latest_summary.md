@@ -28,16 +28,16 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision:** Proceed with today’s scheduled **core/hip‑stability strength session**, but trim the load (e.g., drop one set or use lighter resistance) to respect the moderate HRV reading.
+**Decision** – Proceed with today’s planned **Friday Strength A (hip‑extension / power) session**, but keep the load moderate (e.g., 2‑3 × 8‑10 reps per exercise) and be ready to cut a set if you feel unusually heavy.
 
-**Workout execution:**  
-- **Warm‑up:** 5 min easy jog or brisk walk + dynamic hip‑mobility drills (leg swings, hip circles).  
-- **Main set:** 3 × 8‑12 reps of each core/hip exercise (e.g., single‑leg glute bridge, side‑plank, bird‑dog, clamshells) at a weight that lets you keep flawless form; omit any heavy kettlebell or bar work you’d normally add on a “hard” day.  
-- **Cool‑down:** 5 min gentle stretching focusing on hips, glutes, and lower back.
+**Workout execution** –  
+- **Warm‑up**: 5‑7 min easy jog or bike + dynamic hip‑mobility (leg swings, glute bridges, world’s greatest stretch).  
+- **Main set**: Power/hip‑extension circuit (e.g., single‑leg deadlift, kettlebell swing, Bulgarian split squat, glute‑bridge march). Perform 2–3 × 8–10 reps per movement at a weight that feels “hard but controlled” (RPE ≈ 7).  
+- **Cool‑down**: 5 min easy walk + static stretching for hamstrings, hip flexors, and glutes.
 
-**Readiness rationale:** Sleep was solid (≈8 h, score 81) and resting HR is low (59 bpm), indicating good overall recovery. However, HRV is down to 43 ms (42 % of baseline) and flagged “UNBALANCED,” suggesting the autonomic system is still a bit taxed. Load metrics are favorable (ACWR 0.8, acute load < chronic), so a light‑to‑moderate strength day is appropriate—no need to skip entirely, just avoid taxing the nervous system further.
-
-**In‑session guardrails:** If your heart rate spikes >100 bpm during the warm‑
+**Readiness rationale** –  
+- HRV is low (42 % of baseline) → signal of accumulated fatigue.  
+- Sleep quantity (≈ 7.9 h) and quality (score 81) are good, and resting HR is low (59
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
