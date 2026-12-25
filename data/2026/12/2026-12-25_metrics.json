@@ -46,12 +46,12 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "**Decision** – Proceed with today’s scheduled **core/hip‑stability strength session**, but trim volume/intensity (e.g., 2 × the usual circuit instead of 3) to respect the moderate HRV dip.\n\n**Workout execution** – Warm‑up: 5‑8 min easy jog or bike + dynamic hip‑mobility moves (leg swings, hip circles).  \nMain set: the prescribed core/hip circuit (e.g., planks, side‑planks, glute bridges, single‑leg dead‑lifts) at moderate load; aim for 2 rounds of the full set, keeping RPE ≤ 6.  \nCool‑down: 5 min gentle stretching focusing on hips, glutes and lower back.\n\n**Readiness rationale** – Sleep was solid (≈ 8 h, score 81) and ACWR is optimal (0.8), indicating overall load is manageable. Resting HR is low (59 bpm), a good sign of baseline recovery, but **HRV is unbalanced (43 ms, 42 % of baseline)**, suggesting the autonomic system is still a bit taxed. Hence the “listen to your body” flag: keep the session light rather than full‑volume.\n\n**In‑session guardrails** – During",
+    "ai_analysis": "**Decision** – Proceed with today’s planned **core/hip‑stability strength session**, but keep the load ≈ 70 % of your usual intensity; if you feel unusually fatigued or notice a high heart‑rate response, cut the volume short and treat it as an active‑recovery day.\n\n**Workout execution** –   \n- **Warm‑up**: 5‑10 min of easy mobility (leg swings, hip circles, plank walk‑outs).  \n- **Main set**: 3 circuits of 8‑10 reps each: single‑leg Romanian dead‑lift, side‑plank with hip dip, banded clamshells, glute bridge march, and reverse‑lunge‑to‑high‑knee; 60‑90 s rest between circuits.  \n- **Cool‑down**: 5 min of static stretching for glutes, hamstrings, and hip flexors + 1‑2 min diaphragmatic breathing.\n\n**Readiness rationale** – Your overall readiness is “moderate” (score 57) with good sleep (7.9 h, score 81) and optimal ACWR (0.8). The main flag is a low HRV (42 % of baseline) indicating residual sympathetic stress, but resting HR is low (59 bpm",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "health": {
-    "steps": 71
+    "steps": 154
   },
   "sleep": {
     "deep_h": 0.6,
@@ -900,7 +900,7 @@
       [
         "2026-12-25",
         57,
-        7,
+        12,
         70,
         13
       ]
