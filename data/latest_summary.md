@@ -1,36 +1,30 @@
-# Daily Check — 2026-12-25
+# Daily Check — 2026-12-26
 
 ## Morning Check
-- **Daily tier:** GREEN — run as planned.
-- **RHR + HRV:** 59 bpm / 43 ms
-- **3-day trend:** RHR 58.7 bpm · HRV 47.0 ms
+- **Daily tier:** UNRANKED — RHR or last-night HRV unavailable.
+- **3-day trend:** RHR 59.7 bpm · HRV 47.0 ms
 - **Trend override:** none triggered
-- **Sleep rule:** 7.88h — no sleep flag
+- **Sat long:** GREEN: full; finish only if Thu controlled, sleep >=6.5h and legs normal | AMBER: full, no finish | RED: ~10K max
 - **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
 - **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
 
-## Readiness: 57/100 (Moderate)
-> Listen To Your Body
+## Readiness: -/100
 
-- **VO₂max:** 45.5 ml/kg/min (Garmin precise)
-- **RHR:** 59 bpm (7d avg: 59.1 bpm, trending down)
-- ⚠️ **HRV:** 43ms (7d avg: 43ms) · below 45–57ms
-- **Sleep:** 7h53 / 6h40 need (1h13 over) · score 81 · 7d avg 6h34 · 3/7 nights below need
-- **Recovery remaining:** 0h00
-- ⚠️ **Limiter:** Hrv (42%)
-- **Also soft:** Stress History, Sleep History
+- **RHR:** 60 bpm (7d avg: 59 bpm, trending flat)
 
 ## Today's Session
-- **Planned:** Fri, Dec 25 — REST + Core
+- **Planned:** Sat, Dec 26 — 12K EZ, HR ≤150
 - **Recommendation:** Proceed as planned
-- **Reason:** last-night HRV is below the balanced band.
+- **Reason:** Available readiness, recovery-trend, and load indicators do not show a combination of major warnings.
 - **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned core/hip‑stability strength session, but keep the load moderate (≈70 % of your usual volume) and be ready to cut a set if you feel unusually heavy‑legged or a rapid HR rise.
+**Decision** – Proceed with today’s scheduled long‑run (easy aerobic) and keep the optional half‑marathon‑finish only if you feel fully recovered; no red flags in the limited readiness data.
 
-**Workout execution** – Warm‑up: 5 min of dynamic hip/leg mobility (leg swings, hip circles, body‑weight glute bridges). Main set: 3 × circuit of 8‑10 reps each – single‑leg deadlift, clamshell, lateral band walk, reverse‑lunge + twist, plus 45‑s plank & 30‑s side‑plank each side; rest 60 s between circuits. Cool‑
+**Workout execution (as per the plan)**  
+- Warm‑up: 10‑15 min easy jog, staying in the Recovery/Easy zone (≤150 bpm).  
+- Main set: steady‑state run at Easy aerobic pace (≈6
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -46,40 +40,35 @@ _Most recent activity (2026-12-24):_
 
 ## Load & Trends
 
-- **ACWR:** 0.8 (Optimal) — acute 504 / chronic 599 (chronic range 479.2–898.5)
-- **7-day volume:** 39.18km vs 28-day avg 41.4km (-5%)
-- **Running tolerance:** 63.9% (Medium) — 39.2km of 67km weekly cap
-- **Impact load:** 42.8 km
-- **Aerobic Low:** 1019.1 (target 607–1151 — in range)
-- **Aerobic High:** 1390.3 (target 916–1460 — in range)
-- ⚠️ **Anaerobic:** 13.2 (target 217–544 — -204 under)
-- ⚠️ **Load focus:** Anaerobic Shortage
-- **Sleep (7d avg):** 6h34, 3/7 nights below need, trending up
-- **RHR (7d avg):** 59.1, trending down
-- **HRV:** trending up
+- **7-day volume:** 33.16km vs 28-day avg 39.0km (-15%)
+- **Running tolerance:** 53.1% (Medium) — 33.2km of 67km weekly cap
+- **Impact load:** 35.6 km
+- **Sleep (7d avg):** 7h03, 3/7 nights below need, trending flat
+- **RHR (7d avg):** 59.0, trending flat
+- **HRV:** trending flat
 
-## This Week (Dec 19–25)
+## This Week (Dec 20–26)
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
+| S | Rest | — | — |
 | F | Rest | — | — |
 | T | BHM W14: 4x3min VO₂ Int | 6k · 40:55 | 126 |
 | W | BHM W14: Run + Strides | 6.1k · 46:06 | 82 |
 | T | 2x8min Sub-T | 6k · 40:20 | 113 |
 | M | Rest | — | — |
 | S | Malolos Run | 15k · 1:52:19 | 122 |
-| S | Malolos Run | 6k · 45:23 | 58 |
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 5 | 39.18 km | 4:45:03 | 500.7 |
+| 4 | 33.16 km | 3:59:40 | 442.9 |
 
 ## Recent 4 Weeks
-_Average weekly running: 41.4 km_
+_Average weekly running: 39 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Dec 19–25 | 39.18 km | — | 500.7 |
-| Dec 12–18 | 46.18 km | — | 647.6 |
-| Dec 5–11 | 45.61 km | 27 min | 673.4 |
-| Nov 28–Dec 4 | 34.68 km | 48 min | 682.6 |
+| Dec 20–26 | 33.16 km | — | 442.9 |
+| Dec 13–19 | 37.18 km | — | 562.8 |
+| Dec 6–12 | 46.61 km | 27 min | 686 |
+| Nov 29–Dec 5 | 39.15 km | 48 min | 556.9 |
