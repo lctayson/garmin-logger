@@ -28,16 +28,11 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **Friday Strength A (hip‑extension / power) session**, but keep the load moderate (e.g., 2‑3 × 8‑10 reps per exercise) and be ready to cut a set if you feel unusually heavy.
+**Decision** – Proceed with today’s scheduled **core/hip‑stability strength session**, but keep the volume/intensity modest (e.g., 2‑3 × the usual number of sets) and listen to any early fatigue signals.
 
-**Workout execution** –  
-- **Warm‑up**: 5‑7 min easy jog or bike + dynamic hip‑mobility (leg swings, glute bridges, world’s greatest stretch).  
-- **Main set**: Power/hip‑extension circuit (e.g., single‑leg deadlift, kettlebell swing, Bulgarian split squat, glute‑bridge march). Perform 2–3 × 8–10 reps per movement at a weight that feels “hard but controlled” (RPE ≈ 7).  
-- **Cool‑down**: 5 min easy walk + static stretching for hamstrings, hip flexors, and glutes.
+**Workout execution** – The plan calls for a brief dynamic warm‑up (leg swings, hip circles, light band activation), followed by the prescribed core/hip circuit (e.g., planks, side‑planks, glute bridges, clamshells). Perform the listed reps/sets, then finish with a short mobility cool‑down (foam‑roll hips/quads, gentle stretch). *Do not add extra cardio or heavy loading beyond the scheduled routine.*
 
-**Readiness rationale** –  
-- HRV is low (42 % of baseline) → signal of accumulated fatigue.  
-- Sleep quantity (≈ 7.9 h) and quality (score 81) are good, and resting HR is low (59
+**Readiness rationale** – Readiness score is moderate (
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
