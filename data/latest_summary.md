@@ -28,23 +28,9 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision:** Proceed with today’s scheduled **Friday strength/hip‑stability session**, but keep the load light‑moderate; if you feel unusually fatigued, cut the volume in half or skip the second circuit.  
+**Decision** – Proceed with today’s planned core/hip‑stability strength session, but keep the load moderate (≈70 % of your usual volume) and be ready to cut a set if you feel unusually heavy‑legged or a rapid HR rise.
 
-**Workout execution:**  
-- **Warm‑up:** 5 min dynamic mobility (leg swings, hip circles, inchworms) → 2 × 30 s body‑weight glute bridges, 10 s rest.  
-- **Main set:** 3 rounds of – 12 × single‑leg dead‑lift (light kettlebell), 12 × banded lateral walks, 8 × single‑leg RDL, 10 × bird‑dog; **rest 90 s** between rounds.  
-- **Cool‑down:** 4 min easy stretch focusing on hamstrings, glutes, hip flexors; deep‑breathing to bring HR down.  
-
-**Readiness rationale:**  
-- Sleep ≈ 8 h and sleep‑score 81 → recovery‑time is “very good.”  
-- Resting HR is low (59 bpm), a sign of good baseline fitness.  
-- HRV is low (43 ms, 42 % of baseline, marked **UNBALANCED**); this suggests the autonomic system is still a bit suppressed.  
-- Acute‑load (504) vs chronic (599) yields ACWR 0.8 (optimal), so overall training stress is within tolerance.  
-- The moderate readiness score (57) is driven mainly by HRV; it does not mandate a full rest day but advises a **conservative effort** on strength work.  
-
-**In‑session guardrails:**  
-- Watch for form breakdown or excessive heart‑rate spikes (> 150 bpm) during the main set; if they appear, drop the weight or finish the round with body‑weight only.  
-- If
+**Workout execution** – Warm‑up: 5 min of dynamic hip/leg mobility (leg swings, hip circles, body‑weight glute bridges). Main set: 3 × circuit of 8‑10 reps each – single‑leg deadlift, clamshell, lateral band walk, reverse‑lunge + twist, plus 45‑s plank & 30‑s side‑plank each side; rest 60 s between circuits. Cool‑
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
