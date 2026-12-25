@@ -29,15 +29,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Saturday long run (easy‑aerobic focus, optional HM‑effort finish). No red flags in your readiness data to warrant a recovery day.
+**Decision** – Readiness looks solid (resting HR 60 bpm, HRV balanced, good sleep, low ACWR). Proceed with the scheduled Saturday long‑run; no need to downgrade, just stay flexible for heat.  
 
-**Workout execution (typical Bridge‑phase Saturday)**  
-- **Warm‑up**: 10 min easy jog + 4 × 20 s strides, gradual build to sub‑threshold HR.  
-- **Main set**: Run at easy aerobic pace (≈6 : 40–7 : 15 /km, HR ≈ 145‑155 bpm) for the planned duration/dist (usually 90–120 min). If you feel fully recovered, you may add a **HM‑effort finish**: last 2 km at ~5 : 20–5 : 30 /km (≈158‑168 bpm).  
-- **Recovery**: No formal intervals; keep HR in zone 6 after any effort surge.  
-- **Cool‑down**: 10 min very easy jog + light stretching.
+**Workout execution** – - Warm‑up: 10‑15 min easy jog (≈7:30 /km, HR ≤150 bpm).  
+‑ Main set: Run the prescribed distance at easy‑aerobic pace (≈6:40‑7:15 /km, HR 145‑155 bpm). If you feel strong after the first 70 % of the run, finish the last 3‑5 km at sub‑threshold effort (≈5:20‑5:35 /km, HR ≈160‑168 bpm) – this is the optional HM‑effort finish listed for the week.  
+‑ Cool‑down: 10 min relaxed jog + light stretching.  
 
-**Readiness rationale** – Sleep: 7 h, score 84 (
+**Readiness rationale** – Your HRV is only 2 ms below the 7‑day mean, but the “BALANCED” flag and the “Recovered
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
