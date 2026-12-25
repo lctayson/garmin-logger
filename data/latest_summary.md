@@ -28,22 +28,15 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Friday core‑/hip‑stability strength session, but keep the volume/intensity a touch lighter than a “hard” day in case the moderate readiness turns into fatigue.
+**Decision** – Proceed with today’s scheduled **core/hip‑stability strength session**, but trim volume/intensity (e.g., 2 × the usual circuit instead of 3) to respect the moderate HRV dip.
 
-**Workout execution**  
-- **Warm‑up:** 5 min easy jog or brisk walk + dynamic hip‑mobility drills (leg swings, glute bridges, world’s greatest stretch).  
-- **Main set:** 3 circuits of 45 s each exercise, 15 s rest between moves, 60 s rest between circuits:  
-  1. Single‑leg Romanian dead‑lift (body‑weight or light kettlebell)  
-  2. Side‑plank hip‑abduction (each side)  
-  3. Banded monster‑walks (both directions)  
-  4. Pallof press (each side)  
-- **Cool‑down:** 4 min gentle mobility + static hip/flexor stretch, breathing focus.  
+**Workout execution** – Warm‑up: 5‑8 min easy jog or bike + dynamic hip‑mobility moves (leg swings, hip circles).  
+Main set: the prescribed core/hip circuit (e.g., planks, side‑planks, glute bridges, single‑leg dead‑lifts) at moderate load; aim for 2 rounds of the full set, keeping RPE ≤ 6.  
+Cool‑down: 5 min gentle stretching focusing on hips, glutes and lower back.
 
-**Readiness rationale**  
-- Resting HR 59 bpm is low → good systemic recovery.  
-- Sleep ≈ 8 h and sleep‑score 81 (good) support training.  
-- HRV is low (43 ms, “unbalanced”) and HRV‑percent 42 % (moderate) flag a slight nervous‑system dip, but it’s consistent with the 7‑day average, so it’s not a sudden drop.  
-- ACWR 0.8 (optimal) and load metrics
+**Readiness rationale** – Sleep was solid (≈ 8 h, score 81) and ACWR is optimal (0.8), indicating overall load is manageable. Resting HR is low (59 bpm), a good sign of baseline recovery, but **HRV is unbalanced (43 ms, 42 % of baseline)**, suggesting the autonomic system is still a bit taxed. Hence the “listen to your body” flag: keep the session light rather than full‑volume.
+
+**In‑session guardrails** – During
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
