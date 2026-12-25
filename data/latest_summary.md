@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.3 · anaerobic 0
   - MS: 12.03k @ 7:17 144bpm 0.82m 168spm 278ms 8.1cm 243w
   - Readiness 74 → 57 (Recovery In Progress) · Recovery 23h 24m
-  - 🧠 The 12‑rep main set held an average pace of 7:18 /km (range 7:47–7:06) while heart rate rose steadily from 127 bpm to 151 bpm, staying squarely in the easy‑aerobic zone and never reaching the sub‑threshold target of ~5:20–5:35 /km. Stamina fell from 100 % to a low of 74 % and body‑battery dropped 17 points, which aligns with the moderate load of 111.6 AU and the 57  readiness score recorded after the run. No anaerobic stimulus was present (anaerobic TE = 0.0), so the session contributed to aerobic base but did not provide the VO₂‑max intensity needed for the upcoming half‑marathon phase. If the goal is to maintain sub‑threshold quality on Tuesdays, consider adding a short faster segment (≈5:30 /km) after the easy repetitions to secure a true threshold stimulus.
+  - 🧠 The 12‑rep main set lasted 87 min 33 s at an average pace of 7:18 /km, slipping from a 7:47 start to a low of 7:06 /km by the final reps while heart‑rate rose steadily from 127 bpm to 151 bpm, staying within the easy aerobic zone (≈145‑155 bpm) and providing a pure aerobic‑base stimulus (AEROBIC_BASE 3.3, no anaerobic benefit). Stamina fell from 100 % to 74 % and body‑battery dropped –17 pts, with a moderate acute load of 111.6, which is expected for a 12‑km easy run in the bridge phase. Morning readiness was “Recovered And Ready” (score 74), so the session’s intensity and volume were appropriate and did not overtax the athlete’s current recovery status.
 
 ## Next Session
 - **Planned:** Sun, Dec 27 — 8k EZ @ 6:50–7:20 ≤150bpm w/ 6-8x10s hills
