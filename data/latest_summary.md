@@ -29,13 +29,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Readiness looks solid (resting HR 60 bpm, HRV balanced, good sleep, low ACWR). Proceed with the scheduled Saturday long‑run; no need to downgrade, just stay flexible for heat.  
+**Decision** – Readiness is “Recovered and Ready” (HRV balanced, resting HR 60 bpm, good sleep) and ACWR is low, so you can **run today as scheduled**. Keep the optional HM‑pace finish only if you feel fresh after the easy portion.
 
-**Workout execution** – - Warm‑up: 10‑15 min easy jog (≈7:30 /km, HR ≤150 bpm).  
-‑ Main set: Run the prescribed distance at easy‑aerobic pace (≈6:40‑7:15 /km, HR 145‑155 bpm). If you feel strong after the first 70 % of the run, finish the last 3‑5 km at sub‑threshold effort (≈5:20‑5:35 /km, HR ≈160‑168 bpm) – this is the optional HM‑effort finish listed for the week.  
-‑ Cool‑down: 10 min relaxed jog + light stretching.  
-
-**Readiness rationale** – Your HRV is only 2 ms below the 7‑day mean, but the “BALANCED” flag and the “Recovered
+**Workout execution (typical Saturday long‑run prescription)**  
+- **Warm‑up:** 10 min easy jog, HR ≤ 150 bpm, stay in the Easy aerobic zone (≈6:40‑7:15 /km).  
+- **Main set:** 90‑120 min steady easy run at the same easy‑aerobic pace; keep HR 145‑155 bpm.  
+- **Optional finish:** If after the easy portion you’re still comfortable (HR stays ≤ 162 bpm, no excessive fatigue), add 2‑3 km at your target half‑marathon race pace (~5:40 /km, RPE ≈ 7).  
+- **Cool‑down:** 10 min relaxed jog or walk, bring HR back below 140
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
