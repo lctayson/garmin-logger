@@ -28,14 +28,21 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **core/hip‑stability strength session**, but keep the load ≈ 70 % of your usual intensity; if you feel unusually fatigued or notice a high heart‑rate response, cut the volume short and treat it as an active‑recovery day.
+**Decision – proceed as planned**  
+Your readiness is “moderate” (score 57) but resting HR is low (59 bpm) and sleep quality is good. Load is in the optimal ACWR zone (0.8). Nothing indicates a need to skip today’s core/hip‑stability strength session; just keep the intensity moderate.
 
-**Workout execution** –   
-- **Warm‑up**: 5‑10 min of easy mobility (leg swings, hip circles, plank walk‑outs).  
-- **Main set**: 3 circuits of 8‑10 reps each: single‑leg Romanian dead‑lift, side‑plank with hip dip, banded clamshells, glute bridge march, and reverse‑lunge‑to‑high‑knee; 60‑90 s rest between circuits.  
-- **Cool‑down**: 5 min of static stretching for glutes, hamstrings, and hip flexors + 1‑2 min diaphragmatic breathing.
+**Workout execution**  
+- **Warm‑up (5‑10 min):** light cardio (e.g., jog or bike) + dynamic hip‑mobility drills (leg swings, hip circles, world’s greatest stretch).  
+- **Main set (≈30 min):** 3 × circuit, 60 s per exercise, 30 s rest between stations:  
+  1. Single‑leg Romanian dead‑lift (10 each leg)  
+  2. Pallof press (12 each side)  
+  3. Glute bridge march (15 each leg)  
+  4. Plank with shoulder tap (30 s)  
+  5. Side‑lying clam shells (15 each side)  
+  Rest 2 min between circuits; focus on controlled form, RPE ≈ 6‑7.  
+- **Cool‑down (5 min):** static hip‑flexor, hamstring, and lumbar stretches; deep‑breathing.
 
-**Readiness rationale** – Your overall readiness is “moderate” (score 57) with good sleep (7.9 h, score 81) and optimal ACWR (0.8). The main flag is a low HRV (42 % of baseline) indicating residual sympathetic stress, but resting HR is low (59 bpm
+**
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
