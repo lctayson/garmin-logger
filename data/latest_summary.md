@@ -28,10 +28,17 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s scheduled Friday core/hip‑stability strength session; keep volume moderate (e.g., 2‑3 × the usual circuit) and stop early if you feel unusually heavy‑legged or notice joint pain.  
-- **Execution:** Warm‑up 5 min of dynamic mobility (leg swings, hip circles, bird‑dogs). Main set – 3 rounds of: 30 s plank, 12 × single‑leg glute bridges, 15 s side‑plank each side, 15 × banded clamshells, 10 × single‑leg RDLs; finish with 5 min easy stretching focusing on hips, hamstrings, and lower back.  
-- **Readiness rationale:** Sleep was solid (≈8 h, score 81) and ACWR is optimal (0.8), but HRV is low (42 % of baseline) and the overall readiness score is moderate (57). The primary signal is a modest autonomic dip, not a red‑flag; therefore a normal‑intensity strength day is acceptable but avoid pushing into a high‑fatigue load.  
-- **Guardrails:** During the warm‑up watch your HR – it should stay below ~130 bpm; if it spikes or you feel excessive breathlessness, trim the circuit by one round. Watch for sharp hip or low‑back discomfort; if it appears, skip the single‑leg RDLs and substitute glute bridges only. End with a brief
+**Decision – Proceed, but tone it down**  
+Your overall readiness is moderate (score 57) with a good resting HR (59 bpm) and solid sleep, but HRV is low (42 % of baseline) indicating lingering fatigue. A strength/hip‑stability day is low‑impact enough to run, but reduce volume or load by ~20 % and stop if form deteriorates.
+
+**Workout execution (Friday Strength)**  
+- **Warm‑up:** 8‑10 min easy jog or bike + dynamic hip/leg drills (leg swings, hip circles, glute bridges).  
+- **Main set:** 3 rounds of the prescribed core/hip circuit (e.g., 12 × single‑leg dead‑lifts, 15 × clam shells, 30‑sec side‑plank each side, 20 × banded monster walks). Keep the load light‑to‑moderate; aim for 2‑3 RPE rather than maximal effort.  
+- **Recovery:** 60‑90 s of light walking or easy cycling between rounds; sip water, keep breathing steady.  
+- **Cool‑down:** 5 min gentle mobility (hip flexor stretch, hamstring roll‑out, foam‑roll quads) and diaphragmatic breathing.
+
+**Readiness rationale**  
+- **Sleep:** 7.9 h, sleep‑
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
