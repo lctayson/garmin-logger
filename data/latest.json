@@ -3,6 +3,49 @@
   "_measurement_system": "metric",
   "daily_readiness": {
     "resting_hr_bpm": 60,
+    "hrv_last_night_avg_ms": 44.0,
+    "hrv_7_day_avg_ms": 46.0,
+    "hrv_status": "BALANCED",
+    "sleep_hours": 7.03,
+    "sleep_hours_including_previous_day_nap": 7.03,
+    "sleep_score": 84,
+    "training_status": "Maintaining 2",
+    "acute_load": 402,
+    "chronic_load": 578,
+    "acwr": 0.6,
+    "vo2_max": 45.0,
+    "recovery_time_hours": 0.0,
+    "readiness": {
+      "score": 74,
+      "level": "Moderate",
+      "feedback_short": "Recovered And Ready",
+      "factors": {
+        "sleep_score": {
+          "percent": 78,
+          "feedback": "Good"
+        },
+        "sleep_history": {
+          "percent": 68,
+          "feedback": "Moderate"
+        },
+        "recovery_time": {
+          "percent": 100,
+          "feedback": "Very Good"
+        },
+        "acwr": {
+          "percent": 100,
+          "feedback": "Very Good"
+        },
+        "hrv": {
+          "percent": 92,
+          "feedback": "Good"
+        },
+        "stress_history": {
+          "percent": 58,
+          "feedback": "Moderate"
+        }
+      }
+    },
     "sleep_need": {
       "baseline_hours": 7.0,
       "need_hours": 7.0,
@@ -10,18 +53,73 @@
       "training_feedback": "Chronic",
       "sleep_history_adjustment": "Decreasing",
       "hrv_adjustment": "Increasing",
-      "nap_adjustment": "No Change"
+      "nap_adjustment": "No Change",
+      "next_need_hours": 6.67
     },
-    "previous_day_nap": null,
-    "sleep_hours_including_previous_day_nap": null
+    "previous_day_nap": null
   },
   "health_stats": {
     "resting_heart_rate": 60,
-    "hrv": {},
-    "sleep_stages_hours": {},
+    "hrv": {
+      "last_night_avg_ms": 44.0,
+      "seven_day_avg_ms": 46.0,
+      "status": "BALANCED",
+      "baseline_balanced_range": {
+        "lowUpper": 41.0,
+        "balancedLow": 44.0,
+        "balancedUpper": 59.0,
+        "markerValue": 0.31666565
+      }
+    },
+    "sleep_score": 84,
+    "total_sleep_hours": 7.03,
+    "sleep_stages_hours": {
+      "deep": 0.87,
+      "light": 5.03,
+      "rem": 1.13,
+      "awake": 0.1
+    },
     "total_steps": 38
   },
-  "training_status": {},
+  "training_status": {
+    "status": "Maintaining 2",
+    "training_load": {
+      "acute_load": 402,
+      "chronic_load": 578,
+      "chronic_load_range": {
+        "min": 462.4,
+        "max": 867.0
+      },
+      "acwr": 0.6,
+      "acwr_percent": 25,
+      "acwr_status": "Low"
+    },
+    "recovery_time_hours": 0.0,
+    "load_focus": "Anaerobic Shortage",
+    "monthly_load_balance": {
+      "aerobic_low": 941.4,
+      "aerobic_low_target_min": 607,
+      "aerobic_low_target_max": 1151,
+      "aerobic_high": 1218.1,
+      "aerobic_high_target_min": 916,
+      "aerobic_high_target_max": 1460,
+      "anaerobic": 13.2,
+      "anaerobic_target_min": 217,
+      "anaerobic_target_max": 544
+    },
+    "vo2_max": {
+      "value": 45.0,
+      "precise_value": 45.5
+    },
+    "heat_acclimation": {
+      "percentage": 100,
+      "trend": "Acclimatized"
+    },
+    "altitude_acclimation": {
+      "percentage": 0,
+      "trend": null
+    }
+  },
   "race_predictions": {
     "5k": "25:54",
     "10k": "54:31",
@@ -317,6 +415,16 @@
       "window_end": "2026-12-26",
       "window_days": 1,
       "resting_heart_rate": 60,
+      "hrv_last_night_avg_ms": 44.0,
+      "hrv_seven_day_avg_ms": 46.0,
+      "total_sleep_hours": 7.03,
+      "sleep_score": 84,
+      "vo2_max": 45.0,
+      "training_status": "Maintaining 2",
+      "acute_load": 402,
+      "chronic_load": 578,
+      "acwr": 0.6,
+      "acwr_status": "Low",
       "activity_count": 0,
       "total_endurance_duration_hours": 0.0,
       "total_endurance_distance_km": 0.0,
@@ -715,6 +823,16 @@
       "window_end": "2026-12-26",
       "window_days": 7,
       "resting_heart_rate": 60,
+      "hrv_last_night_avg_ms": 44.0,
+      "hrv_seven_day_avg_ms": 46.0,
+      "total_sleep_hours": 7.03,
+      "sleep_score": 84,
+      "vo2_max": 45.0,
+      "training_status": "Maintaining 2",
+      "acute_load": 402,
+      "chronic_load": 578,
+      "acwr": 0.6,
+      "acwr_status": "Low",
       "activity_count": 4,
       "total_endurance_duration_hours": 3.99,
       "total_endurance_distance_km": 33.16,
@@ -774,7 +892,7 @@
     },
     {
       "date": "2026-12-26",
-      "charged": 27,
+      "charged": 48,
       "drained": 0,
       "high": 71,
       "low": 23

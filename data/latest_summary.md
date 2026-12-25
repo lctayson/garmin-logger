@@ -1,30 +1,43 @@
 # Daily Check — 2026-12-26
 
 ## Morning Check
-- **Daily tier:** UNRANKED — RHR or last-night HRV unavailable.
-- **3-day trend:** RHR 59.7 bpm · HRV 47.0 ms
+- **Daily tier:** GREEN — run as planned.
+- **RHR + HRV:** 60 bpm / 44 ms
+- **3-day trend:** RHR 59.7 bpm · HRV 44.3 ms
 - **Trend override:** none triggered
+- **Sleep rule:** 7.03h — no sleep flag
 - **Sat long:** GREEN: full; finish only if Thu controlled, sleep >=6.5h and legs normal | AMBER: full, no finish | RED: ~10K max
 - **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
 - **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
 
-## Readiness: -/100
+## Readiness: 74/100 (Moderate)
+> Recovered And Ready
 
+- **VO₂max:** 45.5 ml/kg/min (Garmin precise)
 - **RHR:** 60 bpm (7d avg: 59 bpm, trending flat)
+- **HRV:** 44ms (7d avg: 46ms) · within 44–59ms
+- **Sleep:** 7h02 / 7h00 need (0h02 over) · score 84 · 7d avg 7h03 · 3/7 nights below need
+- **Recovery remaining:** 0h00
+- ⚠️ **Limiter:** Stress History (58%)
+- **Also soft:** Sleep History
 
 ## Today's Session
 - **Planned:** Sat, Dec 26 — 12K EZ, HR ≤150
 - **Recommendation:** Proceed as planned
-- **Reason:** Available readiness, recovery-trend, and load indicators do not show a combination of major warnings.
+- **Reason:** HRV is trending down.
 - **Action:** Follow the planned session, using normal effort-based adjustments and reassess during the warm-up.
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled long‑run (easy aerobic) and keep the optional half‑marathon‑finish only if you feel fully recovered; no red flags in the limited readiness data.
+**Decision** – Proceed with today’s scheduled Saturday long run (easy‑aerobic focus, optional HM‑effort finish). No red flags in your readiness data to warrant a recovery day.
 
-**Workout execution (as per the plan)**  
-- Warm‑up: 10‑15 min easy jog, staying in the Recovery/Easy zone (≤150 bpm).  
-- Main set: steady‑state run at Easy aerobic pace (≈6
+**Workout execution (typical Bridge‑phase Saturday)**  
+- **Warm‑up**: 10 min easy jog + 4 × 20 s strides, gradual build to sub‑threshold HR.  
+- **Main set**: Run at easy aerobic pace (≈6 : 40–7 : 15 /km, HR ≈ 145‑155 bpm) for the planned duration/dist (usually 90–120 min). If you feel fully recovered, you may add a **HM‑effort finish**: last 2 km at ~5 : 20–5 : 30 /km (≈158‑168 bpm).  
+- **Recovery**: No formal intervals; keep HR in zone 6 after any effort surge.  
+- **Cool‑down**: 10 min very easy jog + light stretching.
+
+**Readiness rationale** – Sleep: 7 h, score 84 (
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -40,12 +53,17 @@ _Most recent activity (2026-12-24):_
 
 ## Load & Trends
 
+- ⚠️ **ACWR:** 0.6 (Low) — acute 402 / chronic 578 (chronic range 462.4–867)
 - **7-day volume:** 33.16km vs 28-day avg 39.0km (-15%)
 - **Running tolerance:** 53.1% (Medium) — 33.2km of 67km weekly cap
 - **Impact load:** 35.6 km
+- **Aerobic Low:** 941.4 (target 607–1151 — in range)
+- **Aerobic High:** 1218.1 (target 916–1460 — in range)
+- ⚠️ **Anaerobic:** 13.2 (target 217–544 — -204 under)
+- ⚠️ **Load focus:** Anaerobic Shortage
 - **Sleep (7d avg):** 7h03, 3/7 nights below need, trending flat
 - **RHR (7d avg):** 59.0, trending flat
-- **HRV:** trending flat
+- ⚠️ **HRV:** trending down
 
 ## This Week (Dec 20–26)
 

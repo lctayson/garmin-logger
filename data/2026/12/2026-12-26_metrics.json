@@ -1,8 +1,52 @@
 {
   "date": "2026-12-26",
   "readiness": {
+    "vo2_max": 45.0,
+    "vo2_max_precise": 45.5,
+    "score": 74,
+    "level": "Moderate",
+    "feedback": "Recovered And Ready",
     "resting_hr": 60,
-    "ai_analysis": "**Decision** – Proceed with today’s scheduled long‑run (easy aerobic) and keep the optional half‑marathon‑finish only if you feel fully recovered; no red flags in the limited readiness data.\n\n**Workout execution (as per the plan)**  \n- Warm‑up: 10‑15 min easy jog, staying in the Recovery/Easy zone (≤150 bpm).  \n- Main set: steady‑state run at Easy aerobic pace (≈6",
+    "hrv_last_night_avg_ms": 44.0,
+    "hrv_7_day_avg_ms": 46.0,
+    "hrv_status": "BALANCED",
+    "sleep_hours": 7.03,
+    "sleep_hours_including_previous_day_nap": 7.03,
+    "sleep_score": 84,
+    "recovery_hours": 0.0,
+    "hrv_baseline": {
+      "lowUpper": 41.0,
+      "balancedLow": 44.0,
+      "balancedUpper": 59.0,
+      "markerValue": 0.31666565
+    },
+    "factor_details": {
+      "sleep_score": {
+        "percent": 78,
+        "feedback": "Good"
+      },
+      "sleep_history": {
+        "percent": 68,
+        "feedback": "Moderate"
+      },
+      "recovery_time": {
+        "percent": 100,
+        "feedback": "Very Good"
+      },
+      "acwr": {
+        "percent": 100,
+        "feedback": "Very Good"
+      },
+      "hrv": {
+        "percent": 92,
+        "feedback": "Good"
+      },
+      "stress_history": {
+        "percent": 58,
+        "feedback": "Moderate"
+      }
+    },
+    "ai_analysis": "**Decision** – Proceed with today’s scheduled Saturday long run (easy‑aerobic focus, optional HM‑effort finish). No red flags in your readiness data to warrant a recovery day.\n\n**Workout execution (typical Bridge‑phase Saturday)**  \n- **Warm‑up**: 10 min easy jog + 4 × 20 s strides, gradual build to sub‑threshold HR.  \n- **Main set**: Run at easy aerobic pace (≈6 : 40–7 : 15 /km, HR ≈ 145‑155 bpm) for the planned duration/dist (usually 90–120 min). If you feel fully recovered, you may add a **HM‑effort finish**: last 2 km at ~5 : 20–5 : 30 /km (≈158‑168 bpm).  \n- **Recovery**: No formal intervals; keep HR in zone 6 after any effort surge.  \n- **Cool‑down**: 10 min very easy jog + light stretching.\n\n**Readiness rationale** – Sleep: 7 h, score 84 (",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
@@ -10,8 +54,13 @@
     "steps": 38
   },
   "sleep": {
+    "deep_h": 0.87,
+    "light_h": 5.03,
+    "rem_h": 1.13,
+    "awake_h": 0.1,
     "baseline_h": 7.0,
     "need_h": 7.0,
+    "next_need_h": 6.67,
     "feedback": "No Change Balanced",
     "training_feedback": "Chronic",
     "sleep_history_adjustment": "Decreasing",
@@ -19,11 +68,43 @@
     "nap_adjustment": "No Change",
     "previous_day_nap": null
   },
+  "load": {
+    "acute_load": 402,
+    "chronic_load": 578,
+    "acwr": 0.6,
+    "acwr_percent": 25,
+    "acwr_status": "Low",
+    "chronic_load_range": {
+      "min": 462.4,
+      "max": 867.0
+    },
+    "training_status": "Maintaining 2"
+  },
+  "vo2_max": 45.0,
+  "vo2_max_precise": 45.5,
   "race_predictions": {
     "5k": "25:54",
     "10k": "54:31",
     "half_marathon": "2:04:22",
     "marathon": "4:39:30"
+  },
+  "load_balance": {
+    "aerobic_low": 941.4,
+    "aerobic_low_target": [
+      607,
+      1151
+    ],
+    "aerobic_high": 1218.1,
+    "aerobic_high_target": [
+      916,
+      1460
+    ],
+    "anaerobic": 13.2,
+    "anaerobic_target": [
+      217,
+      544
+    ],
+    "load_focus": "Anaerobic Shortage"
   },
   "running_tolerance": {
     "acute_impact_load": 35.6,
@@ -138,6 +219,14 @@
         }
       ]
     }
+  },
+  "heat_acclimation": {
+    "percentage": 100,
+    "trend": "Acclimatized"
+  },
+  "altitude_acclimation": {
+    "percentage": 0,
+    "trend": null
   },
   "trend_recent_daily": {
     "columns": [
@@ -305,16 +394,16 @@
       [
         "2026-12-26",
         60,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        44.0,
+        46.0,
+        7.03,
+        84,
+        45.0,
+        "Maintaining 2",
+        402,
+        578,
+        0.6,
+        "Low",
         0,
         0.0,
         0.0,
@@ -725,16 +814,16 @@
         "2026-12-20",
         "2026-12-26",
         60,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        44.0,
+        46.0,
+        7.03,
+        84,
+        45.0,
+        "Maintaining 2",
+        402,
+        578,
+        0.6,
+        "Low",
         4,
         3.99,
         33.16,
@@ -803,7 +892,7 @@
       ],
       [
         "2026-12-26",
-        27,
+        48,
         0,
         71,
         23
