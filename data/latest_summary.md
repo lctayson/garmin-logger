@@ -28,11 +28,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **core/hip‑stability strength session**, but keep the volume/intensity modest (e.g., 2‑3 × the usual number of sets) and listen to any early fatigue signals.
+**Decision** – Proceed with today’s planned **core/hip‑stability strength session**, but trim the load (lighter weight / fewer reps) to respect the moderate‑readiness signal.  
 
-**Workout execution** – The plan calls for a brief dynamic warm‑up (leg swings, hip circles, light band activation), followed by the prescribed core/hip circuit (e.g., planks, side‑planks, glute bridges, clamshells). Perform the listed reps/sets, then finish with a short mobility cool‑down (foam‑roll hips/quads, gentle stretch). *Do not add extra cardio or heavy loading beyond the scheduled routine.*
+**Execution** –  
+- **Warm‑up:** 5 min easy mobility (leg swings, hip circles, glute bridges) + 2‑3 body‑weight activation sets.  
+- **Main set:** Follow the prescribed core/hip circuit; aim for 2 × the usual reps with 50‑60 % of your typical load, stopping each exercise before form breaks down.  
+- **Cool‑down:** 5 min light stretching of hips, hamstrings, and lower back.  
 
-**Readiness rationale** – Readiness score is moderate (
+**Readiness rationale** – Sleep was solid (≈8 h, score 81) and ACWR is optimal (0.8), so overall training stress is manageable. HRV is low/unbalanced (43 ms) and the “moderate” readiness score flag you to avoid high‑intensity
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
