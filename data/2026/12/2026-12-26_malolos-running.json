@@ -567,7 +567,7 @@
         ]
       },
       "lap_count": 13,
-      "ai_analysis": "The 12‑km run stayed firmly in the easy‑aerobic zone (average rep pace 7:18 /km and time‑weighted HR 144 bpm, just below the 145‑155 bpm range), with a modest progressive speed gain from 7:47 to 7:06 /km and a steady HR rise from 127 to 151 bpm across the 12 reps. The aerobic‑base training effect of 3.3 and the absence of any anaerobic contribution confirm the session delivered only low‑intensity volume, which aligns with the bridge phase’s easy‑run purpose but does not provide the sub‑threshold or VO2 stimulus needed on Tuesday quality days. Stamina fell to 74 % by the end, matching the moderate‑ready (score 74) morning snapshot, and the post‑run readiness drop to 57 reflects the expected acute cost of a 1:28 effort in warm morning heat.",
+      "ai_analysis": "The 12‑rep main set stayed firmly in the easy‑aerobic zone, with paces tightening from 7:47 /km early to 7:06 /km by the final rep and heart rates rising from 127 bpm to 151 bpm—still well below the sub‑threshold HR range (≈158–168 bpm). Stamina dropped from 100 % to 74 % and the body‑battery impact was –17, matching the moderate aerobic load (111.6) expected for a 12 km, 7:18 /km run. Because the session lacked a prescribed sub‑threshold or VO2max target, the execution aligns with the intended easy‑run intensity and shows no red‑flag deviation.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
