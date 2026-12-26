@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.3 · anaerobic 0
   - MS: 12.03k @ 7:17 144bpm 0.82m 168spm 278ms 8.1cm 243w
   - Readiness 74 → 57 (Recovery In Progress) · Recovery 23h 24m
-  - 🧠 The 12‑rep main set stayed firmly in the easy aerobic zone (average rep pace 7:18 /km, range 7:06‑7:47 /km) with a gradual pace tightening and HR climbing from ~127 bpm early to ~151 bpm late, matching the expected progression for a Wednesday easy + strides day. The training effect shows pure aerobic benefit (aerobic 3.3, anaerobic 0.0), and the moderate‑ready score of 74 before the run aligns with the modest load (111 AU) and body‑battery drop of –17. No deviation from the prescribed easy‑run target is evident, so the session can be considered on‑track for the bridge phase.
+  - 🧠 The 12‑rep main set held a fairly steady aerobic pace (average 7:18 /km) with a modest improvement from the first rep (7:47) to the later reps (≈7:06), while heart rate rose predictably from 127 bpm to 151 bpm, staying within the easy‑aerobic zone. Stamina fell from 100 % to 74 % and the session’s training load of 111.6 points pushed the acute‑load metric up to 544, which explains the post‑run readiness score dropping to 57. Given the morning readiness of 74 (moderate) and the absence of any prescribed sub‑threshold or VO2‑max target, the workout was executed as an appropriate easy‑aerobic effort for this phase. No red flags appear beyond the expected recovery demand from the load.
 
 ## Next Session
 - **Planned:** Sun, Dec 27 — 8k EZ @ 6:50–7:20 ≤150bpm w/ 6-8x10s hills
