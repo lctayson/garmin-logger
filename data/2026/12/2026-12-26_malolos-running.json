@@ -567,7 +567,7 @@
         ]
       },
       "lap_count": 13,
-      "ai_analysis": "The 12‑rep main set held a steady easy‑aerobic pace, ranging from 7:47 /km early to 7:06 /km late, with a time‑weighted HR climbing from 127 bpm to 151 bpm—well inside the Easy (≈6:40‑7:15 /km, ~145‑155 bpm) zone and far below sub‑threshold targets. The modest pace improvement (≈7 % faster over the block) indicates a slight positive drift rather than fatigue, and the training effect shows a solid aerobic‑base stimulus (AEROBIC 3.3) with no anaerobic load. A load of 111.6 and a –17 body‑battery impact are consistent with the morning readiness score of 74 dropping to 57 post‑run, which is expected for a moderate‑intensity long run. No red flags appear; the session aligns with the current bridge‑phase focus on easy volume.",
+      "ai_analysis": "The 12‑rep main set held a steady pace of 7:06–7:47 min/km (average 7:18) while heart rate rose from 127 bpm early to 151 bpm late, landing squarely in the easy aerobic zone (≈6:40–7:15 min/km, 145–155 bpm) rather than the sub‑threshold range prescribed for Tuesday quality sessions. Stamina dropped from 100 % to 74 % and the training effect registered a modest aerobic gain (3.3 AEROBIC_BASE) with zero anaerobic contribution, which aligns with a Saturday easy long run rather than a VO₂‑max or threshold workout. Morning readiness was “Recovered and Ready” (score 74), and the post‑run snapshot fell to 57, reflecting the expected acute load of a 12‑km effort but not indicating any undue strain. Overall, the session executed as an easy aerobic run and met the current bridge‑phase expectations.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
