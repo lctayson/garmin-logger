@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.3 · anaerobic 0
   - MS: 12.03k @ 7:17 144bpm 0.82m 168spm 278ms 8.1cm 243w
   - Readiness 74 → 57 (Recovery In Progress) · Recovery 23h 24m
-  - 🧠 The 12‑rep main set stayed firmly in the easy‑aerobic/recovery zone (average 7:18 /km, HR 127‑151 bpm, well below the 171 bpm LTHR), matching the intended Saturday long‑run intensity for the bridge phase. Pace drifted slightly faster across the reps (7:47 → 7:06 /km), indicating a modest negative split rather than fatigue. With a pre‑run readiness score of 74 (moderate) and no anaerobic contribution, the session was on‑target and posed no immediate recovery concerns.
+  - 🧠 The 12‑rep main set held a steady easy‑aerobic pace, ranging from 7:47 /km early to 7:06 /km late, with a time‑weighted HR climbing from 127 bpm to 151 bpm—well inside the Easy (≈6:40‑7:15 /km, ~145‑155 bpm) zone and far below sub‑threshold targets. The modest pace improvement (≈7 % faster over the block) indicates a slight positive drift rather than fatigue, and the training effect shows a solid aerobic‑base stimulus (AEROBIC 3.3) with no anaerobic load. A load of 111.6 and a –17 body‑battery impact are consistent with the morning readiness score of 74 dropping to 57 post‑run, which is expected for a moderate‑intensity long run. No red flags appear; the session aligns with the current bridge‑phase focus on easy volume.
 
 ## Next Session
 - **Planned:** Sun, Dec 27 — 8k EZ @ 6:50–7:20 ≤150bpm w/ 6-8x10s hills
