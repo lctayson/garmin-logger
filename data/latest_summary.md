@@ -30,9 +30,15 @@ Pulilan Running Community Run (5k, 10k) 5am
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled easy/recovery run, but skip the optional hill sprints if you feel any calf tightness or excessive fatigue.
+**Decision** – Do the scheduled Sunday easy run, but **skip the hill‑sprint set** unless you feel fully rested and symptom‑free.
 
-**Workout execution** – • Warm‑up: 10‑15 min easy jog + 2‑3 min of dynamic drills (leg swings, high
+**Execution** –  
+- **Warm‑up:** 5‑10 min easy jog (≈7:30 /km, HR ≤150 bpm).  
+- **Main set:** 30–45 min steady easy run in Zone 6 (≈6:40–7:15 /km, HR 145‑155 bpm).  
+- **Optional hill work:** If you wake feeling refreshed, add 2–3 × 10‑sec uphill sprints (full effort, full recovery walking back). Otherwise stop after the easy run.  
+- **Cool‑down:** 5 min light jog + gentle stretching.
+
+**
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
