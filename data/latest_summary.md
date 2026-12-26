@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.3 · anaerobic 0
   - MS: 12.03k @ 7:17 144bpm 0.82m 168spm 278ms 8.1cm 243w
   - Readiness 74 → 57 (Recovery In Progress) · Recovery 23h 24m
-  - 🧠 The 12‑rep main set held a fairly flat pace (7:18 /km average, ranging only from 7:47 to 7:06) and time‑weighted HR stayed between 127 and 151 bpm, which sits squarely in the easy aerobic zone rather than the sub‑threshold target (≈5:20–5:35 /km, 158–168 bpm) prescribed for Tuesday sessions. Stamina dropped from 100 % to 74 % over the 87 min of work, a typical depletion for a 12‑km easy effort and consistent with the “Recovered And Ready” morning readiness score of 74. Post‑run readiness fell to 57 with acute load rising from 402 to 544, reflecting the expected short‑term fatigue of this volume; no red‑flag risk factors (e.g., missing VO2 stimulus) appear.
+  - 🧠 The 12‑rep main set stayed firmly in the easy‑aerobic zone, averaging 7:18 /km with a gradual pace drift from 7:47 to 7:06 /km and a corresponding HR rise from 127 bpm to 151 bpm, which is consistent with the prescribed 6:40–7:15 /km/≈145–155 bpm range. Stamina fell from 100 % to 74 % and the post‑run readiness dropped to 57, reflecting the expected acute load (111 AU) of a 12‑km easy effort but not indicating any overreaching. No anaerobic stimulus was recorded, which is appropriate for a bridge‑phase easy run; the session therefore met the intended training purpose without concerning deviations.
 
 ## Next Session
 - **Planned:** Sun, Dec 27 — 8k EZ @ 6:50–7:20 ≤150bpm w/ 6-8x10s hills
