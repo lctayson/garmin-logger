@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.3 · anaerobic 0
   - MS: 12.03k @ 7:17 144bpm 0.82m 168spm 278ms 8.1cm 243w
   - Readiness 74 → 57 (Recovery In Progress) · Recovery 23h 24m
-  - 🧠 The 12‑rep main set held a steady pace that drifted from 7:47 /km early to about 7:06 /km by the end, averaging 7:18 /km, which sits squarely in your easy aerobic zone (≈6:40‑7:15 /km) and matches the HR progression from 127 bpm to ~151 bpm. Stamina fell from 100 % to 74 % during the 87‑minute work block, reflecting a moderate cumulative fatigue that is typical for a longer easy run. Your morning readiness was “Recovered and Ready” (score 74), but the post‑run snapshot dropped to 57, indicating the session taxed your recovery budget as expected for this volume. No evidence suggests a missed sub‑threshold or VO₂max stimulus, so the workout was executed as an easy‑pace effort consistent with the current bridge‑phase schedule.
+  - 🧠 The 12‑rep main set averaged 7:18 /km, with paces tightening from 7:47 to 7:06 /km and HR rising from 127 to 151 bpm, keeping the effort squarely in the easy‑aerobic zone (≈6:40‑7:15 /km, ~145‑155 bpm) appropriate for the bridge phase. The modest HR increase matches the early‑morning heat and the slight pace gain, confirming a consistent aerobic stimulus and the expected zero anaerobic load. Morning readiness was 74 (moderate, “Recovered And Ready”), and the post‑run dip to 57 simply reflects the acute load of 111.6 rather than a readiness deficit. Execution therefore aligns with the prescribed easy‑run purpose.
 
 ## Next Session
 - **Planned:** Sun, Dec 27 — 8k EZ @ 6:50–7:20 ≤150bpm w/ 6-8x10s hills
