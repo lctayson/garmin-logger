@@ -21,37 +21,30 @@
 - ⚠️ **Limiter:** Sleep Score (50%)
 - **Also soft:** Stress History
 
-## Today's Session
-- **Planned:** Sun, Dec 27 — 8k EZ @ 6:50–7:20 ≤150bpm w/ 6-8x10s hills
-Pulilan Running Community Run (5k, 10k) 5am
-- **Recommendation:** Adjust the workout
+## Today's Workout
+
+- **Malolos Running** — 8.03km · 59:45 · 7:27/km · HR 141/149 max
+  - Impact load: 8.0 km
+  - TE: Aerobic Base · aerobic 3 · anaerobic 0
+  - MS: 8.03k @ 7:26 141bpm 0.81m 166spm 279ms 8.0cm 237w
+  - Readiness 54 → 40 (Find Time To Relax) · Recovery 19h 41m
+  - 🧠 The main‑set was an 8‑rep, 59‑minute continuous run at an average 7:27 /km (range 7:07–7:53) with a time‑weighted HR of 141 bpm, which sits just below the easy‑aerobic zone (6:40–7:15 /km, ~145
+
+## Next Session
+- **Planned:** Mon, Dec 28 — Strength A
+- **Recommendation:** Keep it easy
 - **Reason:** short sleep last night (5.3h); resting heart rate is trending up; HRV is trending down; RHR-up/HRV-down recovery pattern.
-- **Action:** Make this an easy aerobic run or substantially reduce the quality repetitions; keep effort controlled and stop if the warm-up feels abnormally hard. Resume the plan only if you feel normal.
-
-### 🧠 AI Coaching Guidance
-
-- **Decision:** Run the scheduled Sunday easy run, but trim the duration and skip any hill‑sprint component – the low sleep (5.3 h) makes a full‑length effort riskier than usual.  
-- **Execution:** 10 min easy jog to warm‑up, then 30‑35 min at recovery/easy pace (≈7:10‑7:45 km, ≤150 bpm). No hills or strides today. Finish with 5‑10 min easy cool‑down.  
-- **Readiness rationale:** Resting HR is low (58 bpm) and HRV is in the balanced/good zone, indicating good cardiovascular recovery
+- **Action:** Avoid adding intensity or volume; shorten the session if effort is unusually high.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
-## Latest Activity
-
-_Most recent activity (2026-12-26):_
-- **Malolos Running** — 12.03km · 1:27:43 · 7:18/km · HR 144/154 max
-  - Impact load: 12.0 km
-  - TE: Aerobic Base · aerobic 3.3 · anaerobic 0
-  - MS: 12.03k @ 7:17 144bpm 0.82m 168spm 278ms 8.1cm 243w
-  - 🧠 The 12‑rep main set averaged 7:18 /km, with paces tightening from 7:47 to 7:06 /km and HR rising from 127 to 151 bpm, keeping the effort squarely in the easy‑aerobic zone (≈6:40‑7:15 /km, ~145‑155 bpm) appropriate for the bridge phase. The modest HR increase matches the early‑morning heat and the slight pace gain, confirming a consistent aerobic stimulus and the expected zero anaerobic load. Morning readiness was 74 (moderate, “Recovered And Ready”), and the post‑run dip to 57 simply reflects the acute load of 111.6 rather than a readiness deficit. Execution therefore aligns with the prescribed easy‑run purpose.
-
 ## Load & Trends
 
-- ⚠️ **ACWR:** 0.7 (Low) — acute 436 / chronic 585 (chronic range 468–877.5)
-- **7-day volume:** 30.16km vs 28-day avg 40.5km (-26%)
-- **Running tolerance:** 60.0% (Medium) — 30.2km of 67km weekly cap
-- **Impact load:** 40.2 km
-- **Aerobic Low:** 977.8 (target 604–1148 — in range)
+- **ACWR:** 0.8 (Optimal) — acute 537 / chronic 603 (chronic range 482.4–904.5)
+- **7-day volume:** 38.18km vs 28-day avg 42.5km (-10%)
+- **Running tolerance:** 72.1% (Medium) — 38.2km of 67km weekly cap
+- **Impact load:** 48.3 km
+- **Aerobic Low:** 1057.4 (target 604–1148 — in range)
 - **Aerobic High:** 1218.1 (target 918–1462 — in range)
 - ⚠️ **Anaerobic:** 13.2 (target 217–544 — -204 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
@@ -63,7 +56,7 @@ _Most recent activity (2026-12-26):_
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| S | Rest | — | — |
+| S | Malolos Run | 8k · 59:45 | 80 |
 | S | Malolos Run | 12k · 1:27:43 | 112 |
 | F | Rest | — | — |
 | T | BHM W14: 4x3min VO₂ Int | 6k · 40:55 | 126 |
@@ -73,14 +66,14 @@ _Most recent activity (2026-12-26):_
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 4 | 30.16 km | 3:35:04 | 432.7 |
+| 5 | 38.19 km | 4:34:49 | 512.3 |
 
 ## Recent 4 Weeks
-_Average weekly running: 40.5 km_
+_Average weekly running: 42.5 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Dec 21–27 | 30.16 km | — | 432.7 |
+| Dec 21–27 | 38.18 km | — | 512.3 |
 | Dec 14–20 | 45.18 km | — | 608.2 |
 | Dec 7–13 | 46.61 km | 27 min | 659.5 |
 | Nov 30–Dec 6 | 40.15 km | 48 min | 584.6 |
