@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.3 · anaerobic 0
   - MS: 12.03k @ 7:17 144bpm 0.82m 168spm 278ms 8.1cm 243w
   - Readiness 74 → 57 (Recovery In Progress) · Recovery 23h 24m
-  - 🧠 The 12‑rep main set lasted 87 min 33 s, with rep paces tightening from 7:47 to 7:06 min/km (average 7:18) and HR rising from 127 bpm to 151 bpm, keeping the effort firmly in the easy aerobic zone rather than the sub‑threshold range typical for Tuesday sessions. Stamina dropped from 100 % at the start to a low of 74 % by the end, reflecting a moderate cumulative load for a 12 km run at this intensity. Readiness was moderate before the run (score 74)
+  - 🧠 The 12‑rep main set stayed firmly in the easy‑aerobic/recovery zone (average 7:18 /km, HR 127‑151 bpm, well below the 171 bpm LTHR), matching the intended Saturday long‑run intensity for the bridge phase. Pace drifted slightly faster across the reps (7:47 → 7:06 /km), indicating a modest negative split rather than fatigue. With a pre‑run readiness score of 74 (moderate) and no anaerobic contribution, the session was on‑target and posed no immediate recovery concerns.
 
 ## Next Session
 - **Planned:** Sun, Dec 27 — 8k EZ @ 6:50–7:20 ≤150bpm w/ 6-8x10s hills
