@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 8.03k @ 7:26 141bpm 0.81m 166spm 279ms 8.0cm 237w
   - Readiness 54 → 40 (Find Time To Relax) · Recovery 19h 41m
-  - 🧠 The eight‑rep main set was essentially continuous easy work (59 min 34 s total) at an average pace of 7:27 /km and a time‑weighted HR of 141 bpm, landing in the low‑end of your steady/easy aerobic zone rather than the sub‑threshold range prescribed for Tuesday sessions. The modest pace drift (7:07–7:53 /km) and the gradual HR rise from 123 bpm to 146 bpm show a stable, non‑anaerobic effort, which aligns with the Wednesday easy‑run pattern in the bridge phase. Your morning readiness was “Moderate” (score 54) with only 0.6 h of recovery, so the modest aerobic load is appropriate but keep an eye on cumulative fatigue as you stack future quality days.
+  - 🧠 The 8‑rep main set was essentially a single continuous run at 7:27 /km, with early reps around 7:07 /km and later reps slowing to 7:53 /km while average HR rose from 123 bpm to 146 bpm – a modest, expected drift rather than a missed target. Stamina fell to 84 % and the acute load jumped to 537, which aligns with the moderate‑level readiness (score 54) you entered this morning and explains the post‑run readiness dip to 40. Overall the session delivered the intended easy‑aerobic stimulus without exceeding sub‑threshold HR zones, but the cumulative fatigue signaled by the stamina drop suggests you may need a lighter effort tomorrow to stay within the bridge‑phase recovery balance.
 
 ## Next Session
 - **Planned:** Mon, Dec 28 — Strength A
