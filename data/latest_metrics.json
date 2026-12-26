@@ -46,7 +46,7 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "**Decision** – Do the scheduled Sunday easy run, but **skip the hill‑sprint set** unless you feel fully rested and symptom‑free.\n\n**Execution** –  \n- **Warm‑up:** 5‑10 min easy jog (≈7:30 /km, HR ≤150 bpm).  \n- **Main set:** 30–45 min steady easy run in Zone 6 (≈6:40–7:15 /km, HR 145‑155 bpm).  \n- **Optional hill work:** If you wake feeling refreshed, add 2–3 × 10‑sec uphill sprints (full effort, full recovery walking back). Otherwise stop after the easy run.  \n- **Cool‑down:** 5 min light jog + gentle stretching.\n\n**",
+    "ai_analysis": "- **Decision:** Run the scheduled Sunday easy run, but trim the duration and skip any hill‑sprint component – the low sleep (5.3 h) makes a full‑length effort riskier than usual.  \n- **Execution:** 10 min easy jog to warm‑up, then 30‑35 min at recovery/easy pace (≈7:10‑7:45 km, ≤150 bpm). No hills or strides today. Finish with 5‑10 min easy cool‑down.  \n- **Readiness rationale:** Resting HR is low (58 bpm) and HRV is in the balanced/good zone, indicating good cardiovascular recovery",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },

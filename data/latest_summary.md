@@ -30,15 +30,9 @@ Pulilan Running Community Run (5k, 10k) 5am
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Do the scheduled Sunday easy run, but **skip the hill‑sprint set** unless you feel fully rested and symptom‑free.
-
-**Execution** –  
-- **Warm‑up:** 5‑10 min easy jog (≈7:30 /km, HR ≤150 bpm).  
-- **Main set:** 30–45 min steady easy run in Zone 6 (≈6:40–7:15 /km, HR 145‑155 bpm).  
-- **Optional hill work:** If you wake feeling refreshed, add 2–3 × 10‑sec uphill sprints (full effort, full recovery walking back). Otherwise stop after the easy run.  
-- **Cool‑down:** 5 min light jog + gentle stretching.
-
-**
+- **Decision:** Run the scheduled Sunday easy run, but trim the duration and skip any hill‑sprint component – the low sleep (5.3 h) makes a full‑length effort riskier than usual.  
+- **Execution:** 10 min easy jog to warm‑up, then 30‑35 min at recovery/easy pace (≈7:10‑7:45 km, ≤150 bpm). No hills or strides today. Finish with 5‑10 min easy cool‑down.  
+- **Readiness rationale:** Resting HR is low (58 bpm) and HRV is in the balanced/good zone, indicating good cardiovascular recovery
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
