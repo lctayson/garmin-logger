@@ -84,7 +84,7 @@
       "sleep_history_adjustment": "Decreasing",
       "hrv_adjustment": "Increasing",
       "nap_adjustment": "No Change",
-      "next_need_hours": 6.67
+      "next_need_hours": 6.5
     },
     "previous_day_nap": null
   },
@@ -109,7 +109,14 @@
       "rem": 1.13,
       "awake": 0.1
     },
-    "total_steps": 15331
+    "total_steps": 15552,
+    "naps": [
+      {
+        "start": "2026-12-26T06:42:36",
+        "end": "2026-12-26T07:37:36",
+        "duration_min": 55.0
+      }
+    ]
   },
   "training_status": {
     "status": "Maintaining 2",
@@ -931,7 +938,7 @@
     {
       "date": "2026-12-26",
       "charged": 48,
-      "drained": 20,
+      "drained": 45,
       "high": 71,
       "low": 23
     }
