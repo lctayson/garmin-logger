@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 8.03k @ 7:26 141bpm 0.81m 166spm 279ms 8.0cm 237w
   - Readiness 54 → 40 (Find Time To Relax) · Recovery 19h 41m
-  - 🧠 The eight‑rep main set averaged 7:27 /km with a time‑weighted HR of 141 bpm, placing the whole effort firmly in the easy aerobic zone (≈6:40–7:15 /km, ~145–155 bpm) rather than the sub‑threshold range prescribed for Tuesday sessions. HR rose gradually from 123 bpm in the first rep to 146 bpm by the last, showing a modest upward drift but still staying below the target sub‑threshold HR band (158–168 bpm). Stamina fell from 100 → 84 and body‑battery dropped 11 points, which is consistent with a near‑hour run given a moderate readiness score of 54 and limited recovery time
+  - 🧠 The 8‑rep main set stayed solidly in the easy‑aerobic zone (7:07–7:53 min/km, HR 123–146 bpm), well below the sub‑threshold target of ~5:20–5:35 min/km and ~158–168 bpm, so the workout delivered the expected low‑intensity stimulus and generated no anaerobic benefit. Stamina fell from 100 % to 84 % and body‑battery dropped 11 points, which is typical for a near‑hour run at this pace in today’s heat and aligns with the moderate morning readiness score (54). The mid‑day nap raised the readiness snapshot to 57, but the overall load (79.6) remains modest and does not suggest any acute overreaching.
 
 ## Next Session
 - **Planned:** Mon, Dec 28 — Strength A
