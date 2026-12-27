@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 8.03k @ 7:26 141bpm 0.81m 166spm 279ms 8.0cm 237w
   - Readiness 54 → 40 (Find Time To Relax) · Recovery 19h 41m
-  - 🧠 The 8‑rep main set was essentially a single continuous run at 7:27 /km, with early reps around 7:07 /km and later reps slowing to 7:53 /km while average HR rose from 123 bpm to 146 bpm – a modest, expected drift rather than a missed target. Stamina fell to 84 % and the acute load jumped to 537, which aligns with the moderate‑level readiness (score 54) you entered this morning and explains the post‑run readiness dip to 40. Overall the session delivered the intended easy‑aerobic stimulus without exceeding sub‑threshold HR zones, but the cumulative fatigue signaled by the stamina drop suggests you may need a lighter effort tomorrow to stay within the bridge‑phase recovery balance.
+  - 🧠 The 8‑rep main set stayed within the easy‑aerobic zone (average 7:27 /km, HR 123‑146 bpm), with the final two reps drifting slower to 7:53 /km as HR rose toward the upper easy range, which is typical given the warm morning heat. The aerobic training effect (3.0 AEROBIC_BASE, no anaerobic benefit) and a stamina drop to 84% align with the intended low‑intensity load (79.6) and confirm the workout was executed as prescribed. Readiness fell from a moderate 54 pre‑run to 40 post‑run, reflecting the expected acute fatigue from this volume but not indicating any concerning overreach.
 
 ## Next Session
 - **Planned:** Mon, Dec 28 — Strength A
