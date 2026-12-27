@@ -20,12 +20,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision**: Go ahead with today’s scheduled **Strength A (power/hip‑extension) session** – no need to downgrade or skip.  
-- **Execution**: Start with a 5‑10 min dynamic warm‑up (leg swings, hip circles, light jog). Follow the exact strength‑A prescription you have (hip thrusts, glute bridges, single‑leg extensions, etc.), then finish with a brief cool‑down of static hip and hamstring stretches.  
-- **Readiness rationale**: Resting HR = 60 bpm, which is within your normal baseline; with no load or HRV data indicating stress, there’s no evidence of compromised recovery.  
-- **In‑session guardrails**: Keep an eye on any unusual tightness or joint pain; if heart rate spikes > 150 bpm during the warm‑up or you feel excessive fatigue, cut the load or stop. Adjust weight or volume down if form deteriorates.  
-
-Proceed, stay attentive to form and comfort, and you’ll keep the weekly strength stimulus on track.
+- **Decision**: Proceed with today’s planned **Monday Strength A (power/hip‑extension) session** – nothing in the readiness data (resting HR 60 bpm, no load spikes) signals a need to cut it short or skip.  
+- **Workout execution**:  
+  - *Warm‑up*: 5 min light cardio (e.g., jog or bike) + dynamic hip‑mobility drills.  
+  - *Main set*: 3‑4 supersets of 8‑10 reps each (e.g., single‑leg glute bridges, banded hip thrusts, kettlebell swings) at a weight that feels “moderately heavy” (RPE 6‑7).  
+  - *Cool‑down*: 5 min easy mobility work and light stretching for hips/hamstrings.  
+- **Readiness rationale**: A resting HR of 60 bpm is at the low‑end of your baseline, indicating good autonomic recovery; with no elevated load or fatigue metrics, the session should be well‑tolerated.  
+- **In‑session guardrails**: Keep an eye on any sudden spikes in heart rate or joint discomfort; if you notice form breaking down, excessive fatigue, or any sharp pain, drop the weight or stop the set and replace it with a lighter activation drill or a full rest day.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
