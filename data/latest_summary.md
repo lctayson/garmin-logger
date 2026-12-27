@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 8.03k @ 7:26 141bpm 0.81m 166spm 279ms 8.0cm 237w
   - Readiness 54 → 40 (Find Time To Relax) · Recovery 19h 41m
-  - 🧠 The eight‑rep main set stayed firmly in the easy‑aerobic zone (average 7:27 /km, HR 141 bpm) with a modest upward drift in both pace and heart rate across reps, which matches the Wednesday easy‑run plus stride pattern rather than a Tuesday sub‑threshold interval target of ~5:20–5:35 /km. Stamina fell from 100 % to 84 % and the training effect registers only aerobic benefit (AEROBIC_BASE = 3.0, anaerobic = 0), confirming that the session delivered the intended low‑intensity load without any VO2‑max stimulus. Your morning readiness was “Moderate” (score 54) and the post‑run snapshot dropped to 40, reflecting the cumulative aerobic demand but not indicating any red‑flag for recovery. Overall, the workout executed as planned for an easy day in the bridge phase.
+  - 🧠 The eight‑rep main set (59 min 34 s total) was essentially a continuous run, with rep paces ranging from 7:07 to 7:53 /km and an average of 7:27 /km—about 12–15 s slower than the prescribed easy‑aerobic zone of 6:40–7:15 /km. Early‑stage HR was well below the easy‑zone range (123 bpm rising to 146 bpm by the last rep), so the stimulus was lighter than typical for building aerobic base, which is reflected in the 16‑point drop in stamina (100 → 84) and a –11 body‑battery impact. With a moderate readiness score (54) and the heat of early‑morning training, you may want to aim for a tighter pace (≈6:45–7:00 /km) and keep HR in the 145–155 bpm window to ensure the intended aerobic load without overtaxing recovery.
 
 ## Next Session
 - **Planned:** Mon, Dec 28 — Strength A
