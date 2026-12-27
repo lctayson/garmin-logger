@@ -447,7 +447,7 @@
         ]
       },
       "lap_count": 9,
-      "ai_analysis": "The 8 km main set was run at an average pace of 7:27 /km (range 7:07–7:53) with heart",
+      "ai_analysis": "The eight‑rep main set stayed well below your sub‑threshold target (5:20‑5:35 /km, 158‑168 bpm), averaging 7:27 /km with HR ranging from 123 to 146 bpm and a time‑weighted HR of 141 bpm—essentially a recovery‑easy effort. Pace drift was modest (fastest 7:07 /km, slowest 7:53 /km) and the HR trend rose steadily across the reps, reflecting a gradual increase in cardiovascular cost despite the low intensity. Training‑effect scores (aerobic 3.0, anaerobic 0) align with the intended aerobic‑base stimulus, and the moderate readiness score (54) with a post‑run dip to 40 suggests the session taxed recovery more than your morning baseline anticipated. No anaerobic or VO2‑max stimulus was present, which is appropriate for a bridge‑phase easy run.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
