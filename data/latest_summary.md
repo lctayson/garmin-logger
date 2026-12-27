@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 8.03k @ 7:26 141bpm 0.81m 166spm 279ms 8.0cm 237w
   - Readiness 54 → 40 (Find Time To Relax) · Recovery 19h 41m
-  - 🧠 The 8 km run was essentially a single main‑set (59 min 34 s) with rep paces ranging from 7:07 to 7:53 /km and a time‑weighted HR climbing from 123 to
+  - 🧠 The 8‑rep main set stayed well below sub‑threshold intensity, with rep paces ranging 7:07–7:53 min/km (average 7:27) and heart rates climbing from 123 bpm to 146 bpm, keeping the effort in the recovery/easy aerobic zone despite a modest upward HR drift as the run progressed. Stamina fell from 100 % to 84 % and the aerobic training effect was 3.0 AEROBIC_BASE, confirming that the session served primarily as a low‑stress volume day, which aligns with the moderate readiness score (54) and limited recovery hours (0.6 h). The slightly slower than typical easy‑run pace is consistent with today’s early‑morning heat (28‑33 °C) and the athlete’s current bridge phase focus on steady aerobic base rather than anaerobic stimulus. No red flags appear; the workout delivered the intended easy‑run load.
 
 ## Next Session
 - **Planned:** Mon, Dec 28 — Strength A
