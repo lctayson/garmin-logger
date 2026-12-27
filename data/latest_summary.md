@@ -20,7 +20,12 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **
+- **Decision**: Go ahead with today’s scheduled **Strength A (power/hip‑extension) session** – no need to downgrade or skip.  
+- **Execution**: Start with a 5‑10 min dynamic warm‑up (leg swings, hip circles, light jog). Follow the exact strength‑A prescription you have (hip thrusts, glute bridges, single‑leg extensions, etc.), then finish with a brief cool‑down of static hip and hamstring stretches.  
+- **Readiness rationale**: Resting HR = 60 bpm, which is within your normal baseline; with no load or HRV data indicating stress, there’s no evidence of compromised recovery.  
+- **In‑session guardrails**: Keep an eye on any unusual tightness or joint pain; if heart rate spikes > 150 bpm during the warm‑up or you feel excessive fatigue, cut the load or stop. Adjust weight or volume down if form deteriorates.  
+
+Proceed, stay attentive to form and comfort, and you’ll keep the weekly strength stimulus on track.
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
