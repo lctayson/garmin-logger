@@ -39,6 +39,18 @@
         "recovery_time_change": "NO_CHANGE_SLEEP"
       },
       {
+        "timestamp_local": "2026-12-27T16:52:13.0",
+        "context": "UPDATE_REALTIME_VARIABLES",
+        "score": 57,
+        "feedback": "BOOSTED_BY_NAPPING",
+        "recovery_minutes": 458,
+        "acute_load": 537,
+        "factor_overrides": {
+          "recovery_time": {"percent": 87, "feedback": "Good"},
+          "acwr": {"percent": 96, "feedback": "Good"}
+        }
+      },
+      {
         "timestamp_local": "2026-12-27T07:09:10.0",
         "context": "AFTER_POST_EXERCISE_RESET",
         "score": 40,
@@ -61,7 +73,7 @@
     "awake_h": 0.18,
     "baseline_h": 7.0,
     "need_h": 6.5,
-    "next_need_h": 7.0,
+    "next_need_h": 6.5,
     "feedback": "Decreased",
     "training_feedback": "Chronic",
     "sleep_history_adjustment": "Decreasing",
