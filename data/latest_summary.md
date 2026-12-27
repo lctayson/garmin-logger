@@ -20,12 +20,7 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s scheduled **Strength A (power/hip‑extension) session** – no need to cut or replace it.  
-- **Execution:** Start with a 5‑10 min dynamic warm‑up (leg swings, hip circles, light body‑weight lunges); then complete the planned hip‑extension/hip‑bridge circuit at a moderate load (2‑3 × 8‑12 reps per exercise, focusing on controlled tempo); finish with 5 min of mobility/foam‑roll work.  
-- **Readiness rationale:** Resting HR = 60 bpm, which is right in your typical baseline range; with no load spikes or other stress markers, your autonomic recovery looks solid, so the strength day is well‑tolerated.  
-- **Guardrails:** If the warm‑up feels unusually stiff, heart rate spikes > 130 bpm or you notice joint pain, reduce the load or cut the volume in half; stop immediately if sharp pain or excessive fatigue appears.  
-
-*Stay hydrated for the early‑morning heat, and keep the session effort moderate – the goal is quality activation, not maximal fatigue.*
+- **
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
