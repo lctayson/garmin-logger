@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 8.03k @ 7:26 141bpm 0.81m 166spm 279ms 8.0cm 237w
   - Readiness 54 → 40 (Find Time To Relax) · Recovery 19h 41m
-  - 🧠 The eight‑rep main set was essentially a steady 8 km run at an average pace of 7:27 /km (range 7:07–7:53) with heart rates from 123 to 146 bpm, keeping you comfortably below LTHR and within the easy‑aerobic/recovery zones. Because the session wasn’t prescribed as a sub‑threshold or VO2max interval, this intensity matches the bridge‑phase easy‑run guideline and produced a moderate training load (≈80) and a –11 body‑battery impact
+  - 🧠 The 8 km run was essentially a single main‑set (59 min 34 s) with rep paces ranging from 7:07 to 7:53 /km and a time‑weighted HR climbing from 123 to
 
 ## Next Session
 - **Planned:** Mon, Dec 28 — Strength A
