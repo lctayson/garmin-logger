@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 8.03k @ 7:26 141bpm 0.81m 166spm 279ms 8.0cm 237w
   - Readiness 54 → 40 (Find Time To Relax) · Recovery 19h 41m
-  - 🧠 The eight‑rep main set stayed solidly in the easy‑aerobic zone—rep HR climbed from 123 bpm to 146 bpm, well below the 155 bpm ceiling for that zone, and the average rep pace of 7:27 /km matches the 6:40‑7:15 /km range expected for easy work. Pace drift of about 46 seconds between the fastest (7:07) and slowest (7:53) rep shows modest inconsistency, but the overall effort stayed comfortably sub‑threshold, which aligns with the bridge‑phase Tuesday prescription. The aerobic training effect (3.0) and zero anaerobic contribution confirm the session delivered the intended base‑building stimulus. Your readiness score is moderate (54) with limited recovery hours, so maintaining this easy intensity is appropriate today.
+  - 🧠 The eight‑rep main set averaged 7:27 /km with a time‑weighted HR of 141 bpm, placing the whole effort firmly in the easy aerobic zone (≈6:40–7:15 /km, ~145–155 bpm) rather than the sub‑threshold range prescribed for Tuesday sessions. HR rose gradually from 123 bpm in the first rep to 146 bpm by the last, showing a modest upward drift but still staying below the target sub‑threshold HR band (158–168 bpm). Stamina fell from 100 → 84 and body‑battery dropped 11 points, which is consistent with a near‑hour run given a moderate readiness score of 54 and limited recovery time
 
 ## Next Session
 - **Planned:** Mon, Dec 28 — Strength A
