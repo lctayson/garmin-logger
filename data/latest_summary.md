@@ -1,68 +1,68 @@
-# Daily Check — 2026-12-27
+# Daily Check — 2026-12-28
 
 ## Morning Check
-- **Daily tier:** RED — sleep under 5.5h: easy only, no strides/pickups/finish.
-- **RHR + HRV:** 58 bpm / 48 ms
-- **3-day trend:** RHR 59.0 bpm · HRV 45.0 ms
+- **Daily tier:** UNRANKED — RHR or last-night HRV unavailable.
+- **3-day trend:** RHR 59.3 bpm · HRV 45.0 ms
 - **Trend override:** none triggered
-- **Sleep rule:** 5.28h — no quality, no strides/pickups/finish; HR alert 146
-- **Sun easy:** GREEN/AMBER: flat 6–8K | RED: bike 30–40 min RPE 2 or rest
+- **Mon strength:** progress loads only if GREEN and not STRAINED; otherwise hold
 - **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
 - **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
 
-## Readiness: 54/100 (Moderate)
-> Balance Stress And Recovery
+## Readiness: -/100
 
-- **VO₂max:** 45.4 ml/kg/min (Garmin precise)
-- ⚠️ **RHR:** 58 bpm (7d avg: 59 bpm, trending up)
-- **HRV:** 48ms (7d avg: 46ms) · within 44–59ms
-- ⚠️ **Sleep:** 5h17 / 6h30 need (1h13 short) · score 67 · 7d avg 7h04 · 1/7 nights below need
-- **Recovery remaining:** 0h36
-- ⚠️ **Limiter:** Sleep Score (50%)
-- **Also soft:** Stress History
+- ⚠️ **RHR:** 60 bpm (7d avg: 58.9 bpm, trending up)
 
-## Today's Workout
+## Today's Session
+- **Planned:** Mon, Dec 28 — Strength A
+- **Recommendation:** Keep it easy
+- **Reason:** resting heart rate is trending up; HRV is trending down; RHR-up/HRV-down recovery pattern.
+- **Action:** Avoid adding intensity or volume; shorten the session if effort is unusually high.
 
+### 🧠 AI Coaching Guidance
+
+**Decision** – Proceed with today’s planned **Strength A (power/hip‑extension) session**. Your resting HR of 60 bpm is low‑normal, suggesting good recovery; no other warning signs are present.
+
+**Workout execution (as prescribed in the plan)**  
+- **Warm‑up**: 8‑10 min of dynamic mobility (leg swings, hip circles, light body‑weight squats).  
+- **Main set**: Follow the exact Strength A prescription (hip‑extension/hip‑thruster circuit, rep scheme and load as listed in the weekly plan).  
+- **Cool‑down**: 5 min of light stretching focusing on glutes, hamstrings, and hip flexors.
+
+**Readiness rationale** – A resting HR of 60 bpm aligns with your baseline and indicates the autonomic system is rested. With no sleep, HRV, or load data showing strain, the single metric does not merit downgrading the session.
+
+**In‑session guardrails**  
+- Watch for any sudden HR spikes or unusual fatigue during the warm‑up; if HR > 150 bpm or you feel “heavy,” drop the weight
+
+- *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
+
+## Latest Activity
+
+_Most recent activity (2026-12-27):_
 - **Malolos Running** — 8.03km · 59:45 · 7:27/km · HR 141/149 max
   - Impact load: 8.0 km
   - TE: Aerobic Base · aerobic 3 · anaerobic 0
   - MS: 8.03k @ 7:26 141bpm 0.81m 166spm 279ms 8.0cm 237w
-  - Readiness 54 → 40 (Find Time To Relax) · Recovery 19h 41m
   - 🧠 The eight‑rep main set stayed around a 7:20–7:30 km⁻¹ pace, slipping from a best 7:07 to a slowest 7:53 (≈6 % slower) while average heart rate rose steadily from 123 bpm to 146 bpm, showing a gradual but modest cardiovascular load. The training‑effect output (aerobic 3.0, no anaerobic benefit) matches an easy‑pace effort rather
-
-## Next Session
-- **Planned:** Mon, Dec 28 — Strength A
-- **Recommendation:** Keep it easy
-- **Reason:** short sleep last night (5.3h); resting heart rate is trending up; HRV is trending down; RHR-up/HRV-down recovery pattern.
-- **Action:** Avoid adding intensity or volume; shorten the session if effort is unusually high.
-
-- *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
 ## Load & Trends
 
-- **ACWR:** 0.8 (Optimal) — acute 537 / chronic 603 (chronic range 482.4–904.5)
 - **7-day volume:** 38.18km vs 28-day avg 42.5km (-10%)
-- **Running tolerance:** 72.1% (Medium) — 38.2km of 67km weekly cap
-- **Impact load:** 48.3 km
-- **Aerobic Low:** 1057.4 (target 604–1148 — in range)
-- **Aerobic High:** 1218.1 (target 918–1462 — in range)
-- ⚠️ **Anaerobic:** 13.2 (target 217–544 — -204 under)
-- ⚠️ **Load focus:** Anaerobic Shortage
-- **Sleep (7d avg):** 7h04, 1/7 nights below need, trending down
-- ⚠️ **RHR (7d avg):** 59.0, trending up
+- **Running tolerance:** 63.3% (Medium) — 38.2km of 67.3km weekly cap
+- **Impact load:** 42.6 km
+- **Sleep (7d avg):** 6h48, 1/7 nights below need, trending flat
+- ⚠️ **RHR (7d avg):** 58.9, trending up
 - ⚠️ **HRV:** trending down
 
-## This Week (Dec 21–27)
+## This Week (Dec 22–28)
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
+| M | Rest | — | — |
 | S | Malolos Run | 8k · 59:45 | 80 |
 | S | Malolos Run | 12k · 1:27:43 | 112 |
 | F | Rest | — | — |
 | T | BHM W14: 4x3min VO₂ Int | 6k · 40:55 | 126 |
 | W | BHM W14: Run + Strides | 6.1k · 46:06 | 82 |
 | T | 2x8min Sub-T | 6k · 40:20 | 113 |
-| M | Rest | — | — |
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
@@ -73,7 +73,7 @@ _Average weekly running: 42.5 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Dec 21–27 | 38.18 km | — | 512.3 |
-| Dec 14–20 | 45.18 km | — | 608.2 |
-| Dec 7–13 | 46.61 km | 27 min | 659.5 |
-| Nov 30–Dec 6 | 40.15 km | 48 min | 584.6 |
+| Dec 22–28 | 38.18 km | — | 512.3 |
+| Dec 15–21 | 45.18 km | — | 608.2 |
+| Dec 8–14 | 46.61 km | — | 654.8 |
+| Dec 1–7 | 40.15 km | 49 min | 586.3 |
