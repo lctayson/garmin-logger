@@ -20,17 +20,12 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **Strength A (power/hip‑extension) session**. Your resting HR of 60 bpm is low‑normal, suggesting good recovery; no other warning signs are present.
+- **Decision:** Proceed with today’s scheduled **Strength A (power/hip‑extension) session** – no need to cut or replace it.  
+- **Execution:** Start with a 5‑10 min dynamic warm‑up (leg swings, hip circles, light body‑weight lunges); then complete the planned hip‑extension/hip‑bridge circuit at a moderate load (2‑3 × 8‑12 reps per exercise, focusing on controlled tempo); finish with 5 min of mobility/foam‑roll work.  
+- **Readiness rationale:** Resting HR = 60 bpm, which is right in your typical baseline range; with no load spikes or other stress markers, your autonomic recovery looks solid, so the strength day is well‑tolerated.  
+- **Guardrails:** If the warm‑up feels unusually stiff, heart rate spikes > 130 bpm or you notice joint pain, reduce the load or cut the volume in half; stop immediately if sharp pain or excessive fatigue appears.  
 
-**Workout execution (as prescribed in the plan)**  
-- **Warm‑up**: 8‑10 min of dynamic mobility (leg swings, hip circles, light body‑weight squats).  
-- **Main set**: Follow the exact Strength A prescription (hip‑extension/hip‑thruster circuit, rep scheme and load as listed in the weekly plan).  
-- **Cool‑down**: 5 min of light stretching focusing on glutes, hamstrings, and hip flexors.
-
-**Readiness rationale** – A resting HR of 60 bpm aligns with your baseline and indicates the autonomic system is rested. With no sleep, HRV, or load data showing strain, the single metric does not merit downgrading the session.
-
-**In‑session guardrails**  
-- Watch for any sudden HR spikes or unusual fatigue during the warm‑up; if HR > 150 bpm or you feel “heavy,” drop the weight
+*Stay hydrated for the early‑morning heat, and keep the session effort moderate – the goal is quality activation, not maximal fatigue.*
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
