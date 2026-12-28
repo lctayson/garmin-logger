@@ -29,14 +29,18 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s planned **Monday Strength A** session (hip‑extension / power work). Your moderate readiness is backed by low ACWR, good resting HR, and balanced HRV, so a strength day is well‑tolerated.  
+**Decision – Proceed as planned**  
+Your readiness is “Moderate” (sleep score 77, HRV 42 ms vs 7‑day 47 ms) but resting HR is low (60 bpm) and ACWR is well‑below 1 (0.7). No red flags (pain, illness) appear, so the scheduled Monday **Strength A (hip‑extension/power)** session can be done, just keep the intensity a touch lighter than a “hard” day.
 
-**Workout execution** – 1) **Warm‑up (≈10 min)**: light jog or bike 4 min, dynamic leg swings, hip‑circles, glute activation (band walks, clamshells).  
-2) **Main set** (3 × 8‑10 reps each, 2‑3 min rest): barbell hip thrusts, Bulgarian split‑squat, single‑leg Romanian deadlift, kettlebell swing.  
-   Finish with core: plank 3 × 45 s (or side‑plank 30 s/side).  
-3) **Cool‑down (5 min)**: static hamstring/glute/hip‑flexor stretch, gentle foam‑roll.  
+**Workout execution (strength focus)**  
+- **Warm‑up:** 8‑10 min easy jog or bike + dynamic leg swings, hip circles, 2 × 10 body‑weight glute bridges.  
+- **Main set:** Follow the Strength A prescription you have (e.g., 3 × 8 reps of single‑leg dead‑lift, 3 × 10 reps of banded hip thrusts, 3 × 12 reps of lateral band walks). Use a load that feels “moderately hard” (RPE 6‑7) – you should finish the last rep with 1–2 reps in reserve.  
+- **Recovery between sets:** 60‑90 s active rest (light marching or walking).  
+- **Cool‑down:** 5 min light mobility – hamstring/quad stretch, foam roll hips, deep breathing.
 
-**Readiness rationale** – HRV is a few ms below the 7‑day average but still flagged “balanced
+**Readiness rationale**  
+- Sleep was decent (7.5 h) but not optimal; HRV is a little down from the week‑average, suggesting mild cumulative fatigue.  
+- Resting HR is low and ACWR is low, indicating you have enough capacity to handle a moderate‑intensity
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
