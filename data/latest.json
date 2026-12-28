@@ -10,8 +10,8 @@
     "sleep_hours_including_previous_day_nap": 9.62,
     "sleep_score": 77,
     "training_status": "Maintaining 2",
-    "acute_load": 449,
-    "chronic_load": 580,
+    "acute_load": 454,
+    "chronic_load": 581,
     "acwr": 0.7,
     "vo2_max": 45.0,
     "recovery_time_hours": 0.0,
@@ -44,7 +44,27 @@
           "percent": 64,
           "feedback": "Moderate"
         }
-      }
+      },
+      "snapshots": [
+        {
+          "timestamp_local": "2026-12-28T07:52:17.0",
+          "context": "AFTER_WAKEUP_RESET",
+          "score": 61,
+          "feedback": "FOCUS_ON_SLEEP_PATTERNS",
+          "recovery_minutes": 0,
+          "acute_load": 449,
+          "recovery_time_change": "REACHED_ZERO"
+        },
+        {
+          "timestamp_local": "2026-12-28T19:23:00.0",
+          "context": "AFTER_POST_EXERCISE_RESET",
+          "score": 66,
+          "feedback": "BOOSTED_BY_NAPPING",
+          "recovery_minutes": 0,
+          "acute_load": 454,
+          "recovery_time_change": "REACHED_ZERO"
+        }
+      ]
     },
     "sleep_need": {
       "baseline_hours": 7.0,
@@ -54,7 +74,7 @@
       "sleep_history_adjustment": "No Change",
       "hrv_adjustment": "No Change",
       "nap_adjustment": "Decreasing",
-      "next_need_hours": 7.0
+      "next_need_hours": 6.5
     },
     "previous_day_nap": 126.0
   },
@@ -79,23 +99,28 @@
       "rem": 1.42,
       "awake": 0.6
     },
-    "total_steps": 55,
+    "total_steps": 371,
     "naps": [
       {
         "start": "2026-12-27T06:45:07",
         "end": "2026-12-27T08:51:07",
         "duration_min": 126.0
+      },
+      {
+        "start": "2026-12-28T06:44:14",
+        "end": "2026-12-28T07:36:14",
+        "duration_min": 52.0
       }
     ]
   },
   "training_status": {
     "status": "Maintaining 2",
     "training_load": {
-      "acute_load": 449,
-      "chronic_load": 580,
+      "acute_load": 454,
+      "chronic_load": 581,
       "chronic_load_range": {
-        "min": 464.0,
-        "max": 870.0
+        "min": 464.8,
+        "max": 871.5
       },
       "acwr": 0.7,
       "acwr_percent": 29,
@@ -104,7 +129,7 @@
     "recovery_time_hours": 0.0,
     "load_focus": "Anaerobic Shortage",
     "monthly_load_balance": {
-      "aerobic_low": 1054.4,
+      "aerobic_low": 1057.9,
       "aerobic_low_target_min": 604,
       "aerobic_low_target_max": 1148,
       "aerobic_high": 1218.1,
@@ -136,10 +161,10 @@
   "training_history": {
     "7_day": {
       "total_endurance": {
-        "activity_count": 5,
+        "activity_count": 6,
         "distance_km": 38.18,
-        "duration_hours": 4.58,
-        "exercise_load": 512.3
+        "duration_hours": 4.97,
+        "exercise_load": 515.9
       },
       "sports": {
         "running": {
@@ -147,6 +172,12 @@
           "distance_km": 38.18,
           "duration_hours": 4.58,
           "exercise_load": 512.3
+        },
+        "other": {
+          "activity_count": 1,
+          "distance_km": 0.0,
+          "duration_hours": 0.39,
+          "exercise_load": 3.6
         }
       }
     },
@@ -217,10 +248,10 @@
           "week_start": "2026-12-22",
           "week_end": "2026-12-28",
           "total_endurance": {
-            "activity_count": 5,
+            "activity_count": 6,
             "distance_km": 38.18,
-            "duration_hours": 4.58,
-            "exercise_load": 512.3
+            "duration_hours": 4.97,
+            "exercise_load": 515.9
           },
           "sports": {
             "running": {
@@ -228,6 +259,12 @@
               "distance_km": 38.18,
               "duration_hours": 4.58,
               "exercise_load": 512.3
+            },
+            "other": {
+              "activity_count": 1,
+              "distance_km": 0.0,
+              "duration_hours": 0.39,
+              "exercise_load": 3.6
             }
           }
         }
@@ -430,14 +467,22 @@
       "sleep_score": 77,
       "vo2_max": 45.0,
       "training_status": "Maintaining 2",
-      "acute_load": 449,
-      "chronic_load": 580,
+      "acute_load": 454,
+      "chronic_load": 581,
       "acwr": 0.7,
       "acwr_status": "Low",
-      "activity_count": 0,
-      "total_endurance_duration_hours": 0.0,
+      "activity_count": 1,
+      "total_endurance_duration_hours": 0.39,
       "total_endurance_distance_km": 0.0,
-      "sport_volume": {}
+      "sport_volume": {
+        "other": {
+          "activity_count": 1,
+          "distance_km": 0.0,
+          "duration_hours": 0.39,
+          "exercise_load": 3.6
+        }
+      },
+      "total_exercise_load": 3.6
     }
   ],
   "trend_long_range_weekly": [
@@ -832,12 +877,12 @@
       "sleep_score": 77,
       "vo2_max": 45.0,
       "training_status": "Maintaining 2",
-      "acute_load": 449,
-      "chronic_load": 580,
+      "acute_load": 454,
+      "chronic_load": 581,
       "acwr": 0.7,
       "acwr_status": "Low",
-      "activity_count": 5,
-      "total_endurance_duration_hours": 4.58,
+      "activity_count": 6,
+      "total_endurance_duration_hours": 4.97,
       "total_endurance_distance_km": 38.18,
       "sport_volume": {
         "running": {
@@ -845,9 +890,15 @@
           "distance_km": 38.18,
           "duration_hours": 4.58,
           "exercise_load": 512.4
+        },
+        "other": {
+          "activity_count": 1,
+          "distance_km": 0.0,
+          "duration_hours": 0.39,
+          "exercise_load": 3.6
         }
       },
-      "total_exercise_load": 512.4
+      "total_exercise_load": 515.9
     }
   ],
   "body_battery_trend": [
@@ -895,11 +946,91 @@
     },
     {
       "date": "2026-12-28",
-      "charged": 51,
-      "drained": 1,
+      "charged": 61,
+      "drained": 43,
       "high": 70,
       "low": 19
     }
   ],
-  "activities": []
+  "activities": [
+    {
+      "name": "Mon Strength A",
+      "activity_id": 25530818704,
+      "type": "strength_training",
+      "distance": 0.0,
+      "time": "23:16",
+      "elapsed_time": "23:16",
+      "moving_time": "12:59",
+      "avg_hr": 95.0,
+      "max_hr": 117,
+      "recovery_hr": 6,
+      "start_time_local": "2026-12-28T18:57:30.0",
+      "training_effect": {
+        "label": "AEROBIC_BASE",
+        "aerobic": 0.2,
+        "aerobic_message": "MINOR_AEROBIC_BENEFIT",
+        "anaerobic": 0.0,
+        "anaerobic_message": "NO_ANAEROBIC_BENEFIT"
+      },
+      "exercise_load": 3.6,
+      "body_battery_impact": -2.0,
+      "activity_splits": [
+        {
+          "lap": 1,
+          "time": "23:16",
+          "avg_hr": 95.0,
+          "max_hr": 117.0,
+          "start_hr": 79,
+          "min_hr": 72,
+          "end_hr": 102,
+          "moving_time": "12:59",
+          "elapsed_time": "23:16",
+          "calories": 101,
+          "time_seconds": 1396.235,
+          "distance": 0.0
+        }
+      ],
+      "hr_zones": {
+        "columns": [
+          "zone",
+          "range",
+          "time",
+          "percent"
+        ],
+        "data": [
+          [
+            "Zone 1 - Warm Up",
+            "59-144 bpm",
+            "22:58",
+            100
+          ],
+          [
+            "Zone 2 - Easy",
+            "145-153 bpm",
+            "0:00",
+            0
+          ],
+          [
+            "Zone 3 - Aerobic",
+            "154-161 bpm",
+            "0:00",
+            0
+          ],
+          [
+            "Zone 4 - Threshold",
+            "162-170 bpm",
+            "0:00",
+            0
+          ],
+          [
+            "Zone 5 - Maximum",
+            ">170 bpm",
+            "0:00",
+            0
+          ]
+        ]
+      },
+      "lap_count": 1
+    }
+  ]
 }
