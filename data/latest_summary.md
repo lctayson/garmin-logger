@@ -29,18 +29,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision – Proceed as planned**  
-Your readiness is “Moderate” (sleep score 77, HRV 42 ms vs 7‑day 47 ms) but resting HR is low (60 bpm) and ACWR is well‑below 1 (0.7). No red flags (pain, illness) appear, so the scheduled Monday **Strength A (hip‑extension/power)** session can be done, just keep the intensity a touch lighter than a “hard” day.
+**Decision** – Proceed with today’s scheduled **Strength A (power/hip‑extension)** session; no need to skip or downgrade it.
 
-**Workout execution (strength focus)**  
-- **Warm‑up:** 8‑10 min easy jog or bike + dynamic leg swings, hip circles, 2 × 10 body‑weight glute bridges.  
-- **Main set:** Follow the Strength A prescription you have (e.g., 3 × 8 reps of single‑leg dead‑lift, 3 × 10 reps of banded hip thrusts, 3 × 12 reps of lateral band walks). Use a load that feels “moderately hard” (RPE 6‑7) – you should finish the last rep with 1–2 reps in reserve.  
-- **Recovery between sets:** 60‑90 s active rest (light marching or walking).  
-- **Cool‑down:** 5 min light mobility – hamstring/quad stretch, foam roll hips, deep breathing.
+**Workout execution** – Warm‑up: 5 min easy jog or bike + dynamic hip‑mobility (leg swings, hip circles) and 2 × 15 s glute bridges. Main set: follow the prescribed Strength A circuit (hip thrusts, kettlebell swings, single‑leg Romanian dead‑lifts, side‑plank variations) with the reps/loads you’ve been using this block; keep the tempo explosive on the concentric phase. Cool‑down: 5 min light mobility work and static hamstring/hip‑flexor stretch.
 
-**Readiness rationale**  
-- Sleep was decent (7.5 h) but not optimal; HRV is a little down from the week‑average, suggesting mild cumulative fatigue.  
-- Resting HR is low and ACWR is low, indicating you have enough capacity to handle a moderate‑intensity
+**Readiness rationale** – Sleep ≈ 7.5 h (moderate) and HRV is a bit below your 7‑day average (42 ms vs 47 ms) but still flagged “balanced”; resting HR = 60 bpm (excellent). Acute load is low (ACWR 0.7) and recovery time is rated “very good,” indicating you have enough reserve for today’s strength work. The modest dip in HRV is not a red flag on its own and does not outweigh the overall good recovery profile.
+
+**In‑session guardrails** – If the warm
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
