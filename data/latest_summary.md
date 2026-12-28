@@ -29,13 +29,7 @@
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision:** Proceed with today’s planned Strength‑A (hip‑extension/power) session, but keep the load a notch lighter (e.g., 70‑80 % of your usual working weight) – the moderate sleep score and a slight dip in nightly HRV suggest a conservative effort is wiser than a full‑intensity strength day.  
-
-- **Execution:** Warm‑up 5‑8 min of easy jog or bike + dynamic mobility (leg swings, hip circles, 2 × 10 body‑weight squats). Main set: 3 × 8‑10 reps of single‑leg deadlift, hip thrust, and step‑up, each at RPE 6‑7; finish with 2 × 30‑sec plank variations. Cool‑down: 4‑5 min gentle stretch focusing on glutes, hamstrings, and calves.  
-
-- **Readiness rationale:** Sleep duration (7.5 h) and sleep‑score (77) are acceptable, but the night‑to‑night HRV drop (42 ms vs 47 ms 7‑day avg) signals a modest autonomic strain; resting HR is low (60 bpm) and ACWR is low (0.7), so overall load is well‑below chronic levels – enough recovery to train, just not at peak intensity.  
-
-- **In‑session guardrails:** If your heart rate climbs above 150 bpm during the warm‑up, or
+**Decision** – Readiness is moderate
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
