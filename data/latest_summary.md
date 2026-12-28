@@ -29,13 +29,13 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled **Strength A (power/hip‑extension)** session; no need to skip or downgrade it.
+**Decision** – Proceed with today’s Strength A (hip‑extension/power) session, but keep the load moderate (≈60‑70 % 1RM) given a “moderate” sleep score and a slight dip in HRV.
 
-**Workout execution** – Warm‑up: 5 min easy jog or bike + dynamic hip‑mobility (leg swings, hip circles) and 2 × 15 s glute bridges. Main set: follow the prescribed Strength A circuit (hip thrusts, kettlebell swings, single‑leg Romanian dead‑lifts, side‑plank variations) with the reps/loads you’ve been using this block; keep the tempo explosive on the concentric phase. Cool‑down: 5 min light mobility work and static hamstring/hip‑flexor stretch.
+**Workout execution** – Warm‑up: 5 min easy jog or bike + dynamic hip mobility (leg swings, world’s greatest stretch, glute bridges).  
+Main‑set (as listed in the plan): perform the prescribed hip‑extension power circuit (e.g., single‑leg hip thrusts, kettlebell swings, Bulgarian split‑squat jumps) at the planned rep scheme, staying in the RPE 6‑7 zone; keep rest intervals short (30‑45 s) to maintain power focus.  
+Cool‑down: 5 min light movement + static hip/flexor stretch.
 
-**Readiness rationale** – Sleep ≈ 7.5 h (moderate) and HRV is a bit below your 7‑day average (42 ms vs 47 ms) but still flagged “balanced”; resting HR = 60 bpm (excellent). Acute load is low (ACWR 0.7) and recovery time is rated “very good,” indicating you have enough reserve for today’s strength work. The modest dip in HRV is not a red flag on its own and does not outweigh the overall good recovery profile.
-
-**In‑session guardrails** – If the warm
+**Readiness rationale** – Resting
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
