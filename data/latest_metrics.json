@@ -46,12 +46,12 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "**Decision** – Readiness is moderate",
+    "ai_analysis": "- **Decision:** Proceed with today’s scheduled **Strength A (power/hip‑extension)** session; keep the load moderate in case the “moderate” sleep signal translates to subtle fatigue.  \n- **Execution:** Warm‑up with 5 min of dynamic mobility (leg swings, hip circles, body‑weight squats). Main set: 3 × 8‑12 reps of hip thrusts, glute bridges, single‑leg RDLs, and banded hip‑extensions at a weight that lets you finish the set with 2‑3 reps in reserve. Finish with 5 min of gentle stretching for hips and hamstrings.  \n- **Readiness rationale:** Sleep score 77 and 7.5 h rest are acceptable, HRV is only slightly below the 7‑day average but still “balanced,” resting HR 60 is low, and ACWR 0.7 indicates low cumulative strain – together they support",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "health": {
-    "steps": 46
+    "steps": 55
   },
   "sleep": {
     "deep_h": 0.6,
@@ -888,7 +888,7 @@
       [
         "2026-12-28",
         51,
-        0,
+        1,
         70,
         19
       ]
