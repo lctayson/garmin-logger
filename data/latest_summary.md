@@ -26,7 +26,7 @@
 - **Mon Strength A** — 0.0km · 23:16 · HR 95/117 max
   - TE: Aerobic Base · aerobic 0.2 · anaerobic 0
   - Readiness 61 → 66 (Boosted By Napping) · Recovery 0h
-  - 🧠 The strength session delivered only a minor aerobic stimulus (Aerobic = 0.2 AEROBIC_BASE) and no anaerobic benefit, which is exactly what a Monday Strength A day should look like. Your readiness score stayed in the “Moderate” range (61 → 66 after a nap), but the morning feedback still flags sleep consistency as a priority. The modest body‑battery dip (‑2 pts) and low training load (3.6) suggest the workout was well‑tolerated, so focusing on the suggested sleep improvements will help keep your overall recovery on track for the upcoming bridge‑phase runs.
+  - 🧠 The 23‑minute Strength A session delivered a modest aerobic stimulus (aerobic = 0.2 AEROBIC_BASE) with negligible anaerobic load, matching the low training‑effect profile expected from a non‑running strength day. Your morning readiness score of 61 (moderate) and the “focus on sleep patterns” feedback align with the low body‑battery impact (‑2 pts) and suggest that the modest acute load (3.6) did not tax your system, but recovery could still benefit from better sleep. The post‑exercise snapshot shows a slight boost to 66, likely reflecting the brief nap noted in the feedback, but it does not replace the morning readiness context for planning tomorrow’s Tuesday sub‑threshold run.
 
 ## Next Session
 - **Planned:** Tue, Dec 29 — 9k as 3×10min SUT @ 5:28–5:35; 2min walk-jog ≤168bpm
