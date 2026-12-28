@@ -28,11 +28,14 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s scheduled Tuesday sub‑threshold session; the readiness profile is solid (high score, low resting HR, balanced HRV, low ACWR) and there are no red‑flag symptoms.
+**Decision** – Proceed with today’s scheduled Tuesday sub‑threshold (SUT) session; no reason to downgrade or skip.  
 
-**Workout outline (typical Tuesday)**  
-- **Warm‑up**: 12 min easy jog (≈7:30 km⁻¹) + 4 × 100 m strides, gradual build to sub‑threshold HR.  
-- **Main set**: 3 × 8 min at sub‑threshold pace (≈5:20‑5:35 /km, HR ≈ 158‑168 bpm) with 2 min easy jog between
+**Workout execution** – Warm‑up: 12‑15 min easy jog (≈7:30 / km) + 4 × 20‑sec strides, gradually building to sub‑threshold HR.  
+Main set: 3 × 8 min at sub‑threshold pace (≈5:20‑5:35 / km), aiming for HR ≈ 158‑168 bpm (Zone 4) and RPE ≈ 7.  
+Recovery: 2‑3 min easy jog between reps, keep HR under 150 bpm.  
+Cool‑down: 10 min easy jog + gentle stretching.  
+
+**Readiness rationale** – Sleep 7.1 h, sleep‑score 86 (good) and balanced HRV (46 ms) indicate solid recovery; resting HR 59
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
