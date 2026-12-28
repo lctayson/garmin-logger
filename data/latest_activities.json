@@ -137,7 +137,7 @@
         ]
       },
       "lap_count": 1,
-      "ai_analysis": "The strength session delivered a very modest aerobic stimulus (aerobic 0.2 AEROBIC_BASE, no anaerobic contribution) and a low training load of 3.6, which is expected for a Monday “Strength A” day. Body‑battery dropped by 2 points, reflecting a slight physiological cost despite the low cardio demand. Your morning readiness score of 61 (Moderate) and the “Focus on sleep patterns” feedback suggest you should prioritize sleep recovery before the upcoming Tuesday threshold workout. No red flags appear in this session; it’s exactly the low‑impact strength work prescribed for this phase.",
+      "ai_analysis": "The strength‑training session delivered a minimal aerobic stimulus (aerobic = 0.2, no anaerobic contribution) and a low training load (3.6), which is appropriate for a Monday “Strength A” day in the bridge phase. Your readiness score of 61 (moderate) and the “Focus on sleep patterns” feedback suggest you should prioritize better sleep before tomorrow’s sub‑threshold interval workout to ensure adequate recovery.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
