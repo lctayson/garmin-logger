@@ -1,17 +1,66 @@
 {
   "date": "2026-12-28",
   "readiness": {
+    "vo2_max": 45.0,
+    "vo2_max_precise": 45.4,
+    "score": 61,
+    "level": "Moderate",
+    "feedback": "Focus On Sleep Patterns",
     "resting_hr": 60,
-    "ai_analysis": "- **Decision**: Proceed with today’s planned **Monday Strength A (power/hip‑extension) session** – nothing in the readiness data (resting HR 60 bpm, no load spikes) signals a need to cut it short or skip.  \n- **Workout execution**:  \n  - *Warm‑up*: 5 min light cardio (e.g., jog or bike) + dynamic hip‑mobility drills.  \n  - *Main set*: 3‑4 supersets of 8‑10 reps each (e.g., single‑leg glute bridges, banded hip thrusts, kettlebell swings) at a weight that feels “moderately heavy” (RPE 6‑7).  \n  - *Cool‑down*: 5 min easy mobility work and light stretching for hips/hamstrings.  \n- **Readiness rationale**: A resting HR of 60 bpm is at the low‑end of your baseline, indicating good autonomic recovery; with no elevated load or fatigue metrics, the session should be well‑tolerated.  \n- **In‑session guardrails**: Keep an eye on any sudden spikes in heart rate or joint discomfort; if you notice form breaking down, excessive fatigue, or any sharp pain, drop the weight or stop the set and replace it with a lighter activation drill or a full rest day.",
+    "hrv_last_night_avg_ms": 42.0,
+    "hrv_7_day_avg_ms": 47.0,
+    "hrv_status": "BALANCED",
+    "sleep_hours": 7.52,
+    "sleep_hours_including_previous_day_nap": 9.62,
+    "sleep_score": 77,
+    "recovery_hours": 0.0,
+    "hrv_baseline": {
+      "lowUpper": 41.0,
+      "balancedLow": 44.0,
+      "balancedUpper": 58.0,
+      "markerValue": 0.35713196
+    },
+    "factor_details": {
+      "sleep_score": {
+        "percent": 65,
+        "feedback": "Moderate"
+      },
+      "sleep_history": {
+        "percent": 58,
+        "feedback": "Moderate"
+      },
+      "recovery_time": {
+        "percent": 100,
+        "feedback": "Very Good"
+      },
+      "acwr": {
+        "percent": 100,
+        "feedback": "Very Good"
+      },
+      "hrv": {
+        "percent": 98,
+        "feedback": "Good"
+      },
+      "stress_history": {
+        "percent": 64,
+        "feedback": "Moderate"
+      }
+    },
+    "ai_analysis": "- **Decision:** Proceed with today’s planned Strength‑A (hip‑extension/power) session, but keep the load a notch lighter (e.g., 70‑80 % of your usual working weight) – the moderate sleep score and a slight dip in nightly HRV suggest a conservative effort is wiser than a full‑intensity strength day.  \n\n- **Execution:** Warm‑up 5‑8 min of easy jog or bike + dynamic mobility (leg swings, hip circles, 2 × 10 body‑weight squats). Main set: 3 × 8‑10 reps of single‑leg deadlift, hip thrust, and step‑up, each at RPE 6‑7; finish with 2 × 30‑sec plank variations. Cool‑down: 4‑5 min gentle stretch focusing on glutes, hamstrings, and calves.  \n\n- **Readiness rationale:** Sleep duration (7.5 h) and sleep‑score (77) are acceptable, but the night‑to‑night HRV drop (42 ms vs 47 ms 7‑day avg) signals a modest autonomic strain; resting HR is low (60 bpm) and ACWR is low (0.7), so overall load is well‑below chronic levels – enough recovery to train, just not at peak intensity.  \n\n- **In‑session guardrails:** If your heart rate climbs above 150 bpm during the warm‑up, or",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "health": {
-    "steps": 7
+    "steps": 46
   },
   "sleep": {
+    "deep_h": 0.6,
+    "light_h": 5.5,
+    "rem_h": 1.42,
+    "awake_h": 0.6,
     "baseline_h": 7.0,
     "need_h": 6.5,
+    "next_need_h": 7.0,
     "feedback": "Decreased",
     "training_feedback": "Chronic",
     "sleep_history_adjustment": "No Change",
@@ -19,11 +68,43 @@
     "nap_adjustment": "Decreasing",
     "previous_day_nap": 126.0
   },
+  "load": {
+    "acute_load": 449,
+    "chronic_load": 580,
+    "acwr": 0.7,
+    "acwr_percent": 29,
+    "acwr_status": "Low",
+    "chronic_load_range": {
+      "min": 464.0,
+      "max": 870.0
+    },
+    "training_status": "Maintaining 2"
+  },
+  "vo2_max": 45.0,
+  "vo2_max_precise": 45.4,
   "race_predictions": {
     "5k": "25:54",
     "10k": "54:35",
     "half_marathon": "2:04:34",
     "marathon": "4:40:03"
+  },
+  "load_balance": {
+    "aerobic_low": 1054.4,
+    "aerobic_low_target": [
+      604,
+      1148
+    ],
+    "aerobic_high": 1218.1,
+    "aerobic_high_target": [
+      918,
+      1462
+    ],
+    "anaerobic": 13.2,
+    "anaerobic_target": [
+      217,
+      544
+    ],
+    "load_focus": "Anaerobic Shortage"
   },
   "running_tolerance": {
     "acute_impact_load": 42.6,
@@ -132,6 +213,14 @@
         }
       ]
     }
+  },
+  "heat_acclimation": {
+    "percentage": 100,
+    "trend": "Acclimatized"
+  },
+  "altitude_acclimation": {
+    "percentage": 0,
+    "trend": null
   },
   "trend_recent_daily": {
     "columns": [
@@ -306,16 +395,16 @@
       [
         "2026-12-28",
         60,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        42.0,
+        47.0,
+        7.52,
+        77,
+        45.0,
+        "Maintaining 2",
+        449,
+        580,
+        0.7,
+        "Low",
         0,
         0.0,
         0.0,
@@ -720,16 +809,16 @@
         "2026-12-22",
         "2026-12-28",
         60,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        42.0,
+        47.0,
+        7.52,
+        77,
+        45.0,
+        "Maintaining 2",
+        449,
+        580,
+        0.7,
+        "Low",
         5,
         4.58,
         38.18,
@@ -798,9 +887,9 @@
       ],
       [
         "2026-12-28",
-        34,
+        51,
         0,
-        53,
+        70,
         19
       ]
     ]

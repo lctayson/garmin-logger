@@ -1,32 +1,41 @@
 # Daily Check — 2026-12-28
 
 ## Morning Check
-- **Daily tier:** UNRANKED — RHR or last-night HRV unavailable.
-- **3-day trend:** RHR 59.3 bpm · HRV 45.0 ms
+- **Daily tier:** GREEN — run as planned.
+- **RHR + HRV:** 60 bpm / 42 ms
+- **3-day trend:** RHR 59.3 bpm · HRV 44.7 ms
 - **Trend override:** none triggered
+- **Sleep rule:** 7.52h — no sleep flag
 - **Mon strength:** progress loads only if GREEN and not STRAINED; otherwise hold
 - **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
 - **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
 
-## Readiness: -/100
+## Readiness: 61/100 (Moderate)
+> Focus On Sleep Patterns
 
+- **VO₂max:** 45.4 ml/kg/min (Garmin precise)
 - ⚠️ **RHR:** 60 bpm (7d avg: 58.9 bpm, trending up)
+- ⚠️ **HRV:** 42ms (7d avg: 47ms) · below 44–58ms
+- **Sleep:** 7h31 / 6h30 need (1h01 over) · score 77 · 7d avg 6h55 · 1/7 nights below need
+- **Recovery remaining:** 0h00
+- ⚠️ **Limiter:** Sleep History (58%)
+- **Also soft:** Stress History, Sleep Score
 
 ## Today's Session
 - **Planned:** Mon, Dec 28 — Strength A
 - **Recommendation:** Keep it easy
-- **Reason:** resting heart rate is trending up; HRV is trending down; RHR-up/HRV-down recovery pattern.
+- **Reason:** resting heart rate is trending up; HRV is trending down; last-night HRV is below the balanced band; RHR-up/HRV-down recovery pattern.
 - **Action:** Avoid adding intensity or volume; shorten the session if effort is unusually high.
 
 ### 🧠 AI Coaching Guidance
 
-- **Decision**: Proceed with today’s planned **Monday Strength A (power/hip‑extension) session** – nothing in the readiness data (resting HR 60 bpm, no load spikes) signals a need to cut it short or skip.  
-- **Workout execution**:  
-  - *Warm‑up*: 5 min light cardio (e.g., jog or bike) + dynamic hip‑mobility drills.  
-  - *Main set*: 3‑4 supersets of 8‑10 reps each (e.g., single‑leg glute bridges, banded hip thrusts, kettlebell swings) at a weight that feels “moderately heavy” (RPE 6‑7).  
-  - *Cool‑down*: 5 min easy mobility work and light stretching for hips/hamstrings.  
-- **Readiness rationale**: A resting HR of 60 bpm is at the low‑end of your baseline, indicating good autonomic recovery; with no elevated load or fatigue metrics, the session should be well‑tolerated.  
-- **In‑session guardrails**: Keep an eye on any sudden spikes in heart rate or joint discomfort; if you notice form breaking down, excessive fatigue, or any sharp pain, drop the weight or stop the set and replace it with a lighter activation drill or a full rest day.
+- **Decision:** Proceed with today’s planned Strength‑A (hip‑extension/power) session, but keep the load a notch lighter (e.g., 70‑80 % of your usual working weight) – the moderate sleep score and a slight dip in nightly HRV suggest a conservative effort is wiser than a full‑intensity strength day.  
+
+- **Execution:** Warm‑up 5‑8 min of easy jog or bike + dynamic mobility (leg swings, hip circles, 2 × 10 body‑weight squats). Main set: 3 × 8‑10 reps of single‑leg deadlift, hip thrust, and step‑up, each at RPE 6‑7; finish with 2 × 30‑sec plank variations. Cool‑down: 4‑5 min gentle stretch focusing on glutes, hamstrings, and calves.  
+
+- **Readiness rationale:** Sleep duration (7.5 h) and sleep‑score (77) are acceptable, but the night‑to‑night HRV drop (42 ms vs 47 ms 7‑day avg) signals a modest autonomic strain; resting HR is low (60 bpm) and ACWR is low (0.7), so overall load is well‑below chronic levels – enough recovery to train, just not at peak intensity.  
+
+- **In‑session guardrails:** If your heart rate climbs above 150 bpm during the warm‑up, or
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
@@ -41,10 +50,15 @@ _Most recent activity (2026-12-27):_
 
 ## Load & Trends
 
+- ⚠️ **ACWR:** 0.7 (Low) — acute 449 / chronic 580 (chronic range 464–870)
 - **7-day volume:** 38.18km vs 28-day avg 42.5km (-10%)
 - **Running tolerance:** 63.3% (Medium) — 38.2km of 67.3km weekly cap
 - **Impact load:** 42.6 km
-- **Sleep (7d avg):** 6h48, 1/7 nights below need, trending flat
+- **Aerobic Low:** 1054.4 (target 604–1148 — in range)
+- **Aerobic High:** 1218.1 (target 918–1462 — in range)
+- ⚠️ **Anaerobic:** 13.2 (target 217–544 — -204 under)
+- ⚠️ **Load focus:** Anaerobic Shortage
+- **Sleep (7d avg):** 6h55, 1/7 nights below need, trending flat
 - ⚠️ **RHR (7d avg):** 58.9, trending up
 - ⚠️ **HRV:** trending down
 
