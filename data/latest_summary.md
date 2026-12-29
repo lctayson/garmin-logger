@@ -28,7 +28,7 @@
   - Intervals: 3 work reps · pace drift -3.4% · HR +6bpm
   - MS: 5.43k @ 5:31 161bpm 1.00m 179spm 246ms 8.2cm 311w
   - Readiness 80 → 49 (Recovery In Progress) · Recovery 1d 12h
-  - 🧠 The three 10‑minute sub‑threshold repeats hit the prescribed zone (5:31 – 5:32 /km, 158–164 bpm) and stayed within the target range (≈5:20‑5:35 /km, 158‑168 bpm), with a modest 6 bpm HR rise across reps that aligns with the –3.4 % pace‑efficiency drift rather than a loss of intensity. Stamina fell from 99 % to 65 % and the post‑run readiness score dropped to 49, reflecting the high acute load (186.5) and confirming the workout’s taxing nature but not indicating a problem beyond the expected recovery demand. Keep monitoring the upward HR trend in future Tuesday sub‑threshold sessions to ensure it doesn’t signal accumulating fatigue that could impair the next quality day.
+  - 🧠 The three 10‑minute sub‑threshold reps were run at 5:32, 5:31, 5:31 min/km (average 5:31), squarely inside the prescribed 5:20‑5:35 km range and with HRs of 158 → 161 → 164 bpm, staying well below your LTHR of 171 bpm. The –3.4 % pace drift reflects a slight speed‑up across the set while the 6‑bpm HR rise is the expected physiological cost of maintaining effort in warm early‑morning heat, and the stamina index fell from 99 to 65, which aligns with the workload intensity. Although the lactate‑threshold training effect was high (aerobic 4.0) and the anaerobic contribution was negligible (0.2 %), the session delivered the intended sub‑threshold stimulus without overshooting into anaerobic territory.
 
 ## Next Session
 - **Planned:** Wed, Dec 30 — 6k EZ @ 6:50–7:20 ≤150bpm w/ 5×20s strides; 75s WALK
