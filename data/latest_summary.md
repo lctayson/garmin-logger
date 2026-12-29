@@ -27,7 +27,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.3
   - MS: 5.47k @ 7:56 141bpm 0.78m 162spm 276ms 7.6cm 219w
   - Readiness 62 → 57 (Recovery In Progress) · Recovery 20h 42m
-  - 🧠 The 9‑rep main set lasted 43:22; the first five reps averaged 7:31 min/km with HR 124‑150 bpm, staying squarely in the easy aerobic zone, while the last four reps slowed to 11:23‑12:
+  - 🧠 The main‑set shows a clear two‑phase pattern: the first five reps held 7:22–7:56 /km (HR 124–150 bpm) while the final four drifted to 11:55–12:12 /km with HR back around 138 bpm, indicating a pronounced pace slowdown rather than a planned VO₂‑max stimulus. The training‑effect profile (AEROBIC_BASE 2.6, anaerobic 0.3) matches the sub‑threshold intent, but the lack of sustained high‑intensity work suggests the session did not deliver the intended quality for Tuesday SUT intervals. Morning readiness was moderate (score 62), and the post‑run drop to 57 reflects the 63‑point load and the acute‑load rise from 498 to 578, which is expected after a near‑hour effort. No red‑flag risk factors appeared, though future Tuesday sessions should ensure the high‑intensity portion remains above the 5:20–5:35 /km threshold rather than slipping into easy jog.
 
 ## Next Session
 - **Planned:** Thu, Dec 31 — 9k as 3×2K @ 5:25–5:32 ≤170bpm; 2:30min walk-jog
