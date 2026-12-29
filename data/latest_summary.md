@@ -28,7 +28,7 @@
   - Intervals: 3 work reps · pace drift -3.4% · HR +6bpm
   - MS: 5.43k @ 5:31 161bpm 1.00m 179spm 246ms 8.2cm 311w
   - Readiness 80 → 49 (Recovery In Progress) · Recovery 1d 12h
-  - 🧠 The three 10‑minute sub‑threshold reps hit the prescribed zone (5:20–5:35 /km, 158–168 bpm) with a consistent 5:31–5:32 pace and a modest HR climb from 158 to 164 bpm, and the –3.4 % pace‑efficiency drift shows a slight speed gain across reps rather than a slip. Stamina fell from 99 % to 65 % during the block, which is typical for a 30‑minute sub‑threshold effort but signals that the cumulative load is already taxing. With a morning readiness of 80 (high) and a post‑run readiness dropping to 49, the session was well executed but you’ll likely need a more thorough recovery before the next Tuesday quality day.
+  - 🧠 The three 10‑minute sub‑threshold reps hit the prescribed 5:20‑5:35 km window (5:32, 5:31, 5:31) and stayed in the expected 158‑168 bpm HR band, with the modest 6 bpm rise across reps reflecting the normal gradual load buildup. Pace efficiency drift was –3.4 % (essentially flat) and power drift –3.7 % with zero power change, confirming the interval work remained consistent rather than degrading. Stamina fell from 99 % to a low of 65 % by the end, a typical dip for a 30‑minute sub‑threshold block and not a sign of excessive fatigue given the morning readiness of 80 (High). No execution issues or risk‑factor signals appeared in this session.
 
 ## Next Session
 - **Planned:** Wed, Dec 30 — 6k EZ @ 6:50–7:20 ≤150bpm w/ 5×20s strides; 75s WALK
