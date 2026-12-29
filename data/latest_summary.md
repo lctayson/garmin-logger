@@ -28,7 +28,7 @@
   - Intervals: 3 work reps · pace drift -3.4% · HR +6bpm
   - MS: 5.43k @ 5:31 161bpm 1.00m 179spm 246ms 8.2cm 311w
   - Readiness 80 → 49 (Recovery In Progress) · Recovery 1d 12h
-  - 🧠 The three 10‑minute sub‑threshold reps hit 5:31 ± 1 sec per km with heart rates climbing from 158 to 164 bpm, staying squarely inside the prescribed Sub‑T zone (≈5:20–5:35 /km, 158–168 bpm). The –3.4 % pace‑efficiency drift shows a modest speed gain across the set, while the 6 bpm HR rise reflects the expected cardiovascular cost of the heat‑adjusted effort. Stamina fell from 99 % to 65 % over the 30‑minute work block, which is typical for a solid Tuesday threshold session but suggests you’ll need a full recovery before Thursday’s VO2 work. Morning readiness was “High” (score 80), so the load of 186.5 appears well‑tolerated today.
+  - 🧠 The three 10‑minute sub‑threshold reps hit the prescribed zone (5:20‑5:35 /km, HR ≈ 158‑168 bpm) with an average pace of 5:31 /km and a modest HR rise of 6 bpm across reps, indicating the intensity was on target and the gradual cardiac load increase was expected. A –3.4 % pace‑efficiency drift is negligible and the stable rep times (5:32‑5:31) confirm consistent pacing rather than degradation. Stamina fell to 65 % and body‑battery dropped 13 points, which aligns with the early‑morning heat and the sub‑threshold effort but does not suggest any acute overload given the high morning readiness score (80).
 
 ## Next Session
 - **Planned:** Wed, Dec 30 — 6k EZ @ 6:50–7:20 ≤150bpm w/ 5×20s strides; 75s WALK
