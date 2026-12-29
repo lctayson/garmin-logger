@@ -570,7 +570,7 @@
         ]
       },
       "lap_count": 13,
-      "ai_analysis": "The three 10‑minute sub‑threshold reps were run at 5:32, 5:31, 5:31 min/km (average 5:31), squarely inside the prescribed 5:20‑5:35 km range and with HRs of 158 → 161 → 164 bpm, staying well below your LTHR of 171 bpm. The –3.4 % pace drift reflects a slight speed‑up across the set while the 6‑bpm HR rise is the expected physiological cost of maintaining effort in warm early‑morning heat, and the stamina index fell from 99 to 65, which aligns with the workload intensity. Although the lactate‑threshold training effect was high (aerobic 4.0) and the anaerobic contribution was negligible (0.2 %), the session delivered the intended sub‑threshold stimulus without overshooting into anaerobic territory.",
+      "ai_analysis": "The three 10‑minute sub‑threshold reps hit the prescribed zone exactly (average 5:31 /km, HR 158‑164 bpm, within the 5:20‑5:35 /km & 158‑168 bpm range), and the pace stayed flat across reps (pace drift –3.4 % reflects only a tiny efficiency shift, not a miss). Stamina fell from 99 % to 65 % and body‑battery dropped 13 points, which is the expected load for a 186‑point, sub‑threshold session, but the 6 bpm HR rise suggests the later reps were edging toward the upper end of the zone. No anaerobic benefit was recorded (anaerobic TE 0.2), which aligns with the bridge‑phase focus on threshold volume rather than VO₂max work. Given the high morning readiness (score 80) and the moderate fatigue signal, the workout was executed as intended; just keep an eye on the progressive HR rise to avoid premature fatigue on future Tuesday sessions.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
