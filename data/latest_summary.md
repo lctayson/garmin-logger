@@ -28,7 +28,7 @@
   - Intervals: 3 work reps · pace drift -3.4% · HR +6bpm
   - MS: 5.43k @ 5:31 161bpm 1.00m 179spm 246ms 8.2cm 311w
   - Readiness 80 → 49 (Recovery In Progress) · Recovery 1d 12h
-  - 🧠 The three 10‑minute sub‑threshold reps hit the prescribed zone exactly—average pace 5:31 /km (target 5:20‑5:35) and rep‑average HR climbing from 158 bpm to 164 bpm (target 158‑168). The –3.4 % pace‑efficiency drift shows a small, consistent speed gain across reps while HR rose modestly, indicating good pacing control and a typical aerobic load (training effect ≈ 4 aerobic, negligible anaerobic). Stamina fell from 99 % to 65 % and the session load was 186 AU, which is normal for a 30‑minute work block on a high‑readiness morning (score 80). No red flags appear, but continue to pair Tuesdays with a true VO2max stimulus elsewhere in the week to address the noted anaerobic development gap.
+  - 🧠 Your three 10‑minute sub‑threshold reps hit the prescribed zone (5:20‑5:35 /km) with paces of 5:32, 5:31 and 5:31 /km and HRs of 158‑164 bpm, so the work block was on target. The –3.4 % pace drift shows the reps actually got a touch quicker while HR rose 6 bpm, a typical heat‑induced cardiac cost rather than a loss of intensity. Stamina fell from 99 % to 65 % during the set, which is normal for a 30‑minute sub‑threshold effort, and the morning readiness was high (score 80), though the post‑run snapshot naturally dropped as recovery began.
 
 ## Next Session
 - **Planned:** Wed, Dec 30 — 6k EZ @ 6:50–7:20 ≤150bpm w/ 5×20s strides; 75s WALK
