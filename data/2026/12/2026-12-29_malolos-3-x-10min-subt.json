@@ -570,7 +570,7 @@
         ]
       },
       "lap_count": 13,
-      "ai_analysis": "The three 10‑minute sub‑threshold reps hit the prescribed 5:20‑5:35 km window (5:32, 5:31, 5:31) and stayed in the expected 158‑168 bpm HR band, with the modest 6 bpm rise across reps reflecting the normal gradual load buildup. Pace efficiency drift was –3.4 % (essentially flat) and power drift –3.7 % with zero power change, confirming the interval work remained consistent rather than degrading. Stamina fell from 99 % to a low of 65 % by the end, a typical dip for a 30‑minute sub‑threshold block and not a sign of excessive fatigue given the morning readiness of 80 (High). No execution issues or risk‑factor signals appeared in this session.",
+      "ai_analysis": "The three 10‑minute sub‑threshold reps hit the prescribed 5:20–5:35 km zone (5:32, 5:31, 5:31) and the time‑weighted HR stayed within the 158–168 bpm range (158 → 164 bpm), so the interval intensity was on target. A –3.4 % pace drift and a flat HR rise show the reps were remarkably consistent, yet stamina fell from 99 % to 65 % across the set, indicating a noticeable fatigue build‑up even at sub‑threshold effort. The session’s training load of 186.5 and the post‑run readiness drop to 49 are exactly what we’d expect after a solid Tuesday SUT, but the stamina dip suggests you should prioritize recovery before Thursday’s VO2‑max work to avoid cumulative fatigue.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
