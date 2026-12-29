@@ -570,7 +570,7 @@
         ]
       },
       "lap_count": 13,
-      "ai_analysis": "The three 10‑minute sub‑threshold reps hit the prescribed 5:20–5:35 /km window (5:31‑5:32) and stayed within the sub‑threshold HR band (158–164 bpm), so the work was on‑target and delivered the expected lactate‑threshold stimulus (aerobic = 4.0, anaerobic ≈ 0). The –3.4 % pace‑efficiency drift alongside a +6 bpm HR rise shows a modest, typical fatigue curve without any loss of intensity, while stamina fell from 99 % to 65 % and body‑battery dropped 13 points, indicating a solid but not excessive load (load = 186.5). Morning readiness was high (score 80), and the post‑session dip to ~50 is normal for a Tuesday SUT day in the bridge phase.",
+      "ai_analysis": "The three 10‑minute sub‑threshold reps hit the prescribed pace (5:31 – 5:32 /km) and stayed within the sub‑threshold HR window, with a modest 6 bpm rise from 158 bpm to 164 bpm across the set—consistent with the expected gradual cardiovascular drift. The –3.4 % pace‑efficiency drift indicates the reps actually became slightly faster, confirming good execution rather than fatigue‑driven slowdown. Stamina fell from 99 % to 65 % and the post‑run readiness score dropped to 49, which aligns with the high training load (186 AE) of a quality Tuesday sub‑threshold session. No red flags appear; the workout delivered the intended lactate‑threshold stimulus without unexpected anaerobic stress.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
