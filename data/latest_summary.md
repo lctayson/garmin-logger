@@ -28,7 +28,7 @@
   - Intervals: 3 work reps · pace drift -3.4% · HR +6bpm
   - MS: 5.43k @ 5:31 161bpm 1.00m 179spm 246ms 8.2cm 311w
   - Readiness 80 → 49 (Recovery In Progress) · Recovery 1d 12h
-  - 🧠 The three 10‑minute sub‑threshold reps hit the prescribed range (5:20‑5:35 /km) with only a 1‑second variation and a modest HR rise from 158 bpm to 164 bpm, staying comfortably inside the 158‑168 bpm zone. The –3.4 % pace‑efficiency drift indicates the reps got marginally faster, confirming a solid aerobic stimulus without any anaerobic load (anaerobic TE = 0.2, “NO ANAEROBIC BENEFIT”). Stamina fell from 99 % to 65 % during the block, which is typical for a 30‑minute sub‑threshold session and explains the post‑run readiness drop to 49 % (recovery in progress). Overall the workout met its sub‑threshold goal; focus on adequate recovery before Tuesday’s next SUT interval.
+  - 🧠 The three 10‑minute sub‑threshold reps hit the prescribed zone (5:20–5:35 /km, 158–168 bpm) with a consistent 5:31–5:32 pace and a modest HR climb from 158 to 164 bpm, and the –3.4 % pace‑efficiency drift shows a slight speed gain across reps rather than a slip. Stamina fell from 99 % to 65 % during the block, which is typical for a 30‑minute sub‑threshold effort but signals that the cumulative load is already taxing. With a morning readiness of 80 (high) and a post‑run readiness dropping to 49, the session was well executed but you’ll likely need a more thorough recovery before the next Tuesday quality day.
 
 ## Next Session
 - **Planned:** Wed, Dec 30 — 6k EZ @ 6:50–7:20 ≤150bpm w/ 5×20s strides; 75s WALK
