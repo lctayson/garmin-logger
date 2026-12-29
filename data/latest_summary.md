@@ -28,13 +28,8 @@
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Readiness is “moderate / recovered and ready” (resting HR 59 bpm, balanced HRV, ACWR 0.8). No red flags; stick to today’s scheduled Wednesday workout.
-
-**Workout execution (as per the plan)** – - Warm‑up: 10‑15 min easy jog in Zone 6 (≈6:40‑7:15 min/km, HR 145‑155 bpm).  
-- Main set: whichever is listed for this week – either easy run at Zone 6 for the prescribed distance/time **plus** the planned stride block (e.g., 6 × 100 m strides, 20‑30 s each, jog back recovery) **or** the scheduled hill sprints (e.g., 6‑8 × 10 s uphill, full‑effort, walk down recovery).  
-- Cool‑down: 5‑8 min very easy jog/walk, back into Zone 7.
-
-**Readiness rationale** – Sleep was 6.5 h (score 84 → good) and recovery
+- **Decision:** Proceed with today’s scheduled Wednesday easy run + strides – no need to downgrade or skip.  
+- **Warm‑up:** 10‑15 min easy jog (≈ 6:50‑7:10 /km, HR ≈ 145‑
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 
