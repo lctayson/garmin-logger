@@ -28,7 +28,7 @@
   - Intervals: 3 work reps · pace drift -3.4% · HR +6bpm
   - MS: 5.43k @ 5:31 161bpm 1.00m 179spm 246ms 8.2cm 311w
   - Readiness 80 → 49 (Recovery In Progress) · Recovery 1d 12h
-  - 🧠 The three 10‑minute sub‑threshold reps hit the prescribed 5:20–5:35 km zone (5:32, 5:31, 5:31) and the time‑weighted HR stayed within the 158–168 bpm range (158 → 164 bpm), so the interval intensity was on target. A –3.4 % pace drift and a flat HR rise show the reps were remarkably consistent, yet stamina fell from 99 % to 65 % across the set, indicating a noticeable fatigue build‑up even at sub‑threshold effort. The session’s training load of 186.5 and the post‑run readiness drop to 49 are exactly what we’d expect after a solid Tuesday SUT, but the stamina dip suggests you should prioritize recovery before Thursday’s VO2‑max work to avoid cumulative fatigue.
+  - 🧠 The three 10‑minute sub‑threshold repeats hit the prescribed zone (5:31 – 5:32 /km, 158–164 bpm) and stayed within the target range (≈5:20‑5:35 /km, 158‑168 bpm), with a modest 6 bpm HR rise across reps that aligns with the –3.4 % pace‑efficiency drift rather than a loss of intensity. Stamina fell from 99 % to 65 % and the post‑run readiness score dropped to 49, reflecting the high acute load (186.5) and confirming the workout’s taxing nature but not indicating a problem beyond the expected recovery demand. Keep monitoring the upward HR trend in future Tuesday sub‑threshold sessions to ensure it doesn’t signal accumulating fatigue that could impair the next quality day.
 
 ## Next Session
 - **Planned:** Wed, Dec 30 — 6k EZ @ 6:50–7:20 ≤150bpm w/ 5×20s strides; 75s WALK
