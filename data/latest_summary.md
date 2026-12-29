@@ -28,7 +28,7 @@
   - Intervals: 3 work reps · pace drift -3.4% · HR +6bpm
   - MS: 5.43k @ 5:31 161bpm 1.00m 179spm 246ms 8.2cm 311w
   - Readiness 80 → 49 (Recovery In Progress) · Recovery 1d 12h
-  - 🧠 The three 10‑minute sub‑threshold reps hit the prescribed zone exactly (average 5:31 /km, HR 158‑164 bpm, within the 5:20‑5:35 /km & 158‑168 bpm range), and the pace stayed flat across reps (pace drift –3.4 % reflects only a tiny efficiency shift, not a miss). Stamina fell from 99 % to 65 % and body‑battery dropped 13 points, which is the expected load for a 186‑point, sub‑threshold session, but the 6 bpm HR rise suggests the later reps were edging toward the upper end of the zone. No anaerobic benefit was recorded (anaerobic TE 0.2), which aligns with the bridge‑phase focus on threshold volume rather than VO₂max work. Given the high morning readiness (score 80) and the moderate fatigue signal, the workout was executed as intended; just keep an eye on the progressive HR rise to avoid premature fatigue on future Tuesday sessions.
+  - 🧠 The three 10‑minute sub‑threshold reps hit 5:31 ± 1 sec per km with heart rates climbing from 158 to 164 bpm, staying squarely inside the prescribed Sub‑T zone (≈5:20–5:35 /km, 158–168 bpm). The –3.4 % pace‑efficiency drift shows a modest speed gain across the set, while the 6 bpm HR rise reflects the expected cardiovascular cost of the heat‑adjusted effort. Stamina fell from 99 % to 65 % over the 30‑minute work block, which is typical for a solid Tuesday threshold session but suggests you’ll need a full recovery before Thursday’s VO2 work. Morning readiness was “High” (score 80), so the load of 186.5 appears well‑tolerated today.
 
 ## Next Session
 - **Planned:** Wed, Dec 30 — 6k EZ @ 6:50–7:20 ≤150bpm w/ 5×20s strides; 75s WALK

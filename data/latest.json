@@ -127,7 +127,7 @@
       "rem": 1.07,
       "awake": 0.12
     },
-    "total_steps": 11559,
+    "total_steps": 11952,
     "naps": [
       {
         "start": "2026-12-28T06:44:14",
@@ -970,9 +970,9 @@
     {
       "date": "2026-12-29",
       "charged": 42,
-      "drained": 22,
+      "drained": 52,
       "high": 83,
-      "low": 41
+      "low": 31
     }
   ],
   "activities": [
