@@ -27,7 +27,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.3
   - MS: 5.47k @ 7:56 141bpm 0.78m 162spm 276ms 7.6cm 219w
   - Readiness 62 → 57 (Recovery In Progress) · Recovery 20h 42m
-  - 🧠 The main‑set shows nine continuous splits ranging from 7:22 /km to 12:12 /km, averaging 8:07 /km, with HR staying between 124‑150 bpm—well below sub‑threshold zones and consistent with an easy aerobic effort rather than the intended Tuesday threshold work. The modest aerobic training effect (2.6 AEROBIC_BASE) and negligible anaerobic contribution (0.3) confirm the session delivered only base mileage, which aligns with the moderate readiness score of 62 before the run and a slight post‑run dip to 57 that is typical for a 63‑load effort. No red flags appear; the workout met its easy‑run purpose without compromising recovery.
+  - 🧠 The main‑set was essentially an easy‑run block (9 reps, 43 min 22 s) with paces ranging from 7:22 /km to 12:12 /km and average HR staying between 124 bpm and 150 bpm, which aligns with the easy‑aerobic to steady zones rather than any sub‑threshold or VO2max target. The later three slower reps (≈12 min/km) and the modest HR dip to the low‑140s suggest intentional recovery intervals, so the session delivered a clear aerobic base stimulus (AEROBIC_BASE 2.6) but no measurable anaerobic load. Your morning readiness was “Moderate” (score 62) and fell to 57 after the run, with recovery‑time capacity dropping to 67 % and stamina dipping from 99 % to a low of 85 %, indicating the workout taxed you as expected for an easy‑day effort.
 
 ## Next Session
 - **Planned:** Thu, Dec 31 — 9k as 3×2K HM specific @ 5:25–5:32 ≤170bpm; 2:30 RI
