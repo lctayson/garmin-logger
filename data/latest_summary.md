@@ -29,7 +29,7 @@
   - Intervals: 3 work reps · pace drift -3.0% · HR +5bpm
   - MS: 6.00k @ 5:31 165bpm 1.02m 178spm 248ms 8.4cm 311w
   - Readiness 62 → 24 (Let Your Body Recover) · Recovery 1d 19h 12m
-  - 🧠 The three 2 km reps averaged 5:31 /km (162‑167 bpm), which sits squarely in the prescribed sub‑threshold zone (≈5:20‑5:35 /km, 158‑168 bpm), and the –3 % pace drift with only a 5 bpm HR rise across reps shows the effort stayed consistent without slipping. Stamina fell from 99 % to 59 % and body‑battery dropped –13, reflecting the high aerobic training effect (4.3) and the sizable load of 217.6 AU. Morning readiness was moderate (score 62) but the post‑run drop to 24‑25 is expected after such a demanding sub‑threshold session in early‑morning heat.
+  - 🧠 The three 2‑km reps averaged 5:31 /km (162‑167 bpm), landing squarely in the sub‑threshold zone prescribed for Tuesday sessions, and the training‑effect profile (aerobic 4.3, anaerobic 0.5) reflects that intent. A modest -3 % pace drift together with a +5 bpm HR rise across reps shows a slight fatigue creep within the block, evident also in the stamina dip from 99 % to 59 % mid‑workout. Given a moderate morning readiness score of 62, the session delivered the expected aerobic stimulus without any concerning execution shortfall.
 
 ## Load & Trends
 
