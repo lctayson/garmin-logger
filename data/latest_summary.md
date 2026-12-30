@@ -27,7 +27,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.3
   - MS: 5.47k @ 7:56 141bpm 0.78m 162spm 276ms 7.6cm 219w
   - Readiness 62 → 57 (Recovery In Progress) · Recovery 20h 42m
-  - 🧠 The nine‑rep main set stayed firmly in the easy‑aerobic range, with the first five reps averaging 7:22‑7:56 /km (HR 124‑150 bpm) and the final three slowing to ~12 :min/km while HR held steady around 140 bpm, confirming a low‑intensity effort rather than a sub‑threshold or VO2 work session. The overall work‑duration (43:22) and average rep pace of 8:07 /km align with a recovery‑oriented run, and the training‑effect numbers (AEROBIC_BASE 2.6, anaerobic 0.3) reflect that expectation. Readiness dropped modestly from a morning score of 62 to 57 post‑run, with the recovery‑time factor falling to 67 %—a typical response to a session that taxed endurance without providing a strong stimulus. No red flags appear for the current bridge phase; the day’s load (63 AU) was well within the planned easy‑run load.
+  - 🧠 The 9‑rep main set averaged an 8:07 /km pace, well above the easy‑aerobic target (≈6:40–7:15 /km) and the pace drifted sharply after the fifth rep, jumping from the low‑7 min range to 11–12 min/km. Heart rate stayed low (time‑weighted 141 bpm, rep averages 124–150 bpm), matching the modest aerobic‑base training effect (aerobic 2.6, anaerobic 0.3) and confirming the session delivered essentially no VO2‑max stimulus. Your morning readiness was moderate (score 62) and fell slightly to 57 after the run, a typical post‑exercise dip given the low intensity. No red‑flag risk factors appeared, but the pace suggests the workout was easier than the prescribed easy‑run zone.
 
 ## Next Session
 - **Planned:** Thu, Dec 31 — 9k as 3×2K @ 5:25–5:32 ≤170bpm; 2:30min walk-jog
