@@ -27,7 +27,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.3
   - MS: 5.47k @ 7:56 141bpm 0.78m 162spm 276ms 7.6cm 219w
   - Readiness 62 → 57 (Recovery In Progress) · Recovery 20h 42m
-  - 🧠 The main‑set shows the first five reps clustered around 7:22–7:56 min/km (HR climbing to ~150 bpm) and then four markedly slower reps (≈12 min/km, HR ~140 bpm), indicating the workout stayed firmly in the easy‑aerobic zone rather than the sub‑threshold range prescribed for Tuesday quality sessions. Consequently the aerobic training effect is modest (AEROBIC_BASE 2.6, anaerobic 0.3) and the intended sub‑threshold stimulus was not realized. Readiness dropped from 62 to 57 after the run, which aligns with the modest load (load 63) and is not a red flag. No evidence of excessive cardiac strain or drift beyond the intended easy effort appears.
+  - 🧠 The main‑set stayed squarely in the easy‑aerobic zone, with early reps around 7:20–7:30 /km and later reps drifting to 12 /min, while HR hovered 124–150 bpm, matching the expected sub‑threshold effort for this bridge‑phase work. The training‑effect report (aerobic 2.6, anaerobic ≈0.3) confirms a base‑maintenance stimulus with no meaningful VO₂max load, which is appropriate for a non‑quality day. Readiness was moderate (62) before the run and dipped slightly to 57 post‑run, reflecting the modest acute load (578) without indicating any recovery issue. Overall, the session executed as intended for easy volume, with the expected pacing drift and HR response.
 
 ## Next Session
 - **Planned:** Thu, Dec 31 — 9k as 3×2K @ 5:25–5:32 ≤170bpm; 2:30min walk-jog
