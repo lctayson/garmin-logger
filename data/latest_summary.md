@@ -30,11 +30,12 @@ MRC Year End Community Run
 
 ### 🧠 AI Coaching Guidance
 
-**Decision** – Proceed with today’s Thursday quality session, but keep the intensity a notch below the usual VO2‑max target (e.g., run the intervals slightly slower or shorten the work interval by 10‑15 s) to respect the moderate‑level readiness (5.9 h sleep, HRV a touch below 7‑day avg).
+**Decision – go ahead, but trim intensity slightly**  
+Your readiness is “moderate” (score 62). Sleep history is good, HRV is balanced, and ACWR is optimal, but the night’s sleep was just under 6 h. That suggests you’re generally ready but a modest reduction in the hard‑interval volume will help avoid accumulating fatigue.
 
-**Workout execution (as listed in this week’s plan)**  
-- **Warm‑up:** 12‑15 min easy run (≈7:00 /km) + 4 × 20‑s strides, progressive build‑up.  
-- **Main set:** VO2‑max intervals – e.g., 5 × 3 min at ~4:55 /km (≈170‑176
+**Planned workout (Thursday quality – VO2‑max intervals)**  
+- **Warm‑up:** 10 min easy jog (≈7:30 /km) + 2‑3 × 100 m strides, ending with a quick 30‑s pickup.  
+- **Main set:** *as
 
 - *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
 

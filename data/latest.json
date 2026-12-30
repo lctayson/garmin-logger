@@ -79,7 +79,7 @@
       "rem": 1.05,
       "awake": 0.55
     },
-    "total_steps": 31
+    "total_steps": 400
   },
   "training_status": {
     "status": "Maintaining 2",
@@ -907,7 +907,7 @@
     {
       "date": "2026-12-31",
       "charged": 43,
-      "drained": 0,
+      "drained": 5,
       "high": 62,
       "low": 19
     }
