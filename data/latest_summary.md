@@ -27,7 +27,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.3
   - MS: 5.47k @ 7:56 141bpm 0.78m 162spm 276ms 7.6cm 219w
   - Readiness 62 → 57 (Recovery In Progress) · Recovery 20h 42m
-  - 🧠 The main‑set shows a clear two‑phase pattern: the first five reps held 7:22–7:56 /km with HR climbing to ~150 bpm, while reps 6‑9 slowed to 11:45–12:12 /km and HR dipped back toward the low‑150s, pulling the average rep pace to 8:07 /km. This pacing and HR profile sits squarely in the easy aerobic zone, matching the “AEROBIC_BASE” training effect (aerobic 2.6, anaerobic ≈0.3). Readiness was moderate (score 62) with 14 h of recovery, and the post‑run drop to 57 reflects the expected acute load increase rather than any concerning fatigue. No deviation from the prescribed sub‑threshold or VO2‑max work was evident, so the session can be logged as an effective aerobic‑base run.
+  - 🧠 The main‑set comprised nine continuous reps (43:22 total) at an average pace of 8:07 /km with heart rates hovering around 140 bpm, which places the entire effort squarely in the easy‑aerobic zone (≈6:40‑7:15 /km, 145‑155 bpm) rather than the prescribed sub‑threshold range (≈5:20‑5:35 /km, 158‑168 bpm). Consequently, the training‑effect profile shows only a modest aerobic base stimulus (Aerobic 2.6, Anaerobic 0.3) and no meaningful VO2‑max load. Readiness was “Recovered and Ready” (score 62) before the run and dipped slightly to 57 after, reflecting the expected acute load without flagging any recovery concern. Overall, the session was an easy run as intended, but it did not provide the sub‑threshold intensity needed for Tuesday quality work in the bridge phase.
 
 ## Next Session
 - **Planned:** Thu, Dec 31 — 9k as 3×2K HM specific @ 5:25–5:32 ≤170bpm; 2:30 RI
