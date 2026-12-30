@@ -687,7 +687,7 @@
         ]
       },
       "lap_count": 17,
-      "ai_analysis": "The main‑set consisted of nine continuous reps that averaged 8:07 / km, with the first five staying around 7:20–7:55 / km (easy‑aerobic zone) and the final four slipping to 11:50–12:12 / km, well into recovery pace. This pacing pattern produced only a modest aerobic training effect (aerobic = 2.6, anaerobic ≈ 0.3) and no VO₂‑max stimulus, matching the low HR (peak ≈ 150 bpm) and the “NO_ANAEROBIC_BENEFIT” label. Your morning readiness was moderate (score 62) and fell slightly after the run (score 57), which is expected after a longer, low‑intensity effort. No red flags appear; the session behaved as a straightforward easy‑run rather than a threshold or VO₂ interval workout.",
+      "ai_analysis": "The main‑set consisted of nine reps totalling 43:22, with the first five reps hovering around 7:20–7:56 /km (HR 124‑150 bpm) and the last four drifting to 11:55‑12:12 /km (HR 138‑144 bpm), indicating a clear slowdown rather than a sustained sub‑threshold effort. At an average rep pace of 8:07 /km and a time‑weighted HR of 141 bpm, the work stayed squarely in the easy aerobic zone (≈6:40‑7:15 /km, 145‑155 bpm), matching the intended easy‑day intensity for this bridge phase. Readiness was moderate (score 62) and fell to 57 after the run, with recovery‑time capacity dropping to 67 % of baseline, which aligns with the modest acute load (63 AU) recorded. No red flags appear for VO₂max or anaerobic stimulus, but the pronounced pace drift suggests the latter portion was more recovery‑or‑cool‑down than a purposeful interval block.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
