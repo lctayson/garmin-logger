@@ -27,7 +27,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.3
   - MS: 5.47k @ 7:56 141bpm 0.78m 162spm 276ms 7.6cm 219w
   - Readiness 62 → 57 (Recovery In Progress) · Recovery 20h 42m
-  - 🧠 The 9‑rep main set averaged an 8:07 /km pace, well above the easy‑aerobic target (≈6:40–7:15 /km) and the pace drifted sharply after the fifth rep, jumping from the low‑7 min range to 11–12 min/km. Heart rate stayed low (time‑weighted 141 bpm, rep averages 124–150 bpm), matching the modest aerobic‑base training effect (aerobic 2.6, anaerobic 0.3) and confirming the session delivered essentially no VO2‑max stimulus. Your morning readiness was moderate (score 62) and fell slightly to 57 after the run, a typical post‑exercise dip given the low intensity. No red‑flag risk factors appeared, but the pace suggests the workout was easier than the prescribed easy‑run zone.
+  - 🧠 The main‑set consisted of nine continuous reps that averaged 8:07 / km, with the first five staying around 7:20–7:55 / km (easy‑aerobic zone) and the final four slipping to 11:50–12:12 / km, well into recovery pace. This pacing pattern produced only a modest aerobic training effect (aerobic = 2.6, anaerobic ≈ 0.3) and no VO₂‑max stimulus, matching the low HR (peak ≈ 150 bpm) and the “NO_ANAEROBIC_BENEFIT” label. Your morning readiness was moderate (score 62) and fell slightly after the run (score 57), which is expected after a longer, low‑intensity effort. No red flags appear; the session behaved as a straightforward easy‑run rather than a threshold or VO₂ interval workout.
 
 ## Next Session
 - **Planned:** Thu, Dec 31 — 9k as 3×2K @ 5:25–5:32 ≤170bpm; 2:30min walk-jog
