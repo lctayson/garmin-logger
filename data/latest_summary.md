@@ -27,7 +27,7 @@
   - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.3
   - MS: 5.47k @ 7:56 141bpm 0.78m 162spm 276ms 7.6cm 219w
   - Readiness 62 → 57 (Recovery In Progress) · Recovery 20h 42m
-  - 🧠 The nine‑rep main set started with five reps clustered around 7:22–7:56 /km and HR climbing to ~150 bpm, then shifted to four slower reps near 12 min/km while HR fell back to the low‑140s, indicating a deliberate drop in intensity rather than an inability to hold a sub‑threshold pace. Overall aerobic training effect (2.6 AEROBIC_BASE) and negligible anaerobic contribution match the easy‑aerobic profile expected for a Wednesday recovery run. Readiness slipped from 62 to 57 after the session, consistent with the 63‑load and modest HR elevation, and does not flag any acute recovery concern.
+  - 🧠 The main‑set was 9 reps over 43:22 with the first five reps running 7:22‑7:56 / km (average HR 124‑150 bpm) and the final four drifting to 11:55‑12:12 / km while HR stayed around 138‑144 bpm, confirming an easy‑run focus with built‑in recovery intervals rather than a sub‑threshold or VO2‑max effort. The overall average rep pace of 8:07 / km and the training‑effect label “AEROBIC_BASE” (anaerobic = 0.3) align with Wednesday’s easy‑run + optional hill/recovery work in the bridge phase, so the session delivered the intended low‑intensity stimulus. Readiness dropped from a morning score of 62 to 57 after the run, with acute load rising from 498 to 578, which is a normal short‑term dip given the modest load (63.1) and no signs of overreaching. No HR or pace deviations suggest any execution issue or missed VO2‑max stimulus.
 
 ## Next Session
 - **Planned:** Thu, Dec 31 — 9k as 3×2K @ 5:25–5:32 ≤170bpm; 2:30min walk-jog
