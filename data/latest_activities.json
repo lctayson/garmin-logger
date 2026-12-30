@@ -687,7 +687,7 @@
         ]
       },
       "lap_count": 17,
-      "ai_analysis": "The main‑set stayed squarely in the easy‑aerobic zone, with early reps around 7:20–7:30 /km and later reps drifting to 12 /min, while HR hovered 124–150 bpm, matching the expected sub‑threshold effort for this bridge‑phase work. The training‑effect report (aerobic 2.6, anaerobic ≈0.3) confirms a base‑maintenance stimulus with no meaningful VO₂max load, which is appropriate for a non‑quality day. Readiness was moderate (62) before the run and dipped slightly to 57 post‑run, reflecting the modest acute load (578) without indicating any recovery issue. Overall, the session executed as intended for easy volume, with the expected pacing drift and HR response.",
+      "ai_analysis": "The main‑set shows nine continuous splits ranging from 7:22 /km to 12:12 /km, averaging 8:07 /km, with HR staying between 124‑150 bpm—well below sub‑threshold zones and consistent with an easy aerobic effort rather than the intended Tuesday threshold work. The modest aerobic training effect (2.6 AEROBIC_BASE) and negligible anaerobic contribution (0.3) confirm the session delivered only base mileage, which aligns with the moderate readiness score of 62 before the run and a slight post‑run dip to 57 that is typical for a 63‑load effort. No red flags appear; the workout met its easy‑run purpose without compromising recovery.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
