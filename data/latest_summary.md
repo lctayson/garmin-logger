@@ -21,41 +21,24 @@
 - ⚠️ **Limiter:** Stress History (60%)
 - **Also soft:** Sleep Score
 
-## Today's Session
-- **Planned:** Thu, Dec 31 — 9k as 3×2K HM specific @ 5:25–5:32 ≤170bpm; 2:30 RI
-MRC Year End Community Run
-- **Recommendation:** Adjust the workout
-- **Reason:** short sleep last night (6.0h); HRV is trending down; last-night HRV is below the balanced band.
-- **Action:** Make this an easy aerobic run or substantially reduce the quality repetitions; keep effort controlled and stop if the warm-up feels abnormally hard. Resume the plan only if you feel normal.
+## Today's Workout
 
-### 🧠 AI Coaching Guidance
-
-**Decision – go ahead, but trim intensity slightly**  
-Your readiness is “moderate” (score 62). Sleep history is good, HRV is balanced, and ACWR is optimal, but the night’s sleep was just under 6 h. That suggests you’re generally ready but a modest reduction in the hard‑interval volume will help avoid accumulating fatigue.
-
-**Planned workout (Thursday quality – VO2‑max intervals)**  
-- **Warm‑up:** 10 min easy jog (≈7:30 /km) + 2‑3 × 100 m strides, ending with a quick 30‑s pickup.  
-- **Main set:** *as
-
-- *Automated guidance uses available metrics only; pain, illness, unusual symptoms, or a major subjective fatigue change should override it.*
-
-## Latest Activity
-
-_Most recent activity (2026-12-30):_
-- **Malolos Running** — 6.03km · 46:49 · 7:46/km · HR 141/154 max
-  - Impact load: 6.3 km
-  - TE: Aerobic Base · aerobic 2.6 · anaerobic 0.3
-  - MS: 5.47k @ 7:56 141bpm 0.78m 162spm 276ms 7.6cm 219w
-  - 🧠 The main‑set comprised nine continuous reps (43:22 total) at an average pace of 8:07 /km with heart rates hovering around 140 bpm, which places the entire effort squarely in the easy‑aerobic zone (≈6:40‑7:15 /km, 145‑155 bpm) rather than the prescribed sub‑threshold range (≈5:20‑5:35 /km, 158‑168 bpm). Consequently, the training‑effect profile shows only a modest aerobic base stimulus (Aerobic 2.6, Anaerobic 0.3) and no meaningful VO2‑max load. Readiness was “Recovered and Ready” (score 62) before the run and dipped slightly to 57 after, reflecting the expected acute load without flagging any recovery concern. Overall, the session was an easy run as intended, but it did not provide the sub‑threshold intensity needed for Tuesday quality work in the bridge phase.
+- **Malolos - 3 x 2k** — 9.56km · 1:01:16 · 6:24/km · HR 156/175 max
+  - Impact load: 12.6 km
+  - TE: Threshold (High Aerobic) · aerobic 4.3 · anaerobic 0.5
+  - Intervals: 3 work reps · pace drift -3.0% · HR +5bpm
+  - MS: 6.00k @ 5:31 165bpm 1.02m 178spm 248ms 8.4cm 311w
+  - Readiness 62 → 24 (Let Your Body Recover) · Recovery 1d 19h 12m
+  - 🧠 The three 2 km reps averaged 5:31 /km (162‑167 bpm), which sits squarely in the prescribed sub‑threshold zone (≈5:20‑5:35 /km, 158‑168 bpm), and the –3 % pace drift with only a 5 bpm HR rise across reps shows the effort stayed consistent without slipping. Stamina fell from 99 % to 59 % and body‑battery dropped –13, reflecting the high aerobic training effect (4.3) and the sizable load of 217.6 AU. Morning readiness was moderate (score 62) but the post‑run drop to 24‑25 is expected after such a demanding sub‑threshold session in early‑morning heat.
 
 ## Load & Trends
 
-- **ACWR:** 0.8 (Optimal) — acute 481 / chronic 572 (chronic range 457.6–858)
-- **7-day volume:** 35.12km vs 28-day avg 41.5km (-15%)
-- **Running tolerance:** 60.8% (Medium) — 35.1km of 67.3km weekly cap
-- **Impact load:** 40.9 km
+- **ACWR:** 1.2 (Optimal) — acute 758 / chronic 622 (chronic range 497.6–933)
+- **7-day volume:** 44.68km vs 28-day avg 43.9km (+2%)
+- **Running tolerance:** 79.5% (Medium) — 44.7km of 67.3km weekly cap
+- **Impact load:** 53.5 km
 - **Aerobic Low:** 1056.7 (target 602–1146 — in range)
-- **Aerobic High:** 1143.3 (target 920–1464 — in range)
+- **Aerobic High:** 1354 (target 920–1464 — in range)
 - ⚠️ **Anaerobic:** 13.2 (target 217–544 — -204 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
 - **Sleep (7d avg):** 6h45, 3/7 nights below need, trending flat
@@ -66,7 +49,7 @@ _Most recent activity (2026-12-30):_
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| T | Rest | — | — |
+| T | 3x2k | 9.6k · 1:01:16 | 218 |
 | W | Malolos Run | 6k · 46:49 | 63 |
 | T | 3x10min SubT | 9k · 58:40 | 186 |
 | M | Strength A | 23:16 | 4 |
@@ -76,14 +59,14 @@ _Most recent activity (2026-12-30):_
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 5 | 35.13 km | 4:36:13 | 444.4 |
+| 6 | 44.69 km | 5:37:29 | 662 |
 
 ## Recent 4 Weeks
-_Average weekly running: 41.5 km_
+_Average weekly running: 43.9 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Dec 25–31 | 35.12 km | 23 min | 444.4 |
+| Dec 25–31 | 44.68 km | 23 min | 662 |
 | Dec 18–24 | 39.18 km | — | 500.7 |
 | Dec 11–17 | 46.18 km | — | 647.6 |
 | Dec 4–10 | 45.61 km | 49 min | 677 |
