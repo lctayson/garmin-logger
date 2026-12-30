@@ -687,7 +687,7 @@
         ]
       },
       "lap_count": 17,
-      "ai_analysis": "The main‑set was 9 reps over 43:22 with the first five reps running 7:22‑7:56 / km (average HR 124‑150 bpm) and the final four drifting to 11:55‑12:12 / km while HR stayed around 138‑144 bpm, confirming an easy‑run focus with built‑in recovery intervals rather than a sub‑threshold or VO2‑max effort. The overall average rep pace of 8:07 / km and the training‑effect label “AEROBIC_BASE” (anaerobic = 0.3) align with Wednesday’s easy‑run + optional hill/recovery work in the bridge phase, so the session delivered the intended low‑intensity stimulus. Readiness dropped from a morning score of 62 to 57 after the run, with acute load rising from 498 to 578, which is a normal short‑term dip given the modest load (63.1) and no signs of overreaching. No HR or pace deviations suggest any execution issue or missed VO2‑max stimulus.",
+      "ai_analysis": "The nine‑rep main set lasted 43 min 22 s at an average pace of 8:07 / km (range 7:22–12:12 / km), well within the easy‑aerobic zone for this bridge phase (≈6:40–7:15 / km) and with HR staying between 124–150 bpm, matching the prescribed easy‑run intensity. The slower later reps (≈12 / km) likely reflect terrain or heat rather than a drift from a sub‑threshold target, and the training‑effect scores (AEROBIC_BASE 2.6, anaerobic 0.30) confirm only aerobic maintenance was achieved. Morning readiness was “moderate” (score 62) and dropped modestly to 57 after the run, which aligns with the 63‑point load and a –9 body‑battery impact. No red flags appear for this session; it was a solid easy day as planned.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
