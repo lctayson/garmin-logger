@@ -570,7 +570,7 @@
         ]
       },
       "lap_count": 13,
-      "ai_analysis": "The three 2‑km repeats were run at an average pace of 5:31 /km (range 5:30‑5:32) with a time‑weighted HR of 165 bpm, landing squarely inside the sub‑threshold zone (5:20‑5:35 /km, 158‑168 bpm). The –3 % pace drift indicates a",
+      "ai_analysis": "The three 2‑km reps hit a 5:31 /km average (5:30‑5:32 range) with HR climbing from 162 to 167 bpm, staying comfortably inside the sub‑threshold zone (5:20‑5:35 /km, 158‑168 bpm) prescribed for Tuesday sessions, so the intensity was on target. The –3 % pace drift and +5 bpm HR rise across reps reflect a modest, expected fatigue signal, mirrored by the stamina drop from 99 % to 59 % during the set. Morning readiness was moderate (score 62, good sleep), but the post‑run snapshot fell to the low‑20s, flagging a sizable recovery demand after this quality workout. No anaerobic stimulus was recorded (anaerobic TE 0.5), which aligns with the bridge phase’s focus on sub‑threshold development rather than VO2‑max work.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
