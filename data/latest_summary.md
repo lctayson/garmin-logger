@@ -29,7 +29,7 @@
   - Intervals: 3 work reps · pace drift -3.0% · HR +5bpm
   - MS: 6.00k @ 5:31 165bpm 1.02m 178spm 248ms 8.4cm 311w
   - Readiness 62 → 24 (Let Your Body Recover) · Recovery 1d 19h 12m
-  - 🧠 The three 2‑km reps averaged 5:31 /km with HR 162–167 bpm, landing solidly inside the sub‑threshold zone (5:20‑5:35 /km, 158‑168 bpm) for a Tuesday SUT, and the lactate‑threshold training effect (aerobic 4.3, anaerobic 0.5) confirms the intended stimulus. A –3 % pace‑efficiency drift and a 5‑bpm HR rise across reps coincided with stamina falling from 99 % to 59 % and a –13 body‑battery impact, indicating the later reps were marginally harder despite the pace staying within target. Morning readiness was moderate (score 62) but dropped sharply post‑run (score ≈ 24) as acute load spiked to 758, suggesting you’ll need extra recovery before Thursday’s VO2/interval work. No anaerobic stimulus was evident, which is appropriate for this sub‑threshold block
+  - 🧠 The three 2‑km reps held a very tight pace range (5:30–5:32 /km, avg 5:31) and stayed inside the prescribed sub‑threshold zone (5:20–5:35 /km, HR 158‑168 bpm), with the time‑weighted HR averaging 165 bpm. A modest HR increase of ~5 bpm across reps and a –3 % pace‑drift together show the effort remained consistent but grew slightly harder toward the end, which aligns with the stamina drop from 99 % to 59 % during the set. Morning readiness was only moderate (score 62) and the post‑run acute load rose to 758, so the recovery‑time metric flagged a “poor” recovery need; keep an eye on stamina depletion in future Tuesday sub‑threshold sessions until readiness improves.
 
 ## Load & Trends
 
