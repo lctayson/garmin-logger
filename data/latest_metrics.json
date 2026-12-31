@@ -2,7 +2,19 @@
   "date": "2027-01-01",
   "readiness": {
     "resting_hr": 61,
-    "ai_analysis": "- **Decision:** Proceed with today’s planned core/hip‑stability strength routine; resting HR 61 bpm is normal and no other fatigue signals appear.  \n- **Execution:** Warm‑up 5‑10 min of dynamic mobility (leg swings, hip circles, glute bridges). Perform the prescribed core/hip circuit (planks,",
+    "hrv_last_night_avg_ms": 42.0,
+    "hrv_7_day_avg_ms": 44.0,
+    "hrv_status": "BALANCED",
+    "sleep_hours": 7.33,
+    "sleep_hours_including_previous_day_nap": 7.33,
+    "sleep_score": 61,
+    "hrv_baseline": {
+      "lowUpper": 41.0,
+      "balancedLow": 44.0,
+      "balancedUpper": 58.0,
+      "markerValue": 0.25
+    },
+    "ai_analysis": "**Decision** – Proceed with today’s scheduled Friday core/hip‑stability strength session; the readiness numbers are within normal ranges (resting HR 61 bpm, balanced HRV, >7 h sleep).\n\n**Workout execution** – Warm‑up: 5‑10 min of mobility (leg swings, hip circles, glute bridges, light band activation). Main set: 3 × 8‑12 reps of single‑leg dead‑lift, clamshells, side‑plank (30‑s hold), bird‑dog, and banded hip‑abduction; keep effort at RPE 6‑7 (moderate, focus on quality",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
@@ -10,6 +22,10 @@
     "steps": 169
   },
   "sleep": {
+    "deep_h": 0.6,
+    "light_h": 5.68,
+    "rem_h": 1.05,
+    "awake_h": 1.47,
     "baseline_h": 7.0,
     "need_h": 7.33,
     "feedback": "Increased",
@@ -325,10 +341,10 @@
       [
         "2027-01-01",
         61,
-        null,
-        null,
-        null,
-        null,
+        42.0,
+        44.0,
+        7.33,
+        61,
         null,
         null,
         null,
@@ -739,10 +755,10 @@
         "2026-12-26",
         "2027-01-01",
         61,
-        null,
-        null,
-        null,
-        null,
+        42.0,
+        44.0,
+        7.33,
+        61,
         null,
         null,
         null,
@@ -823,9 +839,9 @@
       ],
       [
         "2027-01-01",
-        29,
+        58,
         1,
-        35,
+        64,
         6
       ]
     ]

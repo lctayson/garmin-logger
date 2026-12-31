@@ -1,15 +1,19 @@
 # Daily Check — 2027-01-01
 
 ## Morning Check
-- **Daily tier:** UNRANKED — RHR or last-night HRV unavailable.
-- **3-day trend:** RHR 59.7 bpm · HRV 44.3 ms
-- **Trend override:** none triggered
+- **Daily tier:** RED — quality at slow end; one fewer rep; STRAINED trend drops one tier.
+- **RHR + HRV:** 61 bpm / 42 ms
+- **3-day trend:** RHR 59.7 bpm · HRV 43.0 ms
+- **Trend override:** STRAINED: drop quality one tier, long run −20%, no finish
+- **Sleep rule:** 7.33h — no sleep flag
 - **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
 - **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
 
 ## Readiness: -/100
 
 - **RHR:** 61 bpm (7d avg: 59 bpm, trending down)
+- ⚠️ **HRV:** 42ms (7d avg: 44ms) · below 44–58ms
+- ⚠️ **Sleep:** 7h20 / 7h20 need (met) · score 61 · 7d avg 6h40 · 5/7 nights below need
 
 ## Latest Activity
 
@@ -26,7 +30,7 @@ _Most recent activity (2026-12-31):_
 - **7-day volume:** 44.68km vs 28-day avg 43.9km (+2%)
 - **Running tolerance:** 68.6% (Medium) — 44.7km of 67.3km weekly cap
 - **Impact load:** 46.2 km
-- ⚠️ **Sleep (7d avg):** 6h34, 5/7 nights below need, trending flat
+- ⚠️ **Sleep (7d avg):** 6h40, 5/7 nights below need, trending flat
 - **RHR (7d avg):** 59.0, trending down
 - **HRV:** trending flat
 
