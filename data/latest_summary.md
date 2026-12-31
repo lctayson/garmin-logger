@@ -1,61 +1,46 @@
-# Daily Check — 2026-12-31
+# Daily Check — 2027-01-01
 
 ## Morning Check
-- **Daily tier:** GREEN — run as planned.
-- **RHR + HRV:** 59 bpm / 42 ms
-- **3-day trend:** RHR 58.0 bpm · HRV 44.3 ms
+- **Daily tier:** UNRANKED — RHR or last-night HRV unavailable.
+- **3-day trend:** RHR 59.7 bpm · HRV 44.3 ms
 - **Trend override:** none triggered
-- **Sleep rule:** 5.95h — no sleep flag
-- **Thu quality:** GREEN: as planned | AMBER: slow end, one fewer rep | RED: easy 6K
 - **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
 - **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
 
-## Readiness: 62/100 (Moderate)
-> Good Sleep History
+## Readiness: -/100
 
-- **VO₂max:** 45.3 ml/kg/min (Garmin precise)
-- **RHR:** 59 bpm (7d avg: 58.7 bpm, trending flat)
-- ⚠️ **HRV:** 42ms (7d avg: 44ms) · below 44–58ms
-- ⚠️ **Sleep:** 5h57 / 7h00 need (1h03 short) · score 76 · 7d avg 6h45 · 3/7 nights below need
-- **Recovery remaining:** 0h30
-- ⚠️ **Limiter:** Stress History (60%)
-- **Also soft:** Sleep Score
+- **RHR:** 61 bpm (7d avg: 59 bpm, trending down)
 
-## Today's Workout
+## Latest Activity
 
+_Most recent activity (2026-12-31):_
 - **Malolos - 3 x 2k** — 9.56km · 1:01:16 · 6:24/km · HR 156/175 max
   - Impact load: 12.6 km
   - TE: Threshold (High Aerobic) · aerobic 4.3 · anaerobic 0.5
   - Intervals: 3 work reps · pace drift -3.0% · HR +5bpm
   - MS: 6.00k @ 5:31 165bpm 1.02m 178spm 248ms 8.4cm 311w
-  - Readiness 62 → 24 (Let Your Body Recover) · Recovery 1d 19h 12m
   - 🧠 The three 2‑km reps hit a 5:31 /km average (5:30‑5:32 range) with HR climbing from 162 to 167 bpm, staying comfortably inside the sub‑threshold zone (5:20‑5:35 /km, 158‑168 bpm) prescribed for Tuesday sessions, so the intensity was on target. The –3 % pace drift and +5 bpm HR rise across reps reflect a modest, expected fatigue signal, mirrored by the stamina drop from 99 % to 59 % during the set. Morning readiness was moderate (score 62, good sleep), but the post‑run snapshot fell to the low‑20s, flagging a sizable recovery demand after this quality workout. No anaerobic stimulus was recorded (anaerobic TE 0.5), which aligns with the bridge phase’s focus on sub‑threshold development rather than VO2‑max work.
 
 ## Load & Trends
 
-- **ACWR:** 1.2 (Optimal) — acute 758 / chronic 622 (chronic range 497.6–933)
 - **7-day volume:** 44.68km vs 28-day avg 43.9km (+2%)
-- **Running tolerance:** 79.5% (Medium) — 44.7km of 67.3km weekly cap
-- **Impact load:** 53.5 km
-- **Aerobic Low:** 1056.7 (target 602–1146 — in range)
-- **Aerobic High:** 1354 (target 920–1464 — in range)
-- ⚠️ **Anaerobic:** 13.2 (target 217–544 — -204 under)
-- ⚠️ **Load focus:** Anaerobic Shortage
-- **Sleep (7d avg):** 6h45, 3/7 nights below need, trending flat
-- **RHR (7d avg):** 58.7, trending flat
-- ⚠️ **HRV:** trending down
+- **Running tolerance:** 68.6% (Medium) — 44.7km of 67.3km weekly cap
+- **Impact load:** 46.2 km
+- ⚠️ **Sleep (7d avg):** 6h34, 5/7 nights below need, trending flat
+- **RHR (7d avg):** 59.0, trending down
+- **HRV:** trending flat
 
-## This Week (Dec 25–31)
+## This Week (Dec 26, 2026 – Jan 1, 2027)
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
+| F | Rest | — | — |
 | T | 3x2k | 9.6k · 1:01:16 | 218 |
 | W | Malolos Run | 6k · 46:49 | 63 |
 | T | 3x10min SubT | 9k · 58:40 | 186 |
 | M | Strength A | 23:16 | 4 |
 | S | Malolos Run | 8k · 59:45 | 80 |
 | S | Malolos Run | 12k · 1:27:43 | 112 |
-| F | Rest | — | — |
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
@@ -66,7 +51,7 @@ _Average weekly running: 43.9 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Dec 25–31 | 44.68 km | 23 min | 662 |
-| Dec 18–24 | 39.18 km | — | 500.7 |
-| Dec 11–17 | 46.18 km | — | 647.6 |
-| Dec 4–10 | 45.61 km | 49 min | 677 |
+| Dec 26–Jan 1 | 44.68 km | 23 min | 662 |
+| Dec 19–25 | 39.18 km | — | 500.7 |
+| Dec 12–18 | 46.18 km | — | 647.6 |
+| Dec 5–11 | 45.61 km | 27 min | 673.4 |
