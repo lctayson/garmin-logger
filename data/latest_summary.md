@@ -29,7 +29,7 @@
   - Intervals: 3 work reps · pace drift -3.0% · HR +5bpm
   - MS: 6.00k @ 5:31 165bpm 1.02m 178spm 248ms 8.4cm 311w
   - Readiness 62 → 24 (Let Your Body Recover) · Recovery 1d 19h 12m
-  - 🧠 The three 2‑km reps averaged 5:31 /km (162‑167 bpm), landing squarely in the sub‑threshold zone prescribed for Tuesday sessions, and the training‑effect profile (aerobic 4.3, anaerobic 0.5) reflects that intent. A modest -3 % pace drift together with a +5 bpm HR rise across reps shows a slight fatigue creep within the block, evident also in the stamina dip from 99 % to 59 % mid‑workout. Given a moderate morning readiness score of 62, the session delivered the expected aerobic stimulus without any concerning execution shortfall.
+  - 🧠 The three 2‑km reps averaged 5:31 /km (range 5:30‑5:32) with HR 162‑167 bpm, keeping the work firmly inside the sub‑threshold zone (5:20‑5:35 /km, 158‑168 bpm). The –3 % pace‑efficiency drift reflects a slight speed gain across reps while HR rose 5 bpm, so the stimulus remained consistent without a loss of form. Stamina fell from 99 % to 59 % and body‑battery dropped –13, which aligns with the moderate morning readiness score (62) and the 218‑AU load, indicating a solid but fatigue‑producing session. No concerns appear for anaerobic stimulus or pacing execution.
 
 ## Load & Trends
 
