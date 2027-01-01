@@ -46,9 +46,12 @@
         "feedback": "Good"
       }
     },
-    "ai_analysis": "**Decision** – Proceed with today’s scheduled long‑run, but keep it strictly easy. Skip any optional half‑marathon‑pace finish unless you feel fully recovered mid‑run.\n\n**Workout execution**  \n- **Warm‑up:** 10‑15 min easy jog (HR ≈ 145‑155 bpm, RPE ≤ 4).  \n- **Main set:** Run at easy‑aerobic pace (≈ 6:40‑7:15 min/km, stay in Zone 6). Aim for the planned distance/time for this week’s long run.  \n- **Optional finish:**",
+    "ai_analysis": "**Decision** – Go ahead with today’s scheduled Saturday long run, but treat the optional half‑marathon‑pace finish as a “if‑you‑feel‑good” add‑on.  \n\n**Workout execution** –  \n- **Warm‑up:** 10‑15 min easy jog (≈7:30–8:00 / km) + a few gentle strides.  \n- **Main set:** Easy aerobic run at 6:40–7:15 / km (HR ≈145‑155 bpm) for the prescribed duration/distances of the long‑run (usually 90‑120 min).  \n- **Optional finish:** If HR stays below 155 bpm and you feel fresh, add 3‑4 km at goal half‑marathon",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
+  },
+  "health": {
+    "steps": 121
   },
   "sleep": {
     "deep_h": 1.0,
@@ -910,7 +913,7 @@
       [
         "2027-01-02",
         41,
-        0,
+        3,
         79,
         38
       ]
