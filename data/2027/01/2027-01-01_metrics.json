@@ -1,6 +1,11 @@
 {
   "date": "2027-01-01",
   "readiness": {
+    "vo2_max": 45.0,
+    "vo2_max_precise": 45.3,
+    "score": 31,
+    "level": "Low",
+    "feedback": "Find Time To Relax",
     "resting_hr": 61,
     "hrv_last_night_avg_ms": 42.0,
     "hrv_7_day_avg_ms": 44.0,
@@ -8,13 +13,40 @@
     "sleep_hours": 7.33,
     "sleep_hours_including_previous_day_nap": 7.33,
     "sleep_score": 61,
+    "recovery_hours": 18.8,
     "hrv_baseline": {
       "lowUpper": 41.0,
       "balancedLow": 44.0,
       "balancedUpper": 58.0,
       "markerValue": 0.25
     },
-    "ai_analysis": "- **Decision:** Proceed with today’s scheduled core/hip‑stability strength session; no need to swap for recovery or modify the day’s focus.  \n- **Execution:** Warm‑up 5‑10 min of easy dynamic moves (leg swings, hip circles, body‑weight glute bridges). Follow your usual strength script (e.g., 3‑4 sets of core/hip‑stability exercises, 8‑12 reps each, resting 60‑90 s between sets). Finish with 3‑5 min of gentle stretching for hips, glutes and lower back.  \n- **Readiness rationale:** Resting HR 61 bpm is within your normal range, HRV is “BALANCED” (42 ms night vs 44 ms 7‑day avg), and you logged 7.3 h of sleep – enough quantity despite a modest sleep‑score (61). No acute fatigue",
+    "factor_details": {
+      "sleep_score": {
+        "percent": 41,
+        "feedback": "Moderate"
+      },
+      "sleep_history": {
+        "percent": 68,
+        "feedback": "Moderate"
+      },
+      "recovery_time": {
+        "percent": 70,
+        "feedback": "Good"
+      },
+      "acwr": {
+        "percent": 89,
+        "feedback": "Good"
+      },
+      "hrv": {
+        "percent": 74,
+        "feedback": "Good"
+      },
+      "stress_history": {
+        "percent": 53,
+        "feedback": "Moderate"
+      }
+    },
+    "ai_analysis": "**Decision** – Proceed with today’s scheduled **core/hip‑stability strength** session, but trim the volume/intensity by ~20 % (e.g., one fewer circuit or lighter load) to respect the low overall readiness score.\n\n**Workout execution**  \n- **Warm‑up**: 5 min easy dynamic mobility (leg swings, hip circles, inch‑worms).  \n- **Main set**: 3 × circuit of core/hip moves (e.g., plank 30 s, side‑plank 20 s/side, glute bridge 12 reps, clamshell 15 reps/side, single‑leg dead‑lift 8 reps",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
@@ -28,6 +60,7 @@
     "awake_h": 1.47,
     "baseline_h": 7.0,
     "need_h": 7.33,
+    "next_need_h": 7.5,
     "feedback": "Increased",
     "training_feedback": "Todays Load And Chronic",
     "sleep_history_adjustment": "No Change",
@@ -35,11 +68,43 @@
     "nap_adjustment": "No Change",
     "previous_day_nap": null
   },
+  "load": {
+    "acute_load": 632,
+    "chronic_load": 603,
+    "acwr": 1.0,
+    "acwr_percent": 42,
+    "acwr_status": "Optimal",
+    "chronic_load_range": {
+      "min": 482.4,
+      "max": 904.5
+    },
+    "training_status": "Maintaining 2"
+  },
+  "vo2_max": 45.0,
+  "vo2_max_precise": 45.3,
   "race_predictions": {
     "5k": "25:55",
     "10k": "54:37",
     "half_marathon": "2:04:38",
     "marathon": "4:40:18"
+  },
+  "load_balance": {
+    "aerobic_low": 1053.1,
+    "aerobic_low_target": [
+      602,
+      1146
+    ],
+    "aerobic_high": 1354.0,
+    "aerobic_high_target": [
+      920,
+      1464
+    ],
+    "anaerobic": 13.2,
+    "anaerobic_target": [
+      217,
+      544
+    ],
+    "load_focus": "Anaerobic Shortage"
   },
   "running_tolerance": {
     "acute_impact_load": 46.2,
@@ -160,6 +225,14 @@
         }
       ]
     }
+  },
+  "heat_acclimation": {
+    "percentage": 100,
+    "trend": "Acclimatized"
+  },
+  "altitude_acclimation": {
+    "percentage": 0,
+    "trend": null
   },
   "trend_recent_daily": {
     "columns": [
@@ -345,12 +418,12 @@
         44.0,
         7.33,
         61,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        45.0,
+        "Maintaining 2",
+        632,
+        603,
+        1.0,
+        "Optimal",
         0,
         0.0,
         0.0,
@@ -759,12 +832,12 @@
         44.0,
         7.33,
         61,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
+        45.0,
+        "Maintaining 2",
+        632,
+        603,
+        1.0,
+        "Optimal",
         6,
         5.62,
         44.68,

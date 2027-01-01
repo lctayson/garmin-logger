@@ -9,11 +9,16 @@
 - **Manual override:** heavy legs = at least AMBER. Never make up a skipped session.
 - **In-session:** existing pace floors, HR caps, last-2-minute rules and cooldown remain unchanged.
 
-## Readiness: -/100
+## Readiness: 31/100 (Low)
+> Find Time To Relax
 
+- **VO₂max:** 45.3 ml/kg/min (Garmin precise)
 - **RHR:** 61 bpm (7d avg: 59 bpm, trending down)
 - ⚠️ **HRV:** 42ms (7d avg: 44ms) · below 44–58ms
 - ⚠️ **Sleep:** 7h20 / 7h20 need (met) · score 61 · 7d avg 6h40 · 5/7 nights below need
+- **Recovery remaining:** 18h48
+- ⚠️ **Limiter:** Sleep Score (41%)
+- **Also soft:** Stress History, Sleep History, Recovery Time
 
 ## Latest Activity
 
@@ -27,9 +32,14 @@ _Most recent activity (2026-12-31):_
 
 ## Load & Trends
 
+- **ACWR:** 1.0 (Optimal) — acute 632 / chronic 603 (chronic range 482.4–904.5)
 - **7-day volume:** 44.68km vs 28-day avg 43.9km (+2%)
 - **Running tolerance:** 68.6% (Medium) — 44.7km of 67.3km weekly cap
 - **Impact load:** 46.2 km
+- **Aerobic Low:** 1053.1 (target 602–1146 — in range)
+- **Aerobic High:** 1354 (target 920–1464 — in range)
+- ⚠️ **Anaerobic:** 13.2 (target 217–544 — -204 under)
+- ⚠️ **Load focus:** Anaerobic Shortage
 - ⚠️ **Sleep (7d avg):** 6h40, 5/7 nights below need, trending flat
 - **RHR (7d avg):** 59.0, trending down
 - **HRV:** trending flat
