@@ -25,7 +25,7 @@
 - **Friday Core & Stability** — 0.0km · 19:17 · HR 93/108 max
   - TE: Aerobic Base · aerobic 0.2 · anaerobic 0
   - Readiness 31 → 48 (Improved By Napping) · Recovery 5h 3m
-  - 🧠 The Friday core‑and‑stability session was light (load ≈ 3.4) and produced only a minor aerobic benefit (aerobic = 0.2, no anaerobic contribution), which is expected for a non‑running strength day. Morning readiness was low (score 31, “Low” feedback) but improved to 48 after a nap, reflecting a modest boost in recovery minutes without adding notable acute load. Given the bridge phase’s emphasis on preserving sub‑threshold volume and avoiding hard days before the long run, the low‑intensity strength work aligns well with today’s recovery needs. Keep an eye on the low morning readiness; a good nap or easy run tomorrow would help maintain the planned training balance.
+  - 🧠 The Friday core‑and‑stability session produced a modest aerobic training effect (0.2 AEROBIC_BASE) with a low load of 3.4 and average HR of 93 bpm, confirming it was primarily a neuromuscular stimulus rather than a cardio load. Morning readiness was low (score 31, “Low”) with a resting HR of 61 bpm and sleep score of 61, though an afternoon nap raised the post‑exercise readiness to 48. Given the low readiness, you may want to keep Tuesday’s sub‑threshold interval work comfortably in the prescribed 5:20–5:35 min/km range and avoid pushing into higher HR zones. No running main‑set data are present, so execution of any pacing targets cannot be evaluated.
 
 ## Load & Trends
 
