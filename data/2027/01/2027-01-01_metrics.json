@@ -14,7 +14,7 @@
       "balancedUpper": 58.0,
       "markerValue": 0.25
     },
-    "ai_analysis": "**Decision – proceed as planned**  \nYour resting HR (61 bpm) is low, HRV is “BALANCED”, and you logged >7 h of sleep. With no heavy recent running load, the core/hip‑stability strength day fits your recovery profile.\n\n**Workout execution**  \n1. **Warm‑up (≈10 min):** 3 min light jog or brisk walk, then dynamic moves – leg swings, hip circles, world‑sits, and 2 × 30‑second glute bridges.  \n2. **Main set (core/hip circuit, 3 × rounds, 45‑60 s per exercise, RPE 6‑7):**  \n   - Front plank (30 s) → rest 15 s  \n   - Side plank each side (30 s) → rest 15 s  \n   - Single‑leg Romanian dead‑lift (10 reps/leg) → rest 30 s  \n   - Clamshells with band (15",
+    "ai_analysis": "**Decision – Proceed as planned**  \nYour resting HR (61 bpm) is low, HRV is in the “balanced” band, and you got >7 h of sleep.  No hard running load is pending on Friday, so the core/hip‑strength session fits the recovery picture.\n\n**Workout outline (Strength A – power/hip‑extension)**  \n- **Warm‑up:** 5 min light cardio (row or jog) + dynamic hip/leg moves (leg swings, glute bridges, inchworms).  \n- **Main set (example):** 3 × 8 – 10 reps each of hip thrusts, single‑leg RDL, goblet squats, and banded hip‑abductions; use a load that lets you finish the last rep with 2–3 RPE “hard” but still controlled.  \n- **Rest:** 60‑90 s between sets, longer (2",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
