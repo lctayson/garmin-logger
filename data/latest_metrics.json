@@ -46,7 +46,7 @@
         "feedback": "Good"
       }
     },
-    "ai_analysis": "**Decision** – Proceed with today’s scheduled long‑run, but keep it strictly easy (no hard finish).  \n\n**Workout execution** –  \n- **Warm‑up**: 10 min easy jog, gradually raising HR to ≤ 145 bpm, followed by a few light strides (20 m).  \n- **Main set**: Run at easy‑aerobic pace (≈ 6:45‑7:15 km⁻¹, HR ≈ 145‑150 bpm) for the planned duration/dist (usually 1.5‑2 h).  No intervals or tempo work today.  \n- **Cool‑down**: 5‑10 min very easy jog + gentle stretching.  \n\n**Readiness rationale** – Your overall readiness is “moderate” (score 61) but the underlying factors are solid: balanced HRV, low resting HR (59 bpm), good sleep score (80) and optimal ACWR (0.9).  The only mild limitation is a slightly short night of sleep (6.4 h).  This pattern suggests you",
+    "ai_analysis": "**Decision** – Proceed with today’s Saturday long‑run as scheduled, but keep the primary portion easy; only add the optional HM‑effort finish if you feel fully recovered after the warm‑up.\n\n**Workout execution** – 1️⃣ Warm‑up: 10‑15 min easy jog (≈7:30 / km) + 2‑3 min of dynamic drills",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
