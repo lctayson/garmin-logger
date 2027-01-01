@@ -25,7 +25,7 @@
 - **Friday Core & Stability** — 0.0km · 19:17 · HR 93/108 max
   - TE: Aerobic Base · aerobic 0.2 · anaerobic 0
   - Readiness 31 → 48 (Improved By Napping) · Recovery 5h 3m
-  - 🧠 The Friday core‑and‑stability session produced a modest aerobic training effect (0.2 AEROBIC_BASE) with a low load of 3.4 and average HR of 93 bpm, confirming it was primarily a neuromuscular stimulus rather than a cardio load. Morning readiness was low (score 31, “Low”) with a resting HR of 61 bpm and sleep score of 61, though an afternoon nap raised the post‑exercise readiness to 48. Given the low readiness, you may want to keep Tuesday’s sub‑threshold interval work comfortably in the prescribed 5:20–5:35 min/km range and avoid pushing into higher HR zones. No running main‑set data are present, so execution of any pacing targets cannot be evaluated.
+  - 🧠 Your core and stability session delivered a minimal aerobic stimulus (Aerobic 0.2 AEROBIC_BASE) and a low training load of 3.4, which is appropriate for a recovery‑day strength day. Morning readiness was low (score 31, “Low” feedback) but a late‑day nap boosted it to 48, indicating that the afternoon nap provided a measurable recovery benefit. Keep an eye on this low‑readiness flag for tomorrow’s Tuesday sub‑threshold interval workout, as insufficient recovery could blunt the intended sub‑threshold intensity.
 
 ## Load & Trends
 
