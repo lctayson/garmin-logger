@@ -46,7 +46,7 @@
         "feedback": "Good"
       }
     },
-    "ai_analysis": "**Decision** – Proceed with today’s Saturday long‑run as scheduled, but keep the primary portion easy; only add the optional HM‑effort finish if you feel fully recovered after the warm‑up.\n\n**Workout execution** – 1️⃣ Warm‑up: 10‑15 min easy jog (≈7:30 / km) + 2‑3 min of dynamic drills",
+    "ai_analysis": "**Decision** – Proceed with today’s scheduled Saturday long run, but keep it fully in the easy‑aerobic zone; add any sub‑threshold finish only if you feel completely fresh after the easy portion.\n\n**Workout execution**  \n- **Warm‑up:** 10 min easy jog (≈7:30 /km, HR ≤150 bpm).  \n- **Main set:** 90–120 min continuous run at easy aerobic pace (≈6:40–7:15 /km, HR 145–155 bpm).  \n- **Optional finish:** If HR stays low and you’re not fatigued, finish the last 3–4 km at sub‑threshold effort (≈5:25 /km, HR 158–168 bpm).  \n- **Cool‑down:** 5 min very easy jog + light stretching.\n\n**Readiness rationale** – Your readiness score is “moderate” (61) but the underlying drivers are solid: good sleep quality (score 80), balanced HRV (43 ms vs 44 ms",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
