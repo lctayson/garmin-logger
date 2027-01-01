@@ -46,12 +46,12 @@
         "feedback": "Moderate"
       }
     },
-    "ai_analysis": "**Decision** – Proceed with today’s planned **Friday Strength A (power/hip‑extension) session**, but cut the load to ~60 % of the usual volume (e.g., 2 × the regular sets or drop a few reps) to respect the low overall readiness score.\n\n**Workout execution** – *Warm‑up*: 5 min easy jog or bike + dynamic hip‑mobility circuit (leg swings, hip circles, glute bridges).  \n*Main set*: your prescribed hip‑extension/plyo‑power circuit (e.g., kettlebell swings, single‑leg deadlifts, banded hip thrusts) – perform the normal number of exercises but limit each to **2 × the normal reps** or **2 × the usual sets**, keeping RPE around 6–7.  \n*Recovery*: 90 s‑2 min easy walk or light band work between sets.  \n*Cool‑down*: 5 min light mobility + static stretch for hamstrings, glutes, hip flexors.\n\n**Readiness rationale** – Sleep was 7.3 h (moderate score) and HRV is in the balanced band, so autonomic recovery looks acceptable. Resting HR (61 bpm) is normal, recovery‑time (18.8 h) and ACWR (1.0, optimal) indicate you’re",
+    "ai_analysis": "- **Decision:** Keep Friday’s planned core/hip‑stability strength session, but dial the volume/intensity down to a “recovery‑focused” effort (light‑weight, high‑rep, no max lifts).  \n- **Execution:**  \n  1. Warm‑up – 5 min easy jog or brisk walk + dynamic hip/leg mobility (leg swings, hip circles).  \n  2. Main set – complete the prescribed circuit (e.g., glute bridges, clamshells, plank variations, single‑leg dead‑downs) at ~40‑50 % of your usual load, aiming for 2 × the normal rep scheme.  \n  3. Cool‑down – 5 min gentle stretch of hip flexors, hamstrings, and calves; finish with 2‑3 min diaphragmatic breathing.  \n- **Readiness rationale:** Your HRV is in the balanced band and resting HR (61 bpm) is unchanged, but the overall readiness score is low (31) and sleep‑score is only moderate. Load metrics (ACWR ≈ 1.0, acute‑chronic load) are fine, so the “red flag” is fatigue rather than overload – a lighter strength day will aid recovery without compromising the weekly plan.  \n- **In‑session guardrails:** Keep an eye on how",
     "ai_analysis_provider": "groq:openai/gpt-oss-120b",
     "ai_analysis_version": 2
   },
   "health": {
-    "steps": 169
+    "steps": 210
   },
   "sleep": {
     "deep_h": 0.6,
@@ -912,9 +912,9 @@
       ],
       [
         "2027-01-01",
-        58,
-        1,
-        64,
+        61,
+        2,
+        67,
         6
       ]
     ]
