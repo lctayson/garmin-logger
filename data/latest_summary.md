@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.8 · anaerobic 0
   - MS: 20.28k @ 7:38 145bpm 0.80m 164spm 280ms 7.9cm 231w
   - Readiness 61 → 21 (Let Your Body Recover) · Recovery 1d 20h 32m
-  - 🧠 The 21‑rep main set averaged 7:39 /km (HR ≈ 145 bpm), which sits in the recovery/easy aerobic zone rather than the intended easy‑aerobic range (6:40–7:15 /km, ~145–155 bpm), indicating the run was paced slower than usual for a bridge‑phase easy day—likely a heat‑related cost given the 28–33 °C conditions. The final rep at 6:38 /km provided a brief sub‑threshold surge, while the two preceding reps drifted up to 8:25–8:27 /km, showing a modest late‑run fatigue dip but no anaerobic stimulus (ANAEROBIC = 0). Stamina fell from 100 % to 60 % and body‑battery dropped –27 pts, both typical for a 2 h 35 min effort at these paces, and
+  - 🧠 The 21‑rep main set held an average pace of 7:39 min/km (range 6:38–8:27) with time‑weighted HR around 145 bpm, placing the entire effort firmly in the easy‑aerobic zone (≈6:40–7:15 min/km, 145–155 bpm) rather than the sub‑threshold range prescribed for Tuesdays. Stamina fell from 100 % to 60 % and the training‑effect score shows 3.8 aerobic points but 0.0 anaerobic, confirming the session delivered no VO₂‑max or threshold stimulus. Given a moderate readiness score (61) and good sleep, the easy‑pace execution was appropriate, though the lack of any higher‑intensity work means today’s run did not contribute to the anaerobic development risk you’re monitoring.
 
 ## Load & Trends
 
