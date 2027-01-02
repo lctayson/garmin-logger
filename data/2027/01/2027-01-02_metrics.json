@@ -39,6 +39,18 @@
         "recovery_time_change": "REACHED_ZERO"
       },
       {
+        "timestamp_local": "2027-01-02T11:28:21.0",
+        "context": "UPDATE_REALTIME_VARIABLES",
+        "score": 25,
+        "feedback": "HIGH_RECOVERY_NEEDS",
+        "recovery_minutes": 2477,
+        "acute_load": 728,
+        "factor_overrides": {
+          "recovery_time": {"percent": 36, "feedback": "Poor"},
+          "acwr": {"percent": 83, "feedback": "Good"}
+        }
+      },
+      {
         "timestamp_local": "2027-01-02T08:12:50.0",
         "context": "AFTER_POST_EXERCISE_RESET",
         "score": 21,
@@ -53,7 +65,7 @@
       }
     ]
   },
-  "health": {"steps": 26316},
+  "health": {"steps": 26494},
   "sleep": {
     "deep_h": 1.0,
     "light_h": 4.32,
@@ -255,7 +267,7 @@
     ["2026-12-30", 55, 70, 75, 5],
     ["2026-12-31", 45, 57, 62, 5],
     ["2027-01-01", 82, 52, 67, 6],
-    ["2027-01-02", 41, 33, 79, 38]
+    ["2027-01-02", 41, 54, 79, 15]
   ]
   },
   "units": {

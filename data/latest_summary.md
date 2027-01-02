@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.8 · anaerobic 0
   - MS: 20.28k @ 7:38 145bpm 0.80m 164spm 280ms 7.9cm 231w
   - Readiness 61 → 21 (Let Your Body Recover) · Recovery 1d 20h 32m
-  - 🧠 The 21‑rep main set held an average pace of 7:39 min/km (range 6:38–8:27) with time‑weighted HR around 145 bpm, placing the entire effort firmly in the easy‑aerobic zone (≈6:40–7:15 min/km, 145–155 bpm) rather than the sub‑threshold range prescribed for Tuesdays. Stamina fell from 100 % to 60 % and the training‑effect score shows 3.8 aerobic points but 0.0 anaerobic, confirming the session delivered no VO₂‑max or threshold stimulus. Given a moderate readiness score (61) and good sleep, the easy‑pace execution was appropriate, though the lack of any higher‑intensity work means today’s run did not contribute to the anaerobic development risk you’re monitoring.
+  - 🧠 The 20 km run was essentially a continuous easy effort (average rep pace 7:39 / avg HR 145 bpm), keeping within the recovery–easy aerobic zones and producing only an aerobic training effect (3.8) with no anaerobic load. Pace drifted modestly upward around reps 18‑20 (8:25‑8:27) before a brief pick‑up on the final rep (6:38), but the HR stayed in the low‑mid‑150s, indicating the cardiovascular cost remained appropriate for a recovery‑type session. With a morning readiness score of 61
 
 ## Load & Trends
 
