@@ -21,20 +21,22 @@
 - ⚠️ **Limiter:** Sleep History (49%)
 - **Also soft:** Sleep Score
 
-## Latest Activity
+## Today's Workout
 
-_Most recent activity (2027-01-01):_
-- **Friday Core & Stability** — 0.0km · 19:17 · HR 93/108 max
-  - TE: Aerobic Base · aerobic 0.2 · anaerobic 0
-  - 🧠 The core‑stability session was a very light stimulus (load 3.4, aerobic training effect 0.2 AEROBIC_BASE, no anaerobic contribution), which is appropriate for a Friday strength day and will not add appreciable cardio fatigue. Your morning readiness was low (score 31, sleep 61 % and resting HR 61 bpm), but the post‑exercise snapshot shows a modest rebound to 48 after a nap, indicating the brief activity helped restore some recovery capacity. Keep the low‑impact nature of these sessions when the readiness score stays in the “Low” band, especially before the upcoming Tuesday sub‑threshold run.
+- **Malolos Running** — 20.28km · 2:34:42 · 7:38/km · HR 145/161 max
+  - Impact load: 20.4 km
+  - TE: Aerobic Base · aerobic 3.8 · anaerobic 0
+  - MS: 20.28k @ 7:38 145bpm 0.80m 164spm 280ms 7.9cm 231w
+  - Readiness 61 → 21 (Let Your Body Recover) · Recovery 1d 20h 32m
+  - 🧠 The 21‑rep main set averaged a 7:39 /km pace with HR drifting from the low‑140s up to 154 bpm, keeping the work firmly in the easy‑aerobic zone (≈6:40–7:45 /km, ≤155 bpm) and delivering essentially no anaerobic stimulus, which aligns with the “AEROBIC_BASE” training effect reported. The final 6:38 /km rep was a modest pick‑up but did not shift the overall load; the session’s total work (154 min) and low‑intensity HR profile are consistent with a typical easy long run in the bridge phase. Morning readiness was moderate (61) and the post‑run drop to 21 reflects the acute load rather than a concerning recovery deficit. No deviation from the prescribed easy‑run intensity is evident.
 
 ## Load & Trends
 
-- **ACWR:** 0.9 (Optimal) — acute 526 / chronic 582 (chronic range 465.6–873)
-- **7-day volume:** 32.66km vs 28-day avg 40.4km (-19%)
-- **Running tolerance:** 58.8% (Medium) — 32.7km of 67.3km weekly cap
-- **Impact load:** 39.6 km
-- **Aerobic Low:** 926.4 (target 602–1146 — in range)
+- **ACWR:** 1.1 (Optimal) — acute 728 / chronic 618 (chronic range 494.4–927)
+- **7-day volume:** 52.93km vs 28-day avg 45.5km (+16%)
+- ⚠️ **Running tolerance:** 89.2% (High) — 52.9km of 67.3km weekly cap
+- **Impact load:** 60 km
+- **Aerobic Low:** 1085.4 (target 602–1146 — in range)
 - **Aerobic High:** 1354 (target 920–1464 — in range)
 - ⚠️ **Anaerobic:** 13.2 (target 217–544 — -204 under)
 - ⚠️ **Load focus:** Anaerobic Shortage
@@ -46,7 +48,7 @@ _Most recent activity (2027-01-01):_
 
 | D | Activity | Volume | Load |
 |:---:|:---|---:|---:|
-| S | Rest | — | — |
+| S | Malolos Run | 20.3k · 2:34:42 | 159 |
 | F | Core & | 19:17 | 3 |
 | T | 3x2k | 9.6k · 1:01:16 | 218 |
 | W | Malolos Run | 6k · 46:49 | 63 |
@@ -56,14 +58,14 @@ _Most recent activity (2027-01-01):_
 
 | Sessions | Distance | Time | Load |
 |:---:|:---:|:---:|:---:|
-| 6 | 32.66 km | 4:29:03 | 553.8 |
+| 7 | 52.94 km | 7:03:45 | 712.7 |
 
 ## Recent 4 Weeks
-_Average weekly running: 40.4 km_
+_Average weekly running: 45.5 km_
 
 | Week | Runs | Others | Load |
 |:---|---:|---:|---:|
-| Dec 27–Jan 2 | 32.66 km | 43 min | 553.8 |
+| Dec 27–Jan 2 | 52.93 km | 43 min | 712.7 |
 | Dec 20–26 | 45.18 km | — | 554.5 |
 | Dec 13–19 | 37.18 km | — | 562.8 |
 | Dec 6–12 | 46.61 km | 27 min | 686 |
