@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.8 · anaerobic 0
   - MS: 20.28k @ 7:38 145bpm 0.80m 164spm 280ms 7.9cm 231w
   - Readiness 61 → 21 (Let Your Body Recover) · Recovery 1d 20h 32m
-  - 🧠 The 21‑rep main set averaged 7 : 39 /km (range 6 : 38–8 : 27), keeping the entire session in the easy‑aerobic to recovery zone rather than the sub‑threshold (5 : 20–5 : 35 /km) or VO₂max range prescribed for Tuesdays. Heart‑rate stayed between 131 and 154 bpm, never reaching the 158‑168 bpm window that defines sub‑threshold effort, so the workout delivered essentially no anaerobic stimulus. Stamina fell from 100 % to a low of 60 % and the training load was 158.9, explaining the post‑run readiness drop to 21 and indicating a substantial aerobic cost that will need a full recovery day.
+  - 🧠 The main‑set was essentially a continuous run (21 splits) with an average pace of 7:39 min/km and a time‑weighted HR of 145 bpm, placing the bulk of the effort firmly in the easy aerobic zone (≈6:40–7:15 km pace, 145–155 bpm). The early‑mid splits hovered around 7:30 – 7:46 min/km, then slipped to 8:25 – 8:27 min/km before a single 6:38 km finish, indicating a modest late‑run surge rather than a sustained HM‑specific effort. Stamina fell from 100 % to 60 % while morning readiness was only “moderate” (score 61), so the overall load was appropriate for a Saturday long‑run in the bridge phase.
 
 ## Load & Trends
 
