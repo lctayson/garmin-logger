@@ -807,7 +807,7 @@
         ]
       },
       "lap_count": 21,
-      "ai_analysis": "The 20 km run stayed squarely in the easy‑aerobic range (average rep pace 7:39 /km and time‑weighted HR 145 bpm, matching the 6:40‑7:15 /km, ~145‑155 bpm zone for a long‑run in the bridge phase). The rep‑by‑rep paces show a modest slowdown in the final three reps (8:25‑8:15 /km) with a brief surge to 6:38 /km at the very end, but the overall effort remained well below sub‑threshold intensity, reflected by a zero anaerobic training effect and a stamina dip to 60 %—typical for a 2½‑hour easy run. Morning readiness was moderate (score 61, good sleep, resting HR 59) and the post‑run drop to 21 simply mirrors the acute load of 728 AU, not a red‑flag",
+      "ai_analysis": "The 21‑rep main set averaged 7:39 /km (HR ≈ 145 bpm), which sits in the recovery/easy aerobic zone rather than the intended easy‑aerobic range (6:40–7:15 /km, ~145–155 bpm), indicating the run was paced slower than usual for a bridge‑phase easy day—likely a heat‑related cost given the 28–33 °C conditions. The final rep at 6:38 /km provided a brief sub‑threshold surge, while the two preceding reps drifted up to 8:25–8:27 /km, showing a modest late‑run fatigue dip but no anaerobic stimulus (ANAEROBIC = 0). Stamina fell from 100 % to 60 % and body‑battery dropped –27 pts, both typical for a 2 h 35 min effort at these paces, and",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
