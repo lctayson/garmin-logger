@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.8 · anaerobic 0
   - MS: 20.28k @ 7:38 145bpm 0.80m 164spm 280ms 7.9cm 231w
   - Readiness 61 → 21 (Let Your Body Recover) · Recovery 1d 20h 32m
-  - 🧠 The 21‑rep main set held a fairly consistent 7:25–7:46 km pace (average 7:39) with HR hovering 140–151 bpm, which is comfortably within your easy‑aerobic zone but a bit slower than the 6:40–7:15 km target for recovery long runs—likely reflecting the moderate morning readiness (score 61) and the early‑morning heat. The solitary 6:38 km rep at the end nudged HR up to 154 bpm, giving a brief sub‑threshold pickup without adding any anaerobic load, which is appropriate for a Saturday long‑run that should stay predominantly aerobic. Stamina fell from 100 % to 60 % and the training‑effect score stayed at 3.8 aerobic, confirming the session served its intended endurance‑maintenance purpose.
+  - 🧠 The 20 km run stayed squarely in the easy‑aerobic range (average rep pace 7:39 /km and time‑weighted HR 145 bpm, matching the 6:40‑7:15 /km, ~145‑155 bpm zone for a long‑run in the bridge phase). The rep‑by‑rep paces show a modest slowdown in the final three reps (8:25‑8:15 /km) with a brief surge to 6:38 /km at the very end, but the overall effort remained well below sub‑threshold intensity, reflected by a zero anaerobic training effect and a stamina dip to 60 %—typical for a 2½‑hour easy run. Morning readiness was moderate (score 61, good sleep, resting HR 59) and the post‑run drop to 21 simply mirrors the acute load of 728 AU, not a red‑flag
 
 ## Load & Trends
 
