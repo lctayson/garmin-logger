@@ -28,7 +28,7 @@
   - TE: Aerobic Base · aerobic 3.8 · anaerobic 0
   - MS: 20.28k @ 7:38 145bpm 0.80m 164spm 280ms 7.9cm 231w
   - Readiness 61 → 21 (Let Your Body Recover) · Recovery 1d 20h 32m
-  - 🧠 The 21‑rep main set averaged a 7:39 /km pace with HR drifting from the low‑140s up to 154 bpm, keeping the work firmly in the easy‑aerobic zone (≈6:40–7:45 /km, ≤155 bpm) and delivering essentially no anaerobic stimulus, which aligns with the “AEROBIC_BASE” training effect reported. The final 6:38 /km rep was a modest pick‑up but did not shift the overall load; the session’s total work (154 min) and low‑intensity HR profile are consistent with a typical easy long run in the bridge phase. Morning readiness was moderate (61) and the post‑run drop to 21 reflects the acute load rather than a concerning recovery deficit. No deviation from the prescribed easy‑run intensity is evident.
+  - 🧠 The 21‑rep main set averaged 7 : 39 /km (range 6 : 38–8 : 27), keeping the entire session in the easy‑aerobic to recovery zone rather than the sub‑threshold (5 : 20–5 : 35 /km) or VO₂max range prescribed for Tuesdays. Heart‑rate stayed between 131 and 154 bpm, never reaching the 158‑168 bpm window that defines sub‑threshold effort, so the workout delivered essentially no anaerobic stimulus. Stamina fell from 100 % to a low of 60 % and the training load was 158.9, explaining the post‑run readiness drop to 21 and indicating a substantial aerobic cost that will need a full recovery day.
 
 ## Load & Trends
 

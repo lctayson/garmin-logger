@@ -109,7 +109,7 @@
       "rem": 1.08,
       "awake": 0.22
     },
-    "total_steps": 26181,
+    "total_steps": 26278,
     "naps": [
       {
         "start": "2027-01-01T07:21:19",
