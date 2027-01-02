@@ -807,7 +807,7 @@
         ]
       },
       "lap_count": 21,
-      "ai_analysis": "The main‑set was essentially a continuous run (21 splits) with an average pace of 7:39 min/km and a time‑weighted HR of 145 bpm, placing the bulk of the effort firmly in the easy aerobic zone (≈6:40–7:15 km pace, 145–155 bpm). The early‑mid splits hovered around 7:30 – 7:46 min/km, then slipped to 8:25 – 8:27 min/km before a single 6:38 km finish, indicating a modest late‑run surge rather than a sustained HM‑specific effort. Stamina fell from 100 % to 60 % while morning readiness was only “moderate” (score 61), so the overall load was appropriate for a Saturday long‑run in the bridge phase.",
+      "ai_analysis": "The 21‑rep main set held a fairly consistent 7:25–7:46 km pace (average 7:39) with HR hovering 140–151 bpm, which is comfortably within your easy‑aerobic zone but a bit slower than the 6:40–7:15 km target for recovery long runs—likely reflecting the moderate morning readiness (score 61) and the early‑morning heat. The solitary 6:38 km rep at the end nudged HR up to 154 bpm, giving a brief sub‑threshold pickup without adding any anaerobic load, which is appropriate for a Saturday long‑run that should stay predominantly aerobic. Stamina fell from 100 % to 60 % and the training‑effect score stayed at 3.8 aerobic, confirming the session served its intended endurance‑maintenance purpose.",
       "ai_analysis_provider": "groq:openai/gpt-oss-120b"
     }
   ]
